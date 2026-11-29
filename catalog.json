@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T17:14:45.167Z",
+  "generatedAt": "2026-11-29T17:16:06.442Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -129,6 +129,22 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
+    },
+    {
+      "id": "QM2jXpoRiRs",
+      "title": "This Car is the Ultimate Rock Crawler 🛻 | Mad Scientists Full Episode | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 1358,
+      "publishedAt": "2026-11-29T13:00:21Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/QM2jXpoRiRs/hqdefault.jpg"
     },
     {
       "id": "ir2JIqBoF5I",
@@ -269,6 +285,21 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/J1EmFaMyNaA/hqdefault.jpg"
+    },
+    {
+      "id": "PgYkGjw-qSE",
+      "title": "'Club Picnic' and More Numberblock Fun! | Learn to Count for Kids Compilation | Numberblocks",
+      "channel": "Numberblocks",
+      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+      "durationSec": 3495,
+      "publishedAt": "2026-11-29T11:00:37Z",
+      "topics": [
+        "maths"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/PgYkGjw-qSE/hqdefault.jpg"
     },
     {
       "id": "ZOiHh80n2EI",
@@ -503,7 +534,7 @@
     },
     {
       "id": "IAVZ8p_igiU",
-      "title": "Geologists Blame Everything on Theia",
+      "title": "Geology’s Weirdest Conspiracy Theory",
       "channel": "SciShow",
       "channelId": "UCZYTClx2T1of7BRZ86-8fow",
       "durationSec": 906,
@@ -5475,6 +5506,23 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tIlshNCG6NI/hqdefault.jpg"
+    },
+    {
+      "id": "p60kliiJUTs",
+      "title": "NASA's Northrop Grumman Commercial Resupply Services 25 Launch",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "durationSec": 2673,
+      "publishedAt": "2026-11-29T16:18:14Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/p60kliiJUTs/hqdefault.jpg"
     },
     {
       "id": "nCJQZHBkSsU",
@@ -13208,6 +13256,22 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "UUpipwdqmss",
+      "title": "How to Draw Doctor Doom | Avengers Doomsday",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 563,
+      "publishedAt": "2026-11-29T14:00:16Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/UUpipwdqmss/hqdefault.jpg"
+    },
+    {
       "id": "ESwEDoiPVDQ",
       "title": "How to Draw a Realistic Kitten | Step-by-Step Sketch Tutorial",
       "channel": "Cartooning Club How to Draw",
@@ -13926,22 +13990,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/_Rrky6uRsQM/hqdefault.jpg"
-    },
-    {
-      "id": "Hmh3nfE_zzA",
-      "title": "How to Draw Black Panther | The Avengers",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 503,
-      "publishedAt": "2026-10-16T14:00:01Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Hmh3nfE_zzA/hqdefault.jpg"
     },
     {
       "id": "ahFonPoYs-c",
@@ -30702,6 +30750,21 @@
       "thumbnail": "https://i.ytimg.com/vi/qrwiX7Dc60Q/hqdefault.jpg"
     },
     {
+      "id": "1J2FsgEyl8M",
+      "title": "Who is Coming to Visit Alphaland? 🎅 | Learn to Read and Spell for Kids Compilation | Alphablocks",
+      "channel": "Alphablocks",
+      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+      "durationSec": 1246,
+      "publishedAt": "2026-11-29T12:00:20Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/1J2FsgEyl8M/hqdefault.jpg"
+    },
+    {
       "id": "rlUfhxTQdJA",
       "title": "Let's Get Ready for School Routine | Learn to Read and Spell for Kids Compilation | Alphablocks",
       "channel": "Alphablocks",
@@ -31255,21 +31318,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tBbptgHwOXo/hqdefault.jpg"
-    },
-    {
-      "id": "V40xAHWUcCM",
-      "title": "Learn All About Vowels  | Learn to Read and Spell for Kids Compilation | Alphablocks",
-      "channel": "Alphablocks",
-      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
-      "durationSec": 2534,
-      "publishedAt": "2026-09-05T11:00:35Z",
-      "topics": [
-        "reading"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/V40xAHWUcCM/hqdefault.jpg"
     },
     {
       "id": "EJ2ebxNwVPs",
@@ -38973,7 +39021,7 @@
     },
     {
       "id": "YxvFnlZul0E",
-      "title": "Aftermath of the Siege of Carthage (146 BC) DOCUMENTARY",
+      "title": "Fate of Carthage? - Aftermath of Destruction (146 BC) DOCUMENTARY",
       "channel": "Invicta",
       "channelId": "UCwO-UgquohXwoe7f0e6lMnw",
       "durationSec": 2012,
@@ -40556,6 +40604,22 @@
       "thumbnail": "https://i.ytimg.com/vi/5E1i0_K-apE/hqdefault.jpg"
     },
     {
+      "id": "nl4jHcD3Brg",
+      "title": "Visiting the new High Speed 2 station",
+      "channel": "Jago Hazzard",
+      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
+      "durationSec": 525,
+      "publishedAt": "2026-11-29T12:00:28Z",
+      "topics": [
+        "history",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/nl4jHcD3Brg/hqdefault.jpg"
+    },
+    {
       "id": "a9mmLTrOnwA",
       "title": "The London Museum is back, so what's it like?",
       "channel": "Jago Hazzard",
@@ -41338,22 +41402,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/rR5mQ96VjAc/hqdefault.jpg"
-    },
-    {
-      "id": "GhfEAZYm3Q0",
-      "title": "Why Britain’s railways can’t take the heat ",
-      "channel": "Jago Hazzard",
-      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
-      "durationSec": 554,
-      "publishedAt": "2026-08-05T16:30:19Z",
-      "topics": [
-        "history",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/GhfEAZYm3Q0/hqdefault.jpg"
     },
     {
       "id": "NdGheCcLj-E",
@@ -61947,6 +61995,23 @@
       "thumbnail": "https://i.ytimg.com/vi/IjJWWGPjc-w/hqdefault.jpg"
     },
     {
+      "id": "YsKHhCP7Rts",
+      "title": "What's Inside Dog GPS Collars? (Fi & Tractive)",
+      "channel": "Becky Stern",
+      "channelId": "UCsI_41SZafKtB5qE46WjlQQ",
+      "durationSec": 1870,
+      "publishedAt": "2026-11-29T15:00:24Z",
+      "topics": [
+        "making",
+        "tech",
+        "art"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/YsKHhCP7Rts/hqdefault.jpg"
+    },
+    {
       "id": "RdJuPTXxesU",
       "title": "Making a card-launching purse for Mark Rober's casino",
       "channel": "Becky Stern",
@@ -68112,6 +68177,21 @@
       "thumbnail": "https://i.ytimg.com/vi/A_zQKW8ipL4/hqdefault.jpg"
     },
     {
+      "id": "3H65D2J2YVA",
+      "title": "New Study Finds ~2.5 Billion Year Old Fossils in Ancient Lava Flows",
+      "channel": "GEO GIRL",
+      "channelId": "UC5uH43CVzGWg9XGYGuLwI_w",
+      "durationSec": 605,
+      "publishedAt": "2026-11-29T14:30:29Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3H65D2J2YVA/hqdefault.jpg"
+    },
+    {
       "id": "OkkNRgNvPWE",
       "title": "Shared History of the Appalachians & Scottish Highlands w/@Scottishgeologist",
       "channel": "GEO GIRL",
@@ -68832,19 +68912,20 @@
       "thumbnail": "https://i.ytimg.com/vi/eN_6a1BkvoE/hqdefault.jpg"
     },
     {
-      "id": "T_1ZNtiIbx0",
-      "title": "What Environmental Consulting Could Look Like For You w/Krystal Chin | GEO GIRL",
-      "channel": "GEO GIRL",
-      "channelId": "UC5uH43CVzGWg9XGYGuLwI_w",
-      "durationSec": 2487,
-      "publishedAt": "2025-09-28T13:30:24Z",
+      "id": "4tkez-ycKGs",
+      "title": "Landslide Strikes South Carolina Beach; Geologist Analysis",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 230,
+      "publishedAt": "2026-11-28T22:00:30Z",
       "topics": [
-        "science"
+        "science",
+        "geography"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/T_1ZNtiIbx0/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/4tkez-ycKGs/hqdefault.jpg"
     },
     {
       "id": "4WvZUfa_S3g",
@@ -69581,22 +69662,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/6XTeduNA_KY/hqdefault.jpg"
-    },
-    {
-      "id": "5K5pH3hk3Tw",
-      "title": "This Week in Volcano News; Tokachidake Alert Level Raised, Sirung Erupts",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 356,
-      "publishedAt": "2026-09-15T19:00:24Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/5K5pH3hk3Tw/hqdefault.jpg"
     },
     {
       "id": "lAQzWTjR4Po",
@@ -70430,23 +70495,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/h1xDmM4O9Ek/hqdefault.jpg"
-    },
-    {
-      "id": "fXAUjk467xk",
-      "title": "Alaska's Exotic Bedrock",
-      "channel": "Nick Zentner",
-      "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
-      "durationSec": 3961,
-      "publishedAt": "2026-05-07T03:26:28Z",
-      "topics": [
-        "science",
-        "geography",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/fXAUjk467xk/hqdefault.jpg"
     },
     {
       "id": "TbOQIbEEVtA",
@@ -79128,22 +79176,6 @@
       "thumbnail": "https://i.ytimg.com/vi/FIwjehSYKJg/hqdefault.jpg"
     },
     {
-      "id": "K-sYKF2EwW8",
-      "title": "Marine Biologist Reacts to Polar Bear Footage That Changes Everything",
-      "channel": "KPassionate",
-      "channelId": "UCUvSqEH92Fqn9uw1kmCfLGA",
-      "durationSec": 623,
-      "publishedAt": "2024-05-04T20:57:21Z",
-      "topics": [
-        "animals",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/K-sYKF2EwW8/hqdefault.jpg"
-    },
-    {
       "id": "zZW9awnTNjs",
       "title": "How autonomous underwater robots can monitor ocean health",
       "channel": "MBARI (Monterey Bay Aquarium Research Institute)",
@@ -86989,6 +87021,74 @@
       "thumbnail": "https://i.ytimg.com/vi/af5_QCafS8o/hqdefault.jpg"
     },
     {
+      "id": "frJqCu24BG4",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42897,
+      "publishedAt": "2026-11-29T15:35:06Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/frJqCu24BG4/hqdefault.jpg"
+    },
+    {
+      "id": "dzL0qi1sSTA",
+      "title": "Autumn Kids Yoga LIVE! 🍂 Fall Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-11-29T13:40:31Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/dzL0qi1sSTA/hqdefault.jpg"
+    },
+    {
+      "id": "3FKCkjskmXQ",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-11-29T03:27:25Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3FKCkjskmXQ/hqdefault.jpg"
+    },
+    {
+      "id": "r9O1bytYhqs",
+      "title": "Autumn Kids Yoga LIVE! 🍂 Fall Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-11-29T01:18:49Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/r9O1bytYhqs/hqdefault.jpg"
+    },
+    {
       "id": "IpnT-tX3sbk",
       "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
       "channel": "Cosmic Kids Yoga",
@@ -87242,40 +87342,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/YZi_Dq6_dkA/hqdefault.jpg"
-    },
-    {
-      "id": "OYKhjAtfsPM",
-      "title": "Balloon-Berries | Jaime's Yoga Adventures! | Kids Animated Yoga",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 900,
-      "publishedAt": "2026-10-29T15:00:11Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/OYKhjAtfsPM/hqdefault.jpg"
-    },
-    {
-      "id": "hV2a0GumCQI",
-      "title": "How to Deal with Nightmares | Mindfulness for Kids | Cosmic Kids Zen Den",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 419,
-      "publishedAt": "2026-10-26T15:00:11Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/hV2a0GumCQI/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
@@ -88126,6 +88192,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
+    },
+    {
+      "id": "z2CnxDIxNGk",
+      "title": "Find the Treasure with the Mecha Builders! 🪎🗺️ | Sesame Street Full Episode",
+      "channel": "Sesame Street",
+      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+      "durationSec": 2727,
+      "publishedAt": "2026-11-29T12:30:24Z",
+      "topics": [
+        "reading",
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/z2CnxDIxNGk/hqdefault.jpg"
     },
     {
       "id": "adeEtKFF18E",
