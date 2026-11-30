@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T17:16:06.442Z",
+  "generatedAt": "2026-11-30T21:45:26.031Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -272,21 +272,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ADYpYw8nPYU/hqdefault.jpg"
     },
     {
-      "id": "J1EmFaMyNaA",
-      "title": "Our NEW 80-Piece Marker Set Is Here! 🎉",
-      "channel": "Art for Kids Hub",
-      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "durationSec": 178,
-      "publishedAt": "2026-11-18T15:41:03Z",
-      "topics": [
-        "art"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/J1EmFaMyNaA/hqdefault.jpg"
-    },
-    {
       "id": "PgYkGjw-qSE",
       "title": "'Club Picnic' and More Numberblock Fun! | Learn to Count for Kids Compilation | Numberblocks",
       "channel": "Numberblocks",
@@ -345,21 +330,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/38GsL-5VdKU/hqdefault.jpg"
-    },
-    {
-      "id": "ocBYO3ge0IM",
-      "title": "The Wrong Number | Numberblocks COURSE - Level 2, Orange (S3 E20)",
-      "channel": "Numberblocks",
-      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-      "durationSec": 121,
-      "publishedAt": "2026-11-24T11:00:17Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ocBYO3ge0IM/hqdefault.jpg"
     },
     {
       "id": "1IVlILdETAw",
@@ -458,6 +428,21 @@
       "thumbnail": "https://i.ytimg.com/vi/bw5tzcoEG88/hqdefault.jpg"
     },
     {
+      "id": "pPIfPh8VCcI",
+      "title": "What next for the Millennium Prizes? - Numberphile",
+      "channel": "Numberphile",
+      "channelId": "UCoxcjq-8xIDTYp3uz647V5A",
+      "durationSec": 1426,
+      "publishedAt": "2026-11-30T15:18:19Z",
+      "topics": [
+        "maths"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/pPIfPh8VCcI/hqdefault.jpg"
+    },
+    {
       "id": "FMJrEzK1wz4",
       "title": "\"No-one was close to solving The Riemann Hypothesis\" - Numberphile",
       "channel": "Numberphile",
@@ -503,34 +488,19 @@
       "thumbnail": "https://i.ytimg.com/vi/PjGlt3y-Nco/hqdefault.jpg"
     },
     {
-      "id": "sMZMpsHeFKc",
-      "title": "The Riemann Hypothesis Falls (reaction) - Numberphile",
-      "channel": "Numberphile",
-      "channelId": "UCoxcjq-8xIDTYp3uz647V5A",
-      "durationSec": 813,
-      "publishedAt": "2026-11-20T19:04:28Z",
+      "id": "J8P45fKIeOA",
+      "title": "That Time Albert Einstein Invented a Refrigerator",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 723,
+      "publishedAt": "2026-11-30T18:00:33Z",
       "topics": [
-        "maths"
+        "science"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/sMZMpsHeFKc/hqdefault.jpg"
-    },
-    {
-      "id": "ZCu5KGpCl68",
-      "title": "The Yang-Mills Problem (news) - Numberphile",
-      "channel": "Numberphile",
-      "channelId": "UCoxcjq-8xIDTYp3uz647V5A",
-      "durationSec": 1012,
-      "publishedAt": "2026-11-20T15:44:07Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ZCu5KGpCl68/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/J8P45fKIeOA/hqdefault.jpg"
     },
     {
       "id": "IAVZ8p_igiU",
@@ -578,21 +548,6 @@
       "thumbnail": "https://i.ytimg.com/vi/yuvAjI2B8zo/hqdefault.jpg"
     },
     {
-      "id": "AzF_vkhkBrU",
-      "title": "The Sperm Whale Lubricant Science Still Can’t Beat",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 725,
-      "publishedAt": "2026-11-24T18:00:25Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/AzF_vkhkBrU/hqdefault.jpg"
-    },
-    {
       "id": "zqzk43bSdDI",
       "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
       "channel": "3Blue1Brown",
@@ -609,7 +564,7 @@
     },
     {
       "id": "qbsb9DpdZ6s",
-      "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
+      "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
       "channel": "3Blue1Brown",
       "channelId": "UCYO_jab_esuFRV4b17AJtAw",
       "durationSec": 2245,
@@ -3683,7 +3638,7 @@
     },
     {
       "id": "AfQO0LBwnLM",
-      "title": "Making a Tiny Star in a Bottle",
+      "title": "Making a Tiny Star in a Bottle With Sonoluminescence",
       "channel": "The Action Lab",
       "channelId": "UC1VLQPn9cYSqx8plbk9RxxQ",
       "durationSec": 613,
@@ -4417,6 +4372,21 @@
       "thumbnail": "https://i.ytimg.com/vi/WcHeIJdTmX8/hqdefault.jpg"
     },
     {
+      "id": "gx_4ltO1P5s",
+      "title": "The Most Winning Trees in the World",
+      "channel": "Be Smart",
+      "channelId": "UCH4BNI0-FOK2dMXoFtViWHw",
+      "durationSec": 1286,
+      "publishedAt": "2026-11-30T18:25:33Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/gx_4ltO1P5s/hqdefault.jpg"
+    },
+    {
       "id": "qr57Gm67jQY",
       "title": "The Most Misunderstood Idea in Flight",
       "channel": "Be Smart",
@@ -4835,21 +4805,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/QyOfx-LYYNs/hqdefault.jpg"
-    },
-    {
-      "id": "kOuer8-sIzQ",
-      "title": "The Scientific Lie That Damaged Generations of Men",
-      "channel": "Be Smart",
-      "channelId": "UCH4BNI0-FOK2dMXoFtViWHw",
-      "durationSec": 1281,
-      "publishedAt": "2025-12-18T16:22:29Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/kOuer8-sIzQ/hqdefault.jpg"
     },
     {
       "id": "DoQ5RXflnuY",
@@ -6120,23 +6075,6 @@
       "thumbnail": "https://i.ytimg.com/vi/9wq3VHsL_bE/hqdefault.jpg"
     },
     {
-      "id": "l5OJk1FuEKg",
-      "title": "Nancy Grace Roman Space Telescope Prelaunch News Conference (Aug. 29, 2026)",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "durationSec": 5586,
-      "publishedAt": "2026-08-29T16:34:47Z",
-      "topics": [
-        "space",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/l5OJk1FuEKg/hqdefault.jpg"
-    },
-    {
       "id": "nLspKqYyemM",
       "title": "How Voyager Changed Our View of the Solar System (NASA Archival Footage)",
       "channel": "NASA Jet Propulsion Laboratory",
@@ -6684,7 +6622,7 @@
     },
     {
       "id": "TOJAKmAk3NY",
-      "title": "The Impossible Reality Inside a Black Hole",
+      "title": "The Impossible Reality Inside a Spinning Black Hole",
       "channel": "Astrum",
       "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
       "durationSec": 1517,
@@ -7323,6 +7261,24 @@
       "thumbnail": "https://i.ytimg.com/vi/Y6slPVbwLhI/hqdefault.jpg"
     },
     {
+      "id": "rXba_rlNCjo",
+      "title": "Why Green Mammals Don’t Exist",
+      "channel": "MinuteEarth",
+      "channelId": "UCeiYXex_fwgYDonaTcSIk6w",
+      "durationSec": 197,
+      "publishedAt": "2026-11-30T19:14:05Z",
+      "topics": [
+        "nature",
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/rXba_rlNCjo/hqdefault.jpg"
+    },
+    {
       "id": "wfGo-1kM9OQ",
       "title": "Why Do We Have 3 Or 4 Holes?",
       "channel": "MinuteEarth",
@@ -7699,24 +7655,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/5i1AGIJghZg/hqdefault.jpg"
-    },
-    {
-      "id": "f91p64gOFF0",
-      "title": "Could This Thing *Really* Fly?",
-      "channel": "MinuteEarth",
-      "channelId": "UCeiYXex_fwgYDonaTcSIk6w",
-      "durationSec": 266,
-      "publishedAt": "2026-03-11T18:45:21Z",
-      "topics": [
-        "nature",
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/f91p64gOFF0/hqdefault.jpg"
     },
     {
       "id": "k9hOQCbgd1o",
@@ -11640,6 +11578,23 @@
       "thumbnail": "https://i.ytimg.com/vi/jb9OPM1tUfk/hqdefault.jpg"
     },
     {
+      "id": "893ZtBmpjP8",
+      "title": "How to Draw a Strawberry Cake Slice 🍰 Cute Dessert Art",
+      "channel": "Draw So Cute",
+      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
+      "durationSec": 669,
+      "publishedAt": "2026-11-30T15:00:32Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/893ZtBmpjP8/hqdefault.jpg"
+    },
+    {
       "id": "JYXgamylI00",
       "title": "How to Draw a Christmas Cake Pop 🎁 Cute Holiday Dessert Art",
       "channel": "Draw So Cute",
@@ -12437,23 +12392,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/1MNtzT9gkpI/hqdefault.jpg"
-    },
-    {
-      "id": "zJIecBy0iUs",
-      "title": "How to Draw a Pencil & Eraser | Hallmark Better Together | Cute School Supplies Art",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 599,
-      "publishedAt": "2026-09-16T14:00:14Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/zJIecBy0iUs/hqdefault.jpg"
     },
     {
       "id": "MB7wxd8Bz18",
@@ -13256,6 +13194,38 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "y_UzgRv6tjs",
+      "title": "🔴 LIVE Monday Sketch Tutorial",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 4314,
+      "publishedAt": "2026-11-30T16:00:19Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/y_UzgRv6tjs/hqdefault.jpg"
+    },
+    {
+      "id": "kUIBRLXIA2w",
+      "title": "How to Draw Fred Flintstone | Step-by-Step Drawing Tutorial",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 544,
+      "publishedAt": "2026-11-30T14:00:07Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kUIBRLXIA2w/hqdefault.jpg"
+    },
+    {
       "id": "UUpipwdqmss",
       "title": "How to Draw Doctor Doom | Avengers Doomsday",
       "channel": "Cartooning Club How to Draw",
@@ -13958,38 +13928,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xcWhwkO77UM/hqdefault.jpg"
-    },
-    {
-      "id": "YrvM4dXyoK4",
-      "title": "How to Draw a Realistic Dog | Step-by-Step Drawing Tutorial",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 1897,
-      "publishedAt": "2026-10-18T14:00:30Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/YrvM4dXyoK4/hqdefault.jpg"
-    },
-    {
-      "id": "_Rrky6uRsQM",
-      "title": "How to Draw a Golden Lab Puppy | Realistic Dog Sketch Tutorial",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 1335,
-      "publishedAt": "2026-10-17T14:00:28Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/_Rrky6uRsQM/hqdefault.jpg"
     },
     {
       "id": "ahFonPoYs-c",
@@ -20187,6 +20125,22 @@
       "thumbnail": "https://i.ytimg.com/vi/CJl_relCddQ/hqdefault.jpg"
     },
     {
+      "id": "nwe-BjWfC6c",
+      "title": "Gardeners React to Insane Winter Garden Hacks",
+      "channel": "Epic Gardening",
+      "channelId": "UCSbyncU597LMwb3HhnAI_4w",
+      "durationSec": 814,
+      "publishedAt": "2026-11-30T17:06:47Z",
+      "topics": [
+        "nature",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/nwe-BjWfC6c/hqdefault.jpg"
+    },
+    {
       "id": "bdD2mPzCFrk",
       "title": "Plant These 9 Crops INSTEAD Of Leaving Your Garden Empty",
       "channel": "Epic Gardening",
@@ -20441,22 +20395,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/CuUdvxsPzIU/hqdefault.jpg"
-    },
-    {
-      "id": "gFpFNLmnO_Y",
-      "title": "How Green Tea Is Made | Grow & Tell",
-      "channel": "Epic Gardening",
-      "channelId": "UCSbyncU597LMwb3HhnAI_4w",
-      "durationSec": 1807,
-      "publishedAt": "2026-08-20T21:58:55Z",
-      "topics": [
-        "nature",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/gFpFNLmnO_Y/hqdefault.jpg"
     },
     {
       "id": "U8PGoIjqHPc",
@@ -25940,6 +25878,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UZAiUJKSqfU/hqdefault.jpg"
+    },
+    {
+      "id": "ZuVMcCymtmw",
+      "title": "Geogra-FEED Now!- BORSCH (UKRAINE)",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 151,
+      "publishedAt": "2026-11-29T21:24:49Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ZuVMcCymtmw/hqdefault.jpg"
     },
     {
       "id": "jm4IupnOnOw",
@@ -32790,22 +32744,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xO1599f2DyQ/hqdefault.jpg"
-    },
-    {
-      "id": "5rKPZJtQ26E",
-      "title": "Shakespeare's Language 3 | Kid's Poems and Stories With Michael Rosen",
-      "channel": "Kids’ Poems and Stories With Michael Rosen",
-      "channelId": "UC7D-mXO4kk-XWvH6lBXdrPw",
-      "durationSec": 315,
-      "publishedAt": "2024-07-07T16:45:07Z",
-      "topics": [
-        "reading"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/5rKPZJtQ26E/hqdefault.jpg"
     },
     {
       "id": "TmoHUDeofT0",
@@ -45840,22 +45778,6 @@
       "thumbnail": "https://i.ytimg.com/vi/yAkjV8QvfzI/hqdefault.jpg"
     },
     {
-      "id": "tecOr0Q9edM",
-      "title": "NASA's mind-blowing new space telescope",
-      "channel": "Dr. Becky",
-      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
-      "durationSec": 1197,
-      "publishedAt": "2026-08-13T19:00:21Z",
-      "topics": [
-        "space",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/tecOr0Q9edM/hqdefault.jpg"
-    },
-    {
       "id": "G1aOougM9Sc",
       "title": "biodiesel from bacon fat redemption",
       "channel": "Reactions",
@@ -47780,6 +47702,21 @@
       "thumbnail": "https://i.ytimg.com/vi/jvebwDXmBSw/hqdefault.jpg"
     },
     {
+      "id": "SmKDwG-PyzE",
+      "title": "The Active Periphrastic Construction",
+      "channel": "Professor Dave Explains",
+      "channelId": "UC0cd_-e49hZpWLH3UIwoWRA",
+      "durationSec": 345,
+      "publishedAt": "2026-11-30T15:00:19Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/SmKDwG-PyzE/hqdefault.jpg"
+    },
+    {
       "id": "jG7xARbecIU",
       "title": "Rounding Out the Elephant Graveyard Trilogy",
       "channel": "Professor Dave Explains",
@@ -48513,21 +48450,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Rf8N4crfVe4/hqdefault.jpg"
-    },
-    {
-      "id": "Ntz3-r_yhp0",
-      "title": "Discussion on the Worldviews Podcast (Music Deep Dive, Psychedelics, Italy, Parenting)",
-      "channel": "Professor Dave Explains",
-      "channelId": "UC0cd_-e49hZpWLH3UIwoWRA",
-      "durationSec": 5174,
-      "publishedAt": "2026-09-09T14:00:16Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Ntz3-r_yhp0/hqdefault.jpg"
     },
     {
       "id": "FdKWeB1RYko",
@@ -53265,7 +53187,7 @@
       "title": "Debunking TikTok party tricks that backfire!",
       "channel": "How To Cook That",
       "channelId": "UCsP7Bpw36J666Fct5M8u-ZA",
-      "durationSec": 1152,
+      "durationSec": 1144,
       "publishedAt": "2026-11-27T08:30:01Z",
       "topics": [
         "science",
@@ -59285,6 +59207,21 @@
       "thumbnail": "https://i.ytimg.com/vi/KhBNs0iva1o/hqdefault.jpg"
     },
     {
+      "id": "5TlVIiv1fSg",
+      "title": "It's NOT Just A Phase, Mom - 20 DESIGNS 1 TATTOO",
+      "channel": "Kasey The Golden",
+      "channelId": "UCNwJz8-bLJge72TzJu4ARUA",
+      "durationSec": 1051,
+      "publishedAt": "2026-11-30T17:11:21Z",
+      "topics": [
+        "art"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5TlVIiv1fSg/hqdefault.jpg"
+    },
+    {
       "id": "vNRuS7f3MtI",
       "title": "\"Does This Look Like A...?\" - 20 DESIGNS 1 TATTOO",
       "channel": "Kasey The Golden",
@@ -60003,21 +59940,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/zoRIdpop4hQ/hqdefault.jpg"
-    },
-    {
-      "id": "9e6oxpWFezk",
-      "title": "SLOPPY STYLE with EASY PEEL Pencils",
-      "channel": "Kasey The Golden",
-      "channelId": "UCNwJz8-bLJge72TzJu4ARUA",
-      "durationSec": 736,
-      "publishedAt": "2024-07-27T16:49:34Z",
-      "topics": [
-        "art"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/9e6oxpWFezk/hqdefault.jpg"
     },
     {
       "id": "wtzzVe_jCoc",
@@ -68912,6 +68834,22 @@
       "thumbnail": "https://i.ytimg.com/vi/eN_6a1BkvoE/hqdefault.jpg"
     },
     {
+      "id": "ZesE4f5z0xc",
+      "title": "California Earthquake Update; M5.0 Strikes Los Angeles Region",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 278,
+      "publishedAt": "2026-11-30T20:45:06Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ZesE4f5z0xc/hqdefault.jpg"
+    },
+    {
       "id": "4tkez-ycKGs",
       "title": "Landslide Strikes South Carolina Beach; Geologist Analysis",
       "channel": "GeologyHub",
@@ -69646,22 +69584,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/kTkajJoY50o/hqdefault.jpg"
-    },
-    {
-      "id": "6XTeduNA_KY",
-      "title": "Kilauea Volcano Update; 2 New Vents Erupt, Unusual Activity",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 328,
-      "publishedAt": "2026-09-16T19:00:04Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/6XTeduNA_KY/hqdefault.jpg"
     },
     {
       "id": "lAQzWTjR4Po",
@@ -73727,7 +73649,7 @@
     },
     {
       "id": "58SrtQNt4YE",
-      "title": "America Forgot It's Allowed to Stop Making Coins",
+      "title": "Death to Nickels",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 456,
@@ -73744,7 +73666,7 @@
     },
     {
       "id": "n1KgxqEQn0A",
-      "title": "Zero Is Technically an Amount",
+      "title": "Is The Penny *Finally* Dead?",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 313,
@@ -73761,7 +73683,7 @@
     },
     {
       "id": "1K5oDtVAYzk",
-      "title": "Your Post Code Is the Directions, Not the Destination",
+      "title": "What's the Point of Post Codes?",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 469,
@@ -73829,7 +73751,7 @@
     },
     {
       "id": "lFwwo0W5Ugg",
-      "title": "Minnesota Fixed the Flag I Called the Worst",
+      "title": "Breaking Flag News: Minnesota's Final Three Flags",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 418,
@@ -73846,7 +73768,7 @@
     },
     {
       "id": "z_7N8MFRJkc",
-      "title": "Why I Still Use Paper",
+      "title": "Your New Sidekick (Notepad!)",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 239,
@@ -73880,7 +73802,7 @@
     },
     {
       "id": "bgR3yESAEVE",
-      "title": "In Hexagon Chess, Stalemate Isn't a Draw",
+      "title": "Can Chess, with Hexagons?",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 659,
@@ -73897,7 +73819,7 @@
     },
     {
       "id": "l4w6808wJcU",
-      "title": "There's No Crying in Flag Design",
+      "title": "Does Your Flag Fail? Grey Grades State Flags",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 1133,
@@ -73913,25 +73835,8 @@
       "thumbnail": "https://i.ytimg.com/vi/l4w6808wJcU/hqdefault.jpg"
     },
     {
-      "id": "BHMF-FlkqPw",
-      "title": "Why Most People Can No Longer Comment",
-      "channel": "CGP Grey",
-      "channelId": "UC2C_jShtL725hvbm1arSV9w",
-      "durationSec": 121,
-      "publishedAt": "2023-04-02T17:50:40Z",
-      "topics": [
-        "geography",
-        "history",
-        "tech"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/BHMF-FlkqPw/hqdefault.jpg"
-    },
-    {
       "id": "U0wTDK0VOeY",
-      "title": "The Video Game That Accidentally Gave Antarctica a Flag",
+      "title": "The Coolest 'Country' Flag You Need To Know",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 300,
@@ -73948,7 +73853,7 @@
     },
     {
       "id": "jfOUVYQnuhw",
-      "title": "One Typo, Wrong Continent",
+      "title": "The Maddening Mess of Airport Codes",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 964,
@@ -73965,7 +73870,7 @@
     },
     {
       "id": "8Fn_30AD7Pk",
-      "title": "Highway Numbers Aren’t Names. They’re Coordinates.",
+      "title": "How Interstate Numbers Actually Work",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 510,
@@ -73982,7 +73887,7 @@
     },
     {
       "id": "fSwpe8r50_o",
-      "title": "Why Most Habit Trackers Make Things Worse",
+      "title": "How I Use the Theme System Journal",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 368,
@@ -73999,7 +73904,7 @@
     },
     {
       "id": "d6tgmGqXysM",
-      "title": "I Let Tesla Drive the Most Dangerous Road in America",
+      "title": "Tesla Self-Driving vs 318 Curves",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 404,
@@ -74016,7 +73921,7 @@
     },
     {
       "id": "qEV9qoup2mQ",
-      "title": "Alexander Pope Wrote a 35-Page Takedown of a Historian",
+      "title": "Someone Dead Ruined My Life… Again.",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 1292,
@@ -74033,7 +73938,7 @@
     },
     {
       "id": "9LMr5XTgeyI",
-      "title": "Tiffany: The Name That Cheats Death",
+      "title": "Tiffany: An 800-Year-Old Name",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 536,
@@ -74050,7 +73955,7 @@
     },
     {
       "id": "xJmVuW8atO8",
-      "title": "Watch CGP Grey Interact With Real Humans",
+      "title": "An Unusual Visit to the Science Museum",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 208,
@@ -74067,7 +73972,7 @@
     },
     {
       "id": "_8xhdL8BPvU",
-      "title": "Why Did London Try So Hard to Ban Shark Sculptures?",
+      "title": "Why Did London Try to Ban Shark Sculptures?",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 600,
@@ -74101,7 +74006,7 @@
     },
     {
       "id": "pUF5esTscZI",
-      "title": "A4 Paper Is Too Perfect",
+      "title": "Metric Paper",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 524,
@@ -74118,7 +74023,7 @@
     },
     {
       "id": "qC5h9zcHmPA",
-      "title": "Saying It Clearly Isn't Enough",
+      "title": "Ten Years Later",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 531,
@@ -74135,7 +74040,7 @@
     },
     {
       "id": "FWP41MXLMGY",
-      "title": "Biking Through Pandemic London",
+      "title": "An Empty City Is Eerie Magic",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 944,
@@ -74152,7 +74057,7 @@
     },
     {
       "id": "gqMxf52CCmk",
-      "title": "London Shuts Down for Snow",
+      "title": "London Can't Handle Snow",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 321,
@@ -74169,7 +74074,7 @@
     },
     {
       "id": "lvdlzV69IeY",
-      "title": "Why Resolutions Fail (And What Works Instead)",
+      "title": "The Theme System Journal",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 143,
@@ -74186,7 +74091,7 @@
     },
     {
       "id": "thOifuHs6eY",
-      "title": "Pentagons Are Terrible at One Thing",
+      "title": "Hexagons are the Bestagons",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 567,
@@ -74203,7 +74108,7 @@
     },
     {
       "id": "boezS4C_MFc",
-      "title": "America's Worst-Designed Backup Plan",
+      "title": "Being President: Most Deadly Job in America",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 629,
@@ -74220,7 +74125,7 @@
     },
     {
       "id": "dDYFiq1l5Dg",
-      "title": "Only One Supreme Court Justice Has Ever Been Impeached",
+      "title": "Supreme Court Shenanigans!",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 722,
@@ -74237,7 +74142,7 @@
     },
     {
       "id": "SVmEXdGqO-s",
-      "title": "Why Beating Yourself Up Over Decisions Is Pointless",
+      "title": "Q&A With Grey: Thinking About Lockdowns Edition",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 802,
@@ -74254,7 +74159,7 @@
     },
     {
       "id": "ALaTm6VzTBw",
-      "title": "Two Is the Wrong Number of Days Off",
+      "title": "Weekend Wednesday",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 165,
@@ -74271,7 +74176,7 @@
     },
     {
       "id": "ua4QMFQATco",
-      "title": "One Wrong Fact Undid My Entire Video",
+      "title": "I Made A Catastrophic Error",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 1090,
@@ -74305,7 +74210,7 @@
     },
     {
       "id": "PCeMCwxayp0",
-      "title": "This Abandoned Shed Could Actually End the World",
+      "title": "This Abandoned Shed Could End the World",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 418,
@@ -74322,7 +74227,7 @@
     },
     {
       "id": "COmW6r23zas",
-      "title": "The Electoral College Ruling That Changed Nothing",
+      "title": "Faithless Electors and the Electoral College",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 271,
@@ -74339,7 +74244,7 @@
     },
     {
       "id": "T0fAznO1wA8",
-      "title": "The Pirate Captain Wasn't Really the Boss",
+      "title": "The Business of Piracy",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 441,
@@ -74356,7 +74261,7 @@
     },
     {
       "id": "3YFeE1eDlD0",
-      "title": "Why Surrendering to Pirates Was Actually Genius",
+      "title": "How to Be a Pirate Captain",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 289,
@@ -74390,7 +74295,7 @@
     },
     {
       "id": "snAhsXyO3Ck",
-      "title": "Your Brain Thinks Your Whole Home Is One Room",
+      "title": "Spaceship You",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 659,
@@ -74407,7 +74312,7 @@
     },
     {
       "id": "swx6VyiJ7TI",
-      "title": "Why This Weed Is Almost Impossible to Kill",
+      "title": "Visiting a Tumbleweed Research Lab",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 588,
@@ -74424,7 +74329,7 @@
     },
     {
       "id": "hsWr_JWTZss",
-      "title": "Tumbleweeds Aren't From Here",
+      "title": "The Trouble with Tumbleweed",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 402,
@@ -74441,7 +74346,7 @@
     },
     {
       "id": "NVGuFdX5guE",
-      "title": "You Need a Theme, Not a Goal",
+      "title": "You Need a Theme",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 384,
@@ -74458,7 +74363,7 @@
     },
     {
       "id": "DIssymQvrbU",
-      "title": "YouTube Banned Me for Being Me",
+      "title": "YouTube vs Grey: A Ballad of Accidental Suspension",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 144,
@@ -74475,7 +74380,7 @@
     },
     {
       "id": "kh88fVP2FWQ",
-      "title": "The US Has More Tribes Than the World Has Countries",
+      "title": "'Indian' or 'Native American'?",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 407,
@@ -74492,7 +74397,7 @@
     },
     {
       "id": "tUX-frlNBJY",
-      "title": "Your State Could Give Your Vote to the Other Side",
+      "title": "The Loophole That Could End The Electoral College",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 394,
@@ -74509,7 +74414,7 @@
     },
     {
       "id": "SumDHcnCRuU",
-      "title": "Earth's Closest Neighbor Is Everyone Else's Too",
+      "title": "Which Planet Is the Closest?",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 195,
@@ -74523,6 +74428,23 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/SumDHcnCRuU/hqdefault.jpg"
+    },
+    {
+      "id": "LIS0IFmbZaI",
+      "title": "More Thoughts on the Closest Planet",
+      "channel": "CGP Grey",
+      "channelId": "UC2C_jShtL725hvbm1arSV9w",
+      "durationSec": 210,
+      "publishedAt": "2019-10-30T11:00:04Z",
+      "topics": [
+        "geography",
+        "history",
+        "tech"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LIS0IFmbZaI/hqdefault.jpg"
     },
     {
       "id": "9JTIavxIfYk",
@@ -83133,6 +83055,22 @@
       "thumbnail": "https://i.ytimg.com/vi/H2hJNAqpsQM/hqdefault.jpg"
     },
     {
+      "id": "NM-x5okImOw",
+      "title": "Birds and Water Do NOT Mix | Peep and the Big Wide World",
+      "channel": "Peep and the Big Wide World",
+      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
+      "durationSec": 3800,
+      "publishedAt": "2026-11-30T16:00:08Z",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/NM-x5okImOw/hqdefault.jpg"
+    },
+    {
       "id": "aT8jHJG5STg",
       "title": "Peep and Chirp After a LONG Night | Peep and the Big Wide World",
       "channel": "Peep and the Big Wide World",
@@ -83915,22 +83853,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/aw1HaXCt2Ag/hqdefault.jpg"
-    },
-    {
-      "id": "uJAHiavF2Qg",
-      "title": "In a Bind | Peep and the Big Wide World",
-      "channel": "Peep and the Big Wide World",
-      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
-      "durationSec": 652,
-      "publishedAt": "2026-10-09T15:00:03Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/uJAHiavF2Qg/hqdefault.jpg"
     },
     {
       "id": "FkRCfWudCW0",
@@ -84918,6 +84840,24 @@
       "thumbnail": "https://i.ytimg.com/vi/bilYblVD-3M/hqdefault.jpg"
     },
     {
+      "id": "g7aaw7TEBKM",
+      "title": "CircuitPython Weekly Meeting for November 30, 2026 @circuitpython #circuitpython #adafruit",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 2260,
+      "publishedAt": "2026-11-30T19:59:28Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/g7aaw7TEBKM/hqdefault.jpg"
+    },
+    {
       "id": "rxlB8fLm4XQ",
       "title": "Deep Dive w/ Tim: CircuitPython ZX Spectrum Emulator on Fruit Jam with Cassette Storage",
       "channel": "Adafruit Industries",
@@ -85330,42 +85270,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/0ZgEgsY5_x8/hqdefault.jpg"
-    },
-    {
-      "id": "aF8aGdwNtnI",
-      "title": "3D Hangouts Episode 549 Metro HomeView, Prototypes and Christmas Creeper #3dprinting #adafruit",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 171,
-      "publishedAt": "2026-11-11T20:51:37Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/aF8aGdwNtnI/hqdefault.jpg"
-    },
-    {
-      "id": "hbiF7bFxssY",
-      "title": "FM-1 Flasher demo",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 520,
-      "publishedAt": "2026-11-11T19:36:55Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/hbiF7bFxssY/hqdefault.jpg"
     },
     {
       "id": "NL65Awuv8gU",
@@ -87021,114 +86925,12 @@
       "thumbnail": "https://i.ytimg.com/vi/af5_QCafS8o/hqdefault.jpg"
     },
     {
-      "id": "frJqCu24BG4",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42897,
-      "publishedAt": "2026-11-29T15:35:06Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/frJqCu24BG4/hqdefault.jpg"
-    },
-    {
-      "id": "dzL0qi1sSTA",
-      "title": "Autumn Kids Yoga LIVE! 🍂 Fall Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42900,
-      "publishedAt": "2026-11-29T13:40:31Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/dzL0qi1sSTA/hqdefault.jpg"
-    },
-    {
-      "id": "3FKCkjskmXQ",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42900,
-      "publishedAt": "2026-11-29T03:27:25Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/3FKCkjskmXQ/hqdefault.jpg"
-    },
-    {
-      "id": "r9O1bytYhqs",
-      "title": "Autumn Kids Yoga LIVE! 🍂 Fall Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42898,
-      "publishedAt": "2026-11-29T01:18:49Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/r9O1bytYhqs/hqdefault.jpg"
-    },
-    {
-      "id": "IpnT-tX3sbk",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42900,
-      "publishedAt": "2026-11-28T15:34:45Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/IpnT-tX3sbk/hqdefault.jpg"
-    },
-    {
-      "id": "NK7r1oOgFnI",
-      "title": "Autumn Kids Yoga LIVE! 🍂 Fall Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42897,
-      "publishedAt": "2026-11-28T12:57:22Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/NK7r1oOgFnI/hqdefault.jpg"
-    },
-    {
-      "id": "NbO94HQyOHM",
+      "id": "QUpye0IMc4E",
       "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
       "channel": "Cosmic Kids Yoga",
       "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
       "durationSec": 42896,
-      "publishedAt": "2026-11-28T03:20:01Z",
+      "publishedAt": "2026-11-30T15:28:22Z",
       "topics": [
         "reading",
         "nature"
@@ -87137,32 +86939,15 @@
         "little",
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/NbO94HQyOHM/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/QUpye0IMc4E/hqdefault.jpg"
     },
     {
-      "id": "h7B0ZQ6Ekf4",
+      "id": "5pNnaTrNqro",
       "title": "Autumn Kids Yoga LIVE! 🍂 Fall Yoga Adventure Compilation | Cosmic Kids",
       "channel": "Cosmic Kids Yoga",
       "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42898,
-      "publishedAt": "2026-11-28T00:26:42Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/h7B0ZQ6Ekf4/hqdefault.jpg"
-    },
-    {
-      "id": "dQ37PQkq-zw",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
       "durationSec": 42900,
-      "publishedAt": "2026-11-27T15:26:59Z",
+      "publishedAt": "2026-11-30T14:59:45Z",
       "topics": [
         "reading",
         "nature"
@@ -87171,7 +86956,7 @@
         "little",
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/dQ37PQkq-zw/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/5pNnaTrNqro/hqdefault.jpg"
     },
     {
       "id": "50mx75pr7mE",
@@ -87189,74 +86974,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/50mx75pr7mE/hqdefault.jpg"
-    },
-    {
-      "id": "sHwjTnHVRBo",
-      "title": "Autumn Kids Yoga LIVE! 🍂 Fall Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42899,
-      "publishedAt": "2026-11-27T12:09:37Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/sHwjTnHVRBo/hqdefault.jpg"
-    },
-    {
-      "id": "yzbmjH1FAKs",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42899,
-      "publishedAt": "2026-11-27T03:30:41Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/yzbmjH1FAKs/hqdefault.jpg"
-    },
-    {
-      "id": "3NeK1wXn--4",
-      "title": "Autumn Kids Yoga LIVE! 🍂 Fall Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42898,
-      "publishedAt": "2026-11-26T23:32:28Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/3NeK1wXn--4/hqdefault.jpg"
-    },
-    {
-      "id": "mTKsylltCZw",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42899,
-      "publishedAt": "2026-11-26T15:34:27Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/mTKsylltCZw/hqdefault.jpg"
     },
     {
       "id": "nAxB65X4mnI",
@@ -87342,6 +87059,125 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/YZi_Dq6_dkA/hqdefault.jpg"
+    },
+    {
+      "id": "OYKhjAtfsPM",
+      "title": "Balloon-Berries | Jaime's Yoga Adventures! | Kids Animated Yoga",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 900,
+      "publishedAt": "2026-10-29T15:00:11Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/OYKhjAtfsPM/hqdefault.jpg"
+    },
+    {
+      "id": "hV2a0GumCQI",
+      "title": "How to Deal with Nightmares | Mindfulness for Kids | Cosmic Kids Zen Den",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 419,
+      "publishedAt": "2026-10-26T15:00:11Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/hV2a0GumCQI/hqdefault.jpg"
+    },
+    {
+      "id": "vA_LHyjYR_8",
+      "title": "Halloween Kids Yoga LIVE! Cosmic Kids Halloween Adventure Compilation 👻✨",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-10-23T02:15:15Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/vA_LHyjYR_8/hqdefault.jpg"
+    },
+    {
+      "id": "Q4fyzEm0bOQ",
+      "title": "Mischievous Moles | Jaime's Yoga Adventures! | Kids Animated Yoga",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 907,
+      "publishedAt": "2026-10-20T15:00:33Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Q4fyzEm0bOQ/hqdefault.jpg"
+    },
+    {
+      "id": "wUcqBo4Tbks",
+      "title": "Magic Museum 🏛️ | Kids Yoga Adventure | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 896,
+      "publishedAt": "2026-10-13T13:00:15Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/wUcqBo4Tbks/hqdefault.jpg"
+    },
+    {
+      "id": "nNv2CqXigBg",
+      "title": "Sunny's Kite | Jaime's Yoga Adventures! | Kids Animated Yoga",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 906,
+      "publishedAt": "2026-10-06T15:00:39Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/nNv2CqXigBg/hqdefault.jpg"
+    },
+    {
+      "id": "2-dKLTcCdxg",
+      "title": "Superhero Ultra Yoga 🦸 | 41 Minute Cosmic Kids Yoga Adventure",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 2461,
+      "publishedAt": "2026-10-02T13:00:19Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/2-dKLTcCdxg/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
