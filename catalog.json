@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T17:31:22.337Z",
+  "generatedAt": "2026-12-05T17:35:25.501Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -131,6 +131,38 @@
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
     },
     {
+      "id": "oOLDIXq5n7k",
+      "title": "Nature's Ultimate Hide & Seek Masters! 🦎 Can You Spot Them All? | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 238,
+      "publishedAt": "2026-12-05T15:00:21Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/oOLDIXq5n7k/hqdefault.jpg"
+    },
+    {
+      "id": "WY-Ozrq29VY",
+      "title": "Every Whoa Factor Episode 🦁🐘🦓 | Fun Animal Facts Compilation | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 2988,
+      "publishedAt": "2026-12-05T13:00:39Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/WY-Ozrq29VY/hqdefault.jpg"
+    },
+    {
       "id": "p_aYfeJvghU",
       "title": "How to be the best pet owner! | Awesome Animal Vets | Nat Geo Kids",
       "channel": "Nat Geo Kids",
@@ -211,38 +243,6 @@
       "thumbnail": "https://i.ytimg.com/vi/QM2jXpoRiRs/hqdefault.jpg"
     },
     {
-      "id": "ir2JIqBoF5I",
-      "title": "The Strangest Creatures in the Ocean... They Look Like Aliens! 🐙 | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
-      "durationSec": 180,
-      "publishedAt": "2026-11-28T15:00:21Z",
-      "topics": [
-        "animals",
-        "science"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ir2JIqBoF5I/hqdefault.jpg"
-    },
-    {
-      "id": "OQbxWrbMX0U",
-      "title": "3 Rescue Dogs Find Families to Be Thankful For 🐶💖 | Roman to the Rescue Compilation | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
-      "durationSec": 4044,
-      "publishedAt": "2026-11-28T13:00:16Z",
-      "topics": [
-        "animals",
-        "science"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/OQbxWrbMX0U/hqdefault.jpg"
-    },
-    {
       "id": "VBpTerm0YpY",
       "title": "How To Draw A Funny Christmas Cactus",
       "channel": "Art for Kids Hub",
@@ -273,19 +273,19 @@
       "thumbnail": "https://i.ytimg.com/vi/0xyQK-nkevw/hqdefault.jpg"
     },
     {
-      "id": "8g_6BC_MgZ0",
-      "title": "How To Draw A Christmas Teddy Bear",
-      "channel": "Art for Kids Hub",
-      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "durationSec": 768,
-      "publishedAt": "2026-12-01T16:00:33Z",
+      "id": "grg2RYdqsN0",
+      "title": "The Happy Holidays Numberblocks Special | Learn to Count for Kids | Number Cartoon | Numberblocks",
+      "channel": "Numberblocks",
+      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+      "durationSec": 4829,
+      "publishedAt": "2026-12-05T12:00:06Z",
       "topics": [
-        "art"
+        "maths"
       ],
       "profiles": [
         "little"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/8g_6BC_MgZ0/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/grg2RYdqsN0/hqdefault.jpg"
     },
     {
       "id": "_6mrVtkXgYU",
@@ -316,21 +316,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ez-7TIoReq8/hqdefault.jpg"
-    },
-    {
-      "id": "PgYkGjw-qSE",
-      "title": "'Club Picnic' and More Numberblock Fun! | Learn to Count for Kids Compilation | Numberblocks",
-      "channel": "Numberblocks",
-      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-      "durationSec": 3495,
-      "publishedAt": "2026-11-29T11:00:37Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/PgYkGjw-qSE/hqdefault.jpg"
     },
     {
       "id": "y5uNG-0_HpA",
@@ -429,6 +414,21 @@
       "thumbnail": "https://i.ytimg.com/vi/aDblEBU41nA/hqdefault.jpg"
     },
     {
+      "id": "Iv293b0fy_o",
+      "title": "Gaps Between Gaps - Numberphile",
+      "channel": "Numberphile",
+      "channelId": "UCoxcjq-8xIDTYp3uz647V5A",
+      "durationSec": 1162,
+      "publishedAt": "2026-12-05T15:32:59Z",
+      "topics": [
+        "maths"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Iv293b0fy_o/hqdefault.jpg"
+    },
+    {
       "id": "pPIfPh8VCcI",
       "title": "What next for the Millennium Prizes? - Numberphile",
       "channel": "Numberphile",
@@ -459,19 +459,19 @@
       "thumbnail": "https://i.ytimg.com/vi/FMJrEzK1wz4/hqdefault.jpg"
     },
     {
-      "id": "ViT2FOEr6EI",
-      "title": "This Object Defies Common Sense - Numberphile",
-      "channel": "Numberphile",
-      "channelId": "UCoxcjq-8xIDTYp3uz647V5A",
-      "durationSec": 701,
-      "publishedAt": "2026-11-25T17:40:01Z",
+      "id": "ij1OCs04vQQ",
+      "title": "Everything You Know About Volcanoes Is Wrong",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 714,
+      "publishedAt": "2026-12-04T18:00:28Z",
       "topics": [
-        "maths"
+        "science"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/ViT2FOEr6EI/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/ij1OCs04vQQ/hqdefault.jpg"
     },
     {
       "id": "ZkF2NRlp-9Q",
@@ -517,21 +517,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/bx0glWbuP20/hqdefault.jpg"
-    },
-    {
-      "id": "J8P45fKIeOA",
-      "title": "That Time Albert Einstein Invented a Refrigerator",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 723,
-      "publishedAt": "2026-11-30T18:00:33Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/J8P45fKIeOA/hqdefault.jpg"
     },
     {
       "id": "zqzk43bSdDI",
@@ -670,22 +655,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/fEjvSbI_PT4/hqdefault.jpg"
-    },
-    {
-      "id": "5_Fayfx2NUM",
-      "title": "How I Survived Late-Stage Cancer (A Fun Story)",
-      "channel": "Kurzgesagt – In a Nutshell",
-      "channelId": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "durationSec": 894,
-      "publishedAt": "2026-10-27T15:00:01Z",
-      "topics": [
-        "science",
-        "space"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/5_Fayfx2NUM/hqdefault.jpg"
     },
     {
       "id": "cmGMlzXlbUQ",
@@ -3620,6 +3589,21 @@
       "thumbnail": "https://i.ytimg.com/vi/5glksNTKkZI/hqdefault.jpg"
     },
     {
+      "id": "1bzWdlIgvh8",
+      "title": "This Pile of Sticks Reveals a Strange Truth About AI",
+      "channel": "The Action Lab",
+      "channelId": "UC1VLQPn9cYSqx8plbk9RxxQ",
+      "durationSec": 714,
+      "publishedAt": "2026-12-05T16:02:13Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/1bzWdlIgvh8/hqdefault.jpg"
+    },
+    {
       "id": "AfQO0LBwnLM",
       "title": "Making a Tiny Star in a Bottle With Sonoluminescence",
       "channel": "The Action Lab",
@@ -4338,21 +4322,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/gY6Jr7tB2fU/hqdefault.jpg"
-    },
-    {
-      "id": "WcHeIJdTmX8",
-      "title": "The Chemical That Turns Everything Black",
-      "channel": "The Action Lab",
-      "channelId": "UC1VLQPn9cYSqx8plbk9RxxQ",
-      "durationSec": 672,
-      "publishedAt": "2025-11-01T15:03:00Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/WcHeIJdTmX8/hqdefault.jpg"
     },
     {
       "id": "gx_4ltO1P5s",
@@ -6297,22 +6266,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/z4KrIsRtqaE/hqdefault.jpg"
-    },
-    {
-      "id": "vXWlKrpqpvk",
-      "title": "How to Use NASA’s Eyes on Exoplanets",
-      "channel": "NASA Jet Propulsion Laboratory",
-      "channelId": "UCryGec9PdUCLjpJW2mgCuLw",
-      "durationSec": 162,
-      "publishedAt": "2026-06-12T15:30:10Z",
-      "topics": [
-        "space",
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/vXWlKrpqpvk/hqdefault.jpg"
     },
     {
       "id": "ZsrJxAJLUyc",
@@ -11514,6 +11467,23 @@
       "thumbnail": "https://i.ytimg.com/vi/jb9OPM1tUfk/hqdefault.jpg"
     },
     {
+      "id": "bBqacJE2-jo",
+      "title": "How to Draw and Color Stitch Chocolate Factory Gingerbread Cookie",
+      "channel": "Draw So Cute",
+      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
+      "durationSec": 1318,
+      "publishedAt": "2026-12-05T17:00:21Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/bBqacJE2-jo/hqdefault.jpg"
+    },
+    {
       "id": "2o69lOyuN4A",
       "title": "How to Draw a Cup of Hot Chocolate w/Marshmallows ❤️ Holiday Drink",
       "channel": "Draw So Cute",
@@ -12311,23 +12281,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/HHAgxJpABHM/hqdefault.jpg"
-    },
-    {
-      "id": "ROmpQ1YUnMY",
-      "title": "How to Draw Kuromi MechaGodzilla | Sanrio Godzilla",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 1142,
-      "publishedAt": "2026-09-24T14:00:16Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ROmpQ1YUnMY/hqdefault.jpg"
     },
     {
       "id": "MB7wxd8Bz18",
@@ -13130,12 +13083,28 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
-      "id": "VmkWvmFqlIU",
-      "title": "How to Draw a Holiday Puppy 🔴 LIVE Sketch Tutorial",
+      "id": "eClKKC52DJc",
+      "title": "How to Draw Rudolph the Red Nosed Reindeer | Step-by-Step Sketch Tutorial",
       "channel": "Cartooning Club How to Draw",
       "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 5682,
-      "publishedAt": "2026-12-04T15:42:34Z",
+      "durationSec": 2884,
+      "publishedAt": "2026-12-05T15:00:11Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/eClKKC52DJc/hqdefault.jpg"
+    },
+    {
+      "id": "VmkWvmFqlIU",
+      "title": "How to Draw a Christmas Puppy 🔴 LIVE Sketch Tutorial",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 5686,
+      "publishedAt": "2026-12-05T05:29:44Z",
       "topics": [
         "art",
         "making"
@@ -13832,22 +13801,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mgd5Gd1gSSw/hqdefault.jpg"
-    },
-    {
-      "id": "LzFAOwCqXio",
-      "title": "How to Draw Mouser | Super Mario",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 423,
-      "publishedAt": "2026-10-26T14:00:26Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/LzFAOwCqXio/hqdefault.jpg"
     },
     {
       "id": "ahFonPoYs-c",
@@ -14602,6 +14555,23 @@
       "thumbnail": "https://i.ytimg.com/vi/W4JMKgLu0RQ/hqdefault.jpg"
     },
     {
+      "id": "ltdZmjMAodY",
+      "title": "Paper Poinsettia Flower Decoration",
+      "channel": "Red Ted Art (Maggy Woodley)",
+      "channelId": "UCjjRFKvjpU1L1eDmfBWcqig",
+      "durationSec": 432,
+      "publishedAt": "2026-12-05T08:00:36Z",
+      "topics": [
+        "making",
+        "art"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ltdZmjMAodY/hqdefault.jpg"
+    },
+    {
       "id": "eQK_OLbpqI0",
       "title": "Gingerbread Man Wreath from recycled materials",
       "channel": "Red Ted Art (Maggy Woodley)",
@@ -15229,23 +15199,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/kaTsibZVlN4/hqdefault.jpg"
-    },
-    {
-      "id": "FqZX7jOWxWM",
-      "title": "Lamb Puppets from Recycled materials",
-      "channel": "Red Ted Art (Maggy Woodley)",
-      "channelId": "UCjjRFKvjpU1L1eDmfBWcqig",
-      "durationSec": 246,
-      "publishedAt": "2026-03-14T08:00:00Z",
-      "topics": [
-        "making",
-        "art"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/FqZX7jOWxWM/hqdefault.jpg"
     },
     {
       "id": "475v4RiI--U",
@@ -18239,6 +18192,23 @@
       "thumbnail": "https://i.ytimg.com/vi/5UTXz9Xclr4/hqdefault.jpg"
     },
     {
+      "id": "C-ICroU6TbY",
+      "title": "Sea Cucumbers of All Shapes and Sizes on the Abyssal Plain | Nautilus Live",
+      "channel": "EVNautilus",
+      "channelId": "UC1KOOWHthbQVXH2kZue3_xA",
+      "durationSec": 245,
+      "publishedAt": "2026-12-04T20:00:24Z",
+      "topics": [
+        "nature",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/C-ICroU6TbY/hqdefault.jpg"
+    },
+    {
       "id": "9XRzGfDcJO0",
       "title": "Feast of the Deep | Nautilus Live",
       "channel": "EVNautilus",
@@ -19660,6 +19630,23 @@
       "thumbnail": "https://i.ytimg.com/vi/ADMbg3C4UhQ/hqdefault.jpg"
     },
     {
+      "id": "w9xbgNc9SiU",
+      "title": "Real-life BALLOON Animals? (with Steve Mould!) | Maddie Moate",
+      "channel": "Maddie Moate",
+      "channelId": "UCQ0_JQL4wdQd-Xe5hC4PwTg",
+      "durationSec": 506,
+      "publishedAt": "2026-12-05T13:40:36Z",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/w9xbgNc9SiU/hqdefault.jpg"
+    },
+    {
       "id": "jsrzKAC37is",
       "title": "8 EASY Halloween FACE PAINTS for KIDS | Maddie Moate",
       "channel": "Maddie Moate",
@@ -20401,6 +20388,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FP735j4Nk-s/hqdefault.jpg"
+    },
+    {
+      "id": "8bphIfawrjY",
+      "title": "Holiday Slime and Squishies with Handyman Hal | Slime Kitchen Adventure",
+      "channel": "Handyman Hal",
+      "channelId": "UC8KyyhPfL4v2sZGbcGg7b7Q",
+      "durationSec": 1068,
+      "publishedAt": "2026-12-05T11:15:19Z",
+      "topics": [
+        "making",
+        "engineering"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8bphIfawrjY/hqdefault.jpg"
     },
     {
       "id": "yY_TeBiERN0",
@@ -21169,22 +21172,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OzpuAof7Vss/hqdefault.jpg"
-    },
-    {
-      "id": "kqh_Kp9AF7U",
-      "title": "Handyman Hal's Beach Bonfire Adventure with Cool Chris & Mascot Friends! 🔥🏖️🎶",
-      "channel": "Handyman Hal",
-      "channelId": "UC8KyyhPfL4v2sZGbcGg7b7Q",
-      "durationSec": 3669,
-      "publishedAt": "2026-06-11T11:00:00Z",
-      "topics": [
-        "making",
-        "engineering"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/kqh_Kp9AF7U/hqdefault.jpg"
     },
     {
       "id": "0AqxJn_iLxs",
@@ -25765,6 +25752,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/sZ1DL6a1p8A/hqdefault.jpg"
+    },
+    {
+      "id": "jKZg2yN9uD4",
+      "title": "When you do your research in all the wrong ways",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 174,
+      "publishedAt": "2026-12-04T20:12:01Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/jKZg2yN9uD4/hqdefault.jpg"
     },
     {
       "id": "5kh5b0ST29Q",
@@ -30591,6 +30594,21 @@
       "thumbnail": "https://i.ytimg.com/vi/cS0l0jhenuE/hqdefault.jpg"
     },
     {
+      "id": "2X7K01GSN6A",
+      "title": "How to Spell Christmas Themed Words! | Learn to Read and Spell for Kids Compilation | Alphablocks",
+      "channel": "Alphablocks",
+      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+      "durationSec": 2172,
+      "publishedAt": "2026-12-05T12:00:07Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/2X7K01GSN6A/hqdefault.jpg"
+    },
+    {
       "id": "jxNe2VYqfeQ",
       "title": "Alphablock F and the Frosty Snowman | Learn to Read and Spell for Kids Compilation | Alphablocks",
       "channel": "Alphablocks",
@@ -31131,19 +31149,72 @@
       "thumbnail": "https://i.ytimg.com/vi/hWh59GPbt3A/hqdefault.jpg"
     },
     {
-      "id": "5a5QLfcFTeA",
-      "title": "Time to Read! - Go All In 📖🌟 | Alphablocks Phonics Song for Kids | Alphablocks",
-      "channel": "Alphablocks",
-      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
-      "durationSec": 192,
-      "publishedAt": "2026-09-08T16:15:09Z",
+      "id": "M-3KC2kaj64",
+      "title": "Letter Y as a Vowel (UFLI) | Get Ready, Get Set, Let's Learn About the Alphabet! | Jack Hartmann",
+      "channel": "Jack Hartmann Kids Music Channel",
+      "channelId": "UCVcQH8A634mauPrGbWs7QlQ",
+      "durationSec": 231,
+      "publishedAt": "2026-12-05T00:00:33Z",
       "topics": [
-        "reading"
+        "reading",
+        "music",
+        "maths"
       ],
       "profiles": [
         "little"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/5a5QLfcFTeA/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/M-3KC2kaj64/hqdefault.jpg"
+    },
+    {
+      "id": "g8yaAY6it_o",
+      "title": "Letter Y as a Vowel | Get Ready, Get Set, Let's Learn About the Alphabet! | Jack Hartmann",
+      "channel": "Jack Hartmann Kids Music Channel",
+      "channelId": "UCVcQH8A634mauPrGbWs7QlQ",
+      "durationSec": 231,
+      "publishedAt": "2026-12-05T00:00:33Z",
+      "topics": [
+        "reading",
+        "music",
+        "maths"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/g8yaAY6it_o/hqdefault.jpg"
+    },
+    {
+      "id": "YZ9y_APJNZc",
+      "title": "Letter Y (UFLI) | Get Ready, Get Set, Let's Learn About the Alphabet! | Jack Hartmann",
+      "channel": "Jack Hartmann Kids Music Channel",
+      "channelId": "UCVcQH8A634mauPrGbWs7QlQ",
+      "durationSec": 214,
+      "publishedAt": "2026-12-05T00:00:17Z",
+      "topics": [
+        "reading",
+        "music",
+        "maths"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/YZ9y_APJNZc/hqdefault.jpg"
+    },
+    {
+      "id": "VSkYXWP79XM",
+      "title": "Letter Y | Get Ready, Get Set, Let's Learn About the Alphabet! | Jack Hartmann",
+      "channel": "Jack Hartmann Kids Music Channel",
+      "channelId": "UCVcQH8A634mauPrGbWs7QlQ",
+      "durationSec": 214,
+      "publishedAt": "2026-12-05T00:00:05Z",
+      "topics": [
+        "reading",
+        "music",
+        "maths"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/VSkYXWP79XM/hqdefault.jpg"
     },
     {
       "id": "uvaTbhDT8PI",
@@ -31911,74 +31982,6 @@
       "thumbnail": "https://i.ytimg.com/vi/zAdQYB2ZnPI/hqdefault.jpg"
     },
     {
-      "id": "LgCqJkkmm7E",
-      "title": "The Florida Alphabet | UFLI Version | Jack Hartmann",
-      "channel": "Jack Hartmann Kids Music Channel",
-      "channelId": "UCVcQH8A634mauPrGbWs7QlQ",
-      "durationSec": 289,
-      "publishedAt": "2026-08-13T21:00:11Z",
-      "topics": [
-        "reading",
-        "music",
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/LgCqJkkmm7E/hqdefault.jpg"
-    },
-    {
-      "id": "PcJKHBpfO00",
-      "title": "The Florida Alphabet | Jack Hartmann",
-      "channel": "Jack Hartmann Kids Music Channel",
-      "channelId": "UCVcQH8A634mauPrGbWs7QlQ",
-      "durationSec": 289,
-      "publishedAt": "2026-08-13T21:00:02Z",
-      "topics": [
-        "reading",
-        "music",
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/PcJKHBpfO00/hqdefault.jpg"
-    },
-    {
-      "id": "L0Cb6Vg6YUE",
-      "title": "Come Together! | Jack Hartmann ft. @MCGrammarTV",
-      "channel": "Jack Hartmann Kids Music Channel",
-      "channelId": "UCVcQH8A634mauPrGbWs7QlQ",
-      "durationSec": 195,
-      "publishedAt": "2026-08-03T23:00:37Z",
-      "topics": [
-        "reading",
-        "music",
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/L0Cb6Vg6YUE/hqdefault.jpg"
-    },
-    {
-      "id": "WMLv7Qxe6dA",
-      "title": "It's a Learning Day! | Back to School - Start the Day Song for Kids! | Jack Hartmann",
-      "channel": "Jack Hartmann Kids Music Channel",
-      "channelId": "UCVcQH8A634mauPrGbWs7QlQ",
-      "durationSec": 175,
-      "publishedAt": "2026-07-29T23:00:07Z",
-      "topics": [
-        "reading",
-        "music",
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/WMLv7Qxe6dA/hqdefault.jpg"
-    },
-    {
       "id": "NBWQSqKEfRc",
       "title": "Michael Rosen Day Huge Poetry Party Event 2026",
       "channel": "Kids’ Poems and Stories With Michael Rosen",
@@ -32651,6 +32654,21 @@
       "thumbnail": "https://i.ytimg.com/vi/xO1599f2DyQ/hqdefault.jpg"
     },
     {
+      "id": "Z23SW_v_OvI",
+      "title": "The words you can't spell have something in common.",
+      "channel": "RobWords",
+      "channelId": "UC4a9LfdavRlVMaSSWFdIciA",
+      "durationSec": 1295,
+      "publishedAt": "2026-12-05T14:00:20Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Z23SW_v_OvI/hqdefault.jpg"
+    },
+    {
       "id": "TmoHUDeofT0",
       "title": "They said this language was dead.",
       "channel": "RobWords",
@@ -33279,21 +33297,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/IeAx3QZ7eRs/hqdefault.jpg"
-    },
-    {
-      "id": "JLh_H3eGFlM",
-      "title": "The unique Spanish of Gibraltar",
-      "channel": "RobWords",
-      "channelId": "UC4a9LfdavRlVMaSSWFdIciA",
-      "durationSec": 851,
-      "publishedAt": "2024-06-29T14:00:25Z",
-      "topics": [
-        "reading"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/JLh_H3eGFlM/hqdefault.jpg"
     },
     {
       "id": "jpcmKWAmXx4",
@@ -36520,22 +36523,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/C1E500opYHA/hqdefault.jpg"
-    },
-    {
-      "id": "lypcC79k-gg",
-      "title": "Implementing Passkeys in Practice - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 893,
-      "publishedAt": "2026-01-22T17:11:44Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/lypcC79k-gg/hqdefault.jpg"
     },
     {
       "id": "Sg0cEn2-EzQ",
@@ -41328,7 +41315,7 @@
     },
     {
       "id": "0s86kEUxxak",
-      "title": "Amsterdam Just Keeps Getting Awesome",
+      "title": "Amsterdam Just Keeps Getting Awesome (Amsterdam Autoluw)",
       "channel": "Not Just Bikes",
       "channelId": "UC0intLFzLaudFG-xAvUEO-A",
       "durationSec": 1941,
@@ -41437,22 +41424,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/csHdwHTteOw/hqdefault.jpg"
-    },
-    {
-      "id": "Qjp7hqXgInI",
-      "title": "How can a NEW Transit Line be THIS BAD!? (Finch West LRT)",
-      "channel": "Not Just Bikes",
-      "channelId": "UC0intLFzLaudFG-xAvUEO-A",
-      "durationSec": 1407,
-      "publishedAt": "2026-01-18T12:40:56Z",
-      "topics": [
-        "geography",
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Qjp7hqXgInI/hqdefault.jpg"
     },
     {
       "id": "5fK-HtlpS9I",
@@ -45569,22 +45540,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Dt6xkIkDP7g/hqdefault.jpg"
-    },
-    {
-      "id": "G6su3-ljCfM",
-      "title": "Have we FINALLY found a rocky exoplanet with an atmosphere?! | Night Sky News August 2026",
-      "channel": "Dr. Becky",
-      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
-      "durationSec": 1218,
-      "publishedAt": "2026-08-20T19:00:30Z",
-      "topics": [
-        "space",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/G6su3-ljCfM/hqdefault.jpg"
     },
     {
       "id": "G1aOougM9Sc",
@@ -58250,6 +58205,22 @@
       "thumbnail": "https://i.ytimg.com/vi/vZIZqm4kNn0/hqdefault.jpg"
     },
     {
+      "id": "KDbI6UEPg_I",
+      "title": "#DrawWithRob 210 Holly",
+      "channel": "Draw With Rob",
+      "channelId": "UCBpgrJijMpk_pyp9uTbxLdg",
+      "durationSec": 1099,
+      "publishedAt": "2026-12-05T10:00:07Z",
+      "topics": [
+        "art"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/KDbI6UEPg_I/hqdefault.jpg"
+    },
+    {
       "id": "QAnXq6Z1F68",
       "title": "#DrawWithRob *SPECIAL EDITION* Cricket bat and ball",
       "channel": "Draw With Rob",
@@ -59032,22 +59003,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/1PPFL1k2MuU/hqdefault.jpg"
-    },
-    {
-      "id": "KhBNs0iva1o",
-      "title": "#DrawWithRob 162 Realistic Fox",
-      "channel": "Draw With Rob",
-      "channelId": "UCBpgrJijMpk_pyp9uTbxLdg",
-      "durationSec": 2168,
-      "publishedAt": "2024-10-05T09:00:15Z",
-      "topics": [
-        "art"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/KhBNs0iva1o/hqdefault.jpg"
     },
     {
       "id": "5TlVIiv1fSg",
@@ -63715,6 +63670,22 @@
       "thumbnail": "https://i.ytimg.com/vi/OB4jAc2033o/hqdefault.jpg"
     },
     {
+      "id": "-V_CUW6mZTQ",
+      "title": "Indian Tutors are on a Different Level? (LATITY-019)",
+      "channel": "ElectroBOOM",
+      "channelId": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
+      "durationSec": 917,
+      "publishedAt": "2026-12-05T16:00:18Z",
+      "topics": [
+        "science",
+        "engineering"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-V_CUW6mZTQ/hqdefault.jpg"
+    },
+    {
       "id": "onzuuYXSNSc",
       "title": "Investigating the Lightning @museumofscience",
       "channel": "ElectroBOOM",
@@ -64035,24 +64006,8 @@
       "thumbnail": "https://i.ytimg.com/vi/u8s9hpjN25Y/hqdefault.jpg"
     },
     {
-      "id": "rg1xXCzLdQ0",
-      "title": "Canada is Beating US in Electrical Upkeep!",
-      "channel": "ElectroBOOM",
-      "channelId": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "durationSec": 1483,
-      "publishedAt": "2025-07-07T16:00:07Z",
-      "topics": [
-        "science",
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/rg1xXCzLdQ0/hqdefault.jpg"
-    },
-    {
       "id": "KVFkW7RwhkU",
-      "title": "I grew a Date Palm from seed and filmed it for 4 years",
+      "title": "I planted a Date Palm seed and filmed it for 4 years",
       "channel": "Boxlapse",
       "channelId": "UCiL9l2J57t5OG2aZ0huswZw",
       "durationSec": 182,
@@ -65146,6 +65101,22 @@
       "thumbnail": "https://i.ytimg.com/vi/39Qof-_BLCY/hqdefault.jpg"
     },
     {
+      "id": "jr6zUr94rkM",
+      "title": "See Marcus Grow 📚 Read Aloud by the Author | Kids Garden Book",
+      "channel": "Discover, Grow, Bloom with Garden Marcus",
+      "channelId": "UCHqj_0_JZjY7mq7Hctxb9sw",
+      "durationSec": 643,
+      "publishedAt": "2026-12-04T20:41:57Z",
+      "topics": [
+        "nature",
+        "making"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/jr6zUr94rkM/hqdefault.jpg"
+    },
+    {
       "id": "tqRe8KtMPPs",
       "title": "Kids learn respect! 🌱 Nature Activity & Songs | Discover Grow Bloom",
       "channel": "Discover, Grow, Bloom with Garden Marcus",
@@ -65416,6 +65387,22 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/oF3z_tNVllU/hqdefault.jpg"
+    },
+    {
+      "id": "7eXoh7Fe1wc",
+      "title": "The Garden Everyone Said Would Fail (She Proved Them Wrong)",
+      "channel": "GrowVeg",
+      "channelId": "UC9r61qohBg1qgGty4_WzojA",
+      "durationSec": 1375,
+      "publishedAt": "2026-12-05T15:45:33Z",
+      "topics": [
+        "nature",
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/7eXoh7Fe1wc/hqdefault.jpg"
     },
     {
       "id": "SnHdUAT3MuY",
@@ -66024,22 +66011,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/WewmbzY-xSc/hqdefault.jpg"
-    },
-    {
-      "id": "6EeU3aBSup4",
-      "title": "This Little-Known Flower Banishes Pests from Your Garden",
-      "channel": "GrowVeg",
-      "channelId": "UC9r61qohBg1qgGty4_WzojA",
-      "durationSec": 407,
-      "publishedAt": "2026-03-07T15:45:00Z",
-      "topics": [
-        "nature",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/6EeU3aBSup4/hqdefault.jpg"
     },
     {
       "id": "31VfFo2MpJs",
@@ -69446,20 +69417,21 @@
       "thumbnail": "https://i.ytimg.com/vi/0vSEb8Fcf-M/hqdefault.jpg"
     },
     {
-      "id": "aPz3fA1jJbk",
-      "title": "Strong Eruption Occurs at Ambae Volcano; 54,000 Ft Plume, Geologist Analysis",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 329,
-      "publishedAt": "2026-09-09T19:00:20Z",
+      "id": "mXIVbueBlGA",
+      "title": "H.  Sierra Nevada Glaciations",
+      "channel": "Nick Zentner",
+      "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
+      "durationSec": 5770,
+      "publishedAt": "2026-12-03T23:36:45Z",
       "topics": [
         "science",
-        "geography"
+        "geography",
+        "history"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/aPz3fA1jJbk/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/mXIVbueBlGA/hqdefault.jpg"
     },
     {
       "id": "KAEmIbKnLV8",
@@ -73165,6 +73137,23 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/5xxmeInCasM/hqdefault.jpg"
+    },
+    {
+      "id": "v-DINgAp1wE",
+      "title": "I FOUND A TREASURE MAP!",
+      "channel": "Atlas Pro",
+      "channelId": "UCz1oFxMrgrQ82-276UCOU9w",
+      "durationSec": 2684,
+      "publishedAt": "2026-12-05T14:00:13Z",
+      "topics": [
+        "geography",
+        "nature",
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/v-DINgAp1wE/hqdefault.jpg"
     },
     {
       "id": "MKFM3xWhfBU",
@@ -77338,6 +77327,24 @@
       "thumbnail": "https://i.ytimg.com/vi/8wHOFEP-BNw/hqdefault.jpg"
     },
     {
+      "id": "pnyaD9ZUkOU",
+      "title": "Portugal Dive Expedition! | BLUE WORLD DOCUMENTARY",
+      "channel": "BlueWorldTV",
+      "channelId": "UCFH-Qa1s6rQRTrQjFg8N84Q",
+      "durationSec": 2681,
+      "publishedAt": "2026-12-05T15:00:31Z",
+      "topics": [
+        "animals",
+        "nature",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/pnyaD9ZUkOU/hqdefault.jpg"
+    },
+    {
       "id": "2slC7bPf0Tc",
       "title": "Searching for BABY Sand Tiger SHARKS!",
       "channel": "BlueWorldTV",
@@ -78218,24 +78225,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/kGjHPnwW2Pw/hqdefault.jpg"
-    },
-    {
-      "id": "O_D81ObBJf0",
-      "title": "We found the World's Friendliest Grouper!",
-      "channel": "BlueWorldTV",
-      "channelId": "UCFH-Qa1s6rQRTrQjFg8N84Q",
-      "durationSec": 773,
-      "publishedAt": "2023-04-01T13:00:13Z",
-      "topics": [
-        "animals",
-        "nature",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/O_D81ObBJf0/hqdefault.jpg"
     },
     {
       "id": "WkchI_1d968",
@@ -79770,23 +79759,6 @@
       "thumbnail": "https://i.ytimg.com/vi/cpHr1MKIn2c/hqdefault.jpg"
     },
     {
-      "id": "6ueME1DqPpc",
-      "title": "NOAA Ocean Exploration: 2022 Year in Review",
-      "channel": "NOAA Ocean Exploration",
-      "channelId": "UCe_3CoEeinvPMze2u_aENBg",
-      "durationSec": 135,
-      "publishedAt": "2023-03-08T15:08:04Z",
-      "topics": [
-        "exploration",
-        "science",
-        "animals"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/6ueME1DqPpc/hqdefault.jpg"
-    },
-    {
       "id": "wWyB3UKfO0c",
       "title": "Easily understand two-photon microscopy with this unique \"mesoscope\"",
       "channel": "Applied Science",
@@ -80537,6 +80509,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Z2o_Sp2-aBo/hqdefault.jpg"
+    },
+    {
+      "id": "MGB0sJWCgDk",
+      "title": "Top Physics Puzzles of the Week | Episode 23",
+      "channel": "physicsfun",
+      "channelId": "UCVs-1uGf7DWid0GNWgPWLzw",
+      "durationSec": 500,
+      "publishedAt": "2026-12-05T08:16:57Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/MGB0sJWCgDk/hqdefault.jpg"
     },
     {
       "id": "ZO_w3K-M6z4",
@@ -84732,6 +84720,42 @@
       "thumbnail": "https://i.ytimg.com/vi/ZvmhGQi5qQw/hqdefault.jpg"
     },
     {
+      "id": "AZgsZ2XIUYA",
+      "title": "Deep Dive w/Scott: Mailbag #adafruit",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 4381,
+      "publishedAt": "2026-12-05T11:17:55Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/AZgsZ2XIUYA/hqdefault.jpg"
+    },
+    {
+      "id": "j6rHH1JcrM0",
+      "title": "John Park's CircuitPython Parsec: Display Shapes: Hidden Arc Wedges",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 291,
+      "publishedAt": "2026-12-04T18:55:14Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/j6rHH1JcrM0/hqdefault.jpg"
+    },
+    {
       "id": "ioho3CVnni0",
       "title": "An FM-1 Flasher, CircuitPython Chess & Xbox Controller for WLED | Learn Guide Recap #adafruit",
       "channel": "Adafruit Industries",
@@ -85108,42 +85132,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UeWwqKOp5Tw/hqdefault.jpg"
-    },
-    {
-      "id": "avYYFNeN4Lc",
-      "title": "Adafruit Metro ESP32-P4 #adafruit",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 142,
-      "publishedAt": "2026-11-18T05:00:11Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/avYYFNeN4Lc/hqdefault.jpg"
-    },
-    {
-      "id": "uITBXPfppe8",
-      "title": "What's New on Learn This Week? 11/17/26 #adafruit",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 126,
-      "publishedAt": "2026-11-17T17:01:36Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/uITBXPfppe8/hqdefault.jpg"
     },
     {
       "id": "NL65Awuv8gU",
@@ -86799,12 +86787,63 @@
       "thumbnail": "https://i.ytimg.com/vi/af5_QCafS8o/hqdefault.jpg"
     },
     {
+      "id": "Lcnz3uZeucw",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-05T15:21:26Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Lcnz3uZeucw/hqdefault.jpg"
+    },
+    {
+      "id": "rj028MHZWlM",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-05T06:11:45Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/rj028MHZWlM/hqdefault.jpg"
+    },
+    {
+      "id": "ernDi7JQ68Q",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-05T03:28:05Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ernDi7JQ68Q/hqdefault.jpg"
+    },
+    {
       "id": "0FtNuSv-VBQ",
       "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
       "channel": "Cosmic Kids Yoga",
       "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42926,
-      "publishedAt": "2026-12-04T05:32:05Z",
+      "durationSec": 42896,
+      "publishedAt": "2026-12-04T18:01:24Z",
       "topics": [
         "reading",
         "nature"
@@ -87001,23 +87040,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ER0MqatX3ro/hqdefault.jpg"
-    },
-    {
-      "id": "YZi_Dq6_dkA",
-      "title": "Thanksgiving Yoga for Kids - Bongo the Bear | A Cosmic Kids Yoga Adventure!",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 1073,
-      "publishedAt": "2026-11-03T15:30:11Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/YZi_Dq6_dkA/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
@@ -87870,6 +87892,22 @@
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
     },
     {
+      "id": "XhiCkvc6Eog",
+      "title": "The 12 Days of Christmas with Oscar & The Grinch 💚 #sesamestreet",
+      "channel": "Sesame Street",
+      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+      "durationSec": 156,
+      "publishedAt": "2026-12-05T12:30:24Z",
+      "topics": [
+        "reading",
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/XhiCkvc6Eog/hqdefault.jpg"
+    },
+    {
       "id": "8UAz2rMJGhM",
       "title": "Celebrate the Winter Season with Elmo! ❄️ 🌨️ ☃️ | FOUR Sesame Street Full Episodes",
       "channel": "Sesame Street",
@@ -88396,22 +88434,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/boR8mKhXJuI/hqdefault.jpg"
-    },
-    {
-      "id": "KzwKQK_znZg",
-      "title": "Monster on the Street: Nursery Rhyme Karaoke with Elmo & Grover 🎤  | Sesame Street Songs 🎵",
-      "channel": "Sesame Street",
-      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
-      "durationSec": 169,
-      "publishedAt": "2026-10-07T11:30:36Z",
-      "topics": [
-        "reading",
-        "music"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/KzwKQK_znZg/hqdefault.jpg"
     },
     {
       "id": "iqPg_JJqz68",
