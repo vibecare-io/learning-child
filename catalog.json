@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T17:35:25.501Z",
+  "generatedAt": "2026-12-06T17:31:32.754Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -131,6 +131,22 @@
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
     },
     {
+      "id": "0QZpUKDAWYM",
+      "title": "Finding Treasure in Ancient Egypt 🐪 | Lost Treasures of Egypt Full Episode | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 2475,
+      "publishedAt": "2026-12-06T13:00:33Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0QZpUKDAWYM/hqdefault.jpg"
+    },
+    {
       "id": "oOLDIXq5n7k",
       "title": "Nature's Ultimate Hide & Seek Masters! 🦎 Can You Spot Them All? | Nat Geo Kids",
       "channel": "Nat Geo Kids",
@@ -227,22 +243,6 @@
       "thumbnail": "https://i.ytimg.com/vi/IGwGwBMTq6A/hqdefault.jpg"
     },
     {
-      "id": "QM2jXpoRiRs",
-      "title": "This Car is the Ultimate Rock Crawler 🛻 | Mad Scientists Full Episode | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
-      "durationSec": 1358,
-      "publishedAt": "2026-11-29T13:00:21Z",
-      "topics": [
-        "animals",
-        "science"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/QM2jXpoRiRs/hqdefault.jpg"
-    },
-    {
       "id": "VBpTerm0YpY",
       "title": "How To Draw A Funny Christmas Cactus",
       "channel": "Art for Kids Hub",
@@ -271,6 +271,21 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/0xyQK-nkevw/hqdefault.jpg"
+    },
+    {
+      "id": "6gX1p2ayT4c",
+      "title": "The Amazing Nine Enders - What Comes Next? | Learn to Count for Kids | Number Cartoon | Numberblocks",
+      "channel": "Numberblocks",
+      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+      "durationSec": 3806,
+      "publishedAt": "2026-12-06T11:00:01Z",
+      "topics": [
+        "maths"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/6gX1p2ayT4c/hqdefault.jpg"
     },
     {
       "id": "grg2RYdqsN0",
@@ -11467,6 +11482,23 @@
       "thumbnail": "https://i.ytimg.com/vi/jb9OPM1tUfk/hqdefault.jpg"
     },
     {
+      "id": "5R-vhAhx_50",
+      "title": "Color With Me! Christmas Unicorn 🦄🎄 Holiday Cuties Coloring Book",
+      "channel": "Draw So Cute",
+      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
+      "durationSec": 317,
+      "publishedAt": "2026-12-06T16:00:33Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5R-vhAhx_50/hqdefault.jpg"
+    },
+    {
       "id": "bBqacJE2-jo",
       "title": "How to Draw and Color Stitch Chocolate Factory Gingerbread Cookie",
       "channel": "Draw So Cute",
@@ -12264,23 +12296,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mRxLf_bxDRI/hqdefault.jpg"
-    },
-    {
-      "id": "HHAgxJpABHM",
-      "title": "How to Draw Nature Fairy Flora 🌸 Winx Club",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 1049,
-      "publishedAt": "2026-09-25T14:00:05Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/HHAgxJpABHM/hqdefault.jpg"
     },
     {
       "id": "MB7wxd8Bz18",
@@ -13083,6 +13098,38 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "_xzI5UFiL9Q",
+      "title": "How to Draw the Grinch (Drawing with my Subscribers) ",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 3363,
+      "publishedAt": "2026-12-06T16:00:21Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/_xzI5UFiL9Q/hqdefault.jpg"
+    },
+    {
+      "id": "Wo6h8-9wbd4",
+      "title": "How to Draw Deadpool | Step-by-Step Drawing Tutorial",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 516,
+      "publishedAt": "2026-12-06T14:00:28Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Wo6h8-9wbd4/hqdefault.jpg"
+    },
+    {
       "id": "eClKKC52DJc",
       "title": "How to Draw Rudolph the Red Nosed Reindeer | Step-by-Step Sketch Tutorial",
       "channel": "Cartooning Club How to Draw",
@@ -13196,7 +13243,7 @@
     },
     {
       "id": "KnUjb4aqDYA",
-      "title": "How to Draw a Realistic Bear Cub (Step-by-Step)",
+      "title": "This Simple Method Makes Drawings More Realistic",
       "channel": "Cartooning Club How to Draw",
       "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
       "durationSec": 3513,
@@ -13276,7 +13323,7 @@
     },
     {
       "id": "J32lMJ_m_x0",
-      "title": "How to Draw a Koala | Step-by-Step Drawing Tutorial",
+      "title": "How to Draw a Koala (Beginners Must Watch)",
       "channel": "Cartooning Club How to Draw",
       "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
       "durationSec": 3457,
@@ -13484,7 +13531,7 @@
     },
     {
       "id": "CzDbedYEOj0",
-      "title": "How to Draw the Cat in the Hat (Step-by-Step Drawing Tutorial for Beginners)",
+      "title": "How to Draw the Cat in the Hat (Drawing Tutorial for Beginners)",
       "channel": "Cartooning Club How to Draw",
       "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
       "durationSec": 1463,
@@ -13596,7 +13643,7 @@
     },
     {
       "id": "sS3t_l2ASHs",
-      "title": "How to Draw Puss N Boots (Step-by-Step Drawing Tutorial for Beginners)",
+      "title": "How to Draw Puss N Boots (Drawing Tutorial for Beginners)",
       "channel": "Cartooning Club How to Draw",
       "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
       "durationSec": 1292,
@@ -13612,7 +13659,7 @@
     },
     {
       "id": "phs6oaCXGoM",
-      "title": "How to Draw The Grinch | Step-by-Step Realistic Drawing Tutorial",
+      "title": "How to Draw The Grinch (Drawing Tutorial for Beginners)",
       "channel": "Cartooning Club How to Draw",
       "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
       "durationSec": 1162,
@@ -13769,38 +13816,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/YI3twukX06g/hqdefault.jpg"
-    },
-    {
-      "id": "4aRU0q4ezKA",
-      "title": "How to Draw Venom | White Charcoal Sketch Tutorial",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 876,
-      "publishedAt": "2026-10-28T14:00:34Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4aRU0q4ezKA/hqdefault.jpg"
-    },
-    {
-      "id": "mgd5Gd1gSSw",
-      "title": "How to Draw Toothless | Easy Dragon Drawing Tutorial for Beginners",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 430,
-      "publishedAt": "2026-10-27T14:00:06Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/mgd5Gd1gSSw/hqdefault.jpg"
     },
     {
       "id": "ahFonPoYs-c",
@@ -20255,22 +20270,6 @@
       "thumbnail": "https://i.ytimg.com/vi/5_sFgFsI_LQ/hqdefault.jpg"
     },
     {
-      "id": "CuUdvxsPzIU",
-      "title": "12 Crops You Can STILL Plant in September",
-      "channel": "Epic Gardening",
-      "channelId": "UCSbyncU597LMwb3HhnAI_4w",
-      "durationSec": 1761,
-      "publishedAt": "2026-08-27T19:32:47Z",
-      "topics": [
-        "nature",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/CuUdvxsPzIU/hqdefault.jpg"
-    },
-    {
       "id": "U8PGoIjqHPc",
       "title": "Can THIS machine make you happy?",
       "channel": "Kids Invent Stuff",
@@ -25754,6 +25753,38 @@
       "thumbnail": "https://i.ytimg.com/vi/sZ1DL6a1p8A/hqdefault.jpg"
     },
     {
+      "id": "mLEwzyiP404",
+      "title": "So...BOUGAINVILLE is NOT gaining INDEPENDENCE?!",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 846,
+      "publishedAt": "2026-12-06T11:15:43Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mLEwzyiP404/hqdefault.jpg"
+    },
+    {
+      "id": "Z3GAAZpPsug",
+      "title": "The \"MAYA\" map",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 164,
+      "publishedAt": "2026-12-06T00:41:17Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Z3GAAZpPsug/hqdefault.jpg"
+    },
+    {
       "id": "jKZg2yN9uD4",
       "title": "When you do your research in all the wrong ways",
       "channel": "Geography Now",
@@ -27640,6 +27671,21 @@
       "thumbnail": "https://i.ytimg.com/vi/DyWh7jvH7Q0/hqdefault.jpg"
     },
     {
+      "id": "ASNeJ_Mq5zY",
+      "title": "The impact of Ancient Egyptian",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 171,
+      "publishedAt": "2026-12-06T16:38:24Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ASNeJ_Mq5zY/hqdefault.jpg"
+    },
+    {
       "id": "_tYB3ob946Q",
       "title": "How Ancient Egyptian Influenced the World's Languages",
       "channel": "Langfocus",
@@ -28103,21 +28149,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/IrrLyVPN9so/hqdefault.jpg"
-    },
-    {
-      "id": "sfenb3n_iPE",
-      "title": "Comparing Luxembourgish and Hochdeutsch (Standard German)",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 177,
-      "publishedAt": "2026-05-18T15:15:42Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/sfenb3n_iPE/hqdefault.jpg"
     },
     {
       "id": "iN63vWT2ZRI",
@@ -29290,7 +29321,7 @@
     },
     {
       "id": "8NtuztMCyT0",
-      "title": "3 Christmas Books Read Aloud | Santa’s Lost Reindeer | Santa’s Lost Elves | Santa’s Lost Sleigh",
+      "title": "3 Christmas Books Read Aloud | Santa Storytime Compilation",
       "channel": "KidTimeStoryTime",
       "channelId": "UCEPsNDUhUm-7yZhUjQQNqwQ",
       "durationSec": 1477,
@@ -30592,6 +30623,21 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/cS0l0jhenuE/hqdefault.jpg"
+    },
+    {
+      "id": "pgwYlZSHA-A",
+      "title": "Frosty Day Reading for Kids | Learn to Read and Spell for Kids Compilation | Alphablocks",
+      "channel": "Alphablocks",
+      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+      "durationSec": 1711,
+      "publishedAt": "2026-12-06T12:00:04Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/pgwYlZSHA-A/hqdefault.jpg"
     },
     {
       "id": "2X7K01GSN6A",
@@ -36509,22 +36555,6 @@
       "thumbnail": "https://i.ytimg.com/vi/ihvbhwGblQg/hqdefault.jpg"
     },
     {
-      "id": "C1E500opYHA",
-      "title": "Generating 3D Models with Diffusion - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 977,
-      "publishedAt": "2026-01-29T14:00:23Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/C1E500opYHA/hqdefault.jpg"
-    },
-    {
       "id": "Sg0cEn2-EzQ",
       "title": "Why Are There Government Shutdowns?: Crash Course US Government #9",
       "channel": "CrashCourse",
@@ -40386,6 +40416,22 @@
       "thumbnail": "https://i.ytimg.com/vi/5E1i0_K-apE/hqdefault.jpg"
     },
     {
+      "id": "vNGByTkOu2k",
+      "title": "Why are London buses red?",
+      "channel": "Jago Hazzard",
+      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
+      "durationSec": 872,
+      "publishedAt": "2026-12-06T12:00:22Z",
+      "topics": [
+        "history",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/vNGByTkOu2k/hqdefault.jpg"
+    },
+    {
       "id": "4yi3c4STEMY",
       "title": "Oxford Street's Sane and Insane Transport Schemes",
       "channel": "Jago Hazzard",
@@ -41170,20 +41216,20 @@
       "thumbnail": "https://i.ytimg.com/vi/y7soT2wjmpI/hqdefault.jpg"
     },
     {
-      "id": "6A9NkuvAOnQ",
-      "title": "The National Railway Museum at York: Still Worth It?",
-      "channel": "Jago Hazzard",
-      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
-      "durationSec": 730,
-      "publishedAt": "2026-08-12T16:30:29Z",
+      "id": "nUFF0Qzto8k",
+      "title": "This Train Station is SO MUCH Better Now!",
+      "channel": "Not Just Bikes",
+      "channelId": "UC0intLFzLaudFG-xAvUEO-A",
+      "durationSec": 1041,
+      "publishedAt": "2026-12-06T11:26:26Z",
       "topics": [
-        "history",
-        "geography"
+        "geography",
+        "engineering"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/6A9NkuvAOnQ/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/nUFF0Qzto8k/hqdefault.jpg"
     },
     {
       "id": "ff6tBKv91zE",
@@ -41392,38 +41438,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/umgi-CbaSRU/hqdefault.jpg"
-    },
-    {
-      "id": "WJCCDYbK0Gc",
-      "title": "Every Metro System Should be this Beautiful",
-      "channel": "Not Just Bikes",
-      "channelId": "UC0intLFzLaudFG-xAvUEO-A",
-      "durationSec": 1364,
-      "publishedAt": "2026-02-18T15:34:42Z",
-      "topics": [
-        "geography",
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/WJCCDYbK0Gc/hqdefault.jpg"
-    },
-    {
-      "id": "csHdwHTteOw",
-      "title": "Why Google Maps Fails in Amsterdam",
-      "channel": "Not Just Bikes",
-      "channelId": "UC0intLFzLaudFG-xAvUEO-A",
-      "durationSec": 1526,
-      "publishedAt": "2026-02-01T12:08:10Z",
-      "topics": [
-        "geography",
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/csHdwHTteOw/hqdefault.jpg"
     },
     {
       "id": "5fK-HtlpS9I",
@@ -48216,6 +48230,22 @@
       "thumbnail": "https://i.ytimg.com/vi/t8dDvNNzEJE/hqdefault.jpg"
     },
     {
+      "id": "AlhEryGfUFc",
+      "title": "Why CCU Is Meaningless On Roblox",
+      "channel": "AlvinBlox",
+      "channelId": "UCp1R0TBvgM7gj0rwTYULmSA",
+      "durationSec": 612,
+      "publishedAt": "2026-12-05T20:04:40Z",
+      "topics": [
+        "coding",
+        "tech"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/AlhEryGfUFc/hqdefault.jpg"
+    },
+    {
       "id": "FdKWeB1RYko",
       "title": "If I Started Roblox Dev Again, I'd Do This",
       "channel": "AlvinBlox",
@@ -48982,22 +49012,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Zi0_vNL8AYY/hqdefault.jpg"
-    },
-    {
-      "id": "hmaewyY0vHo",
-      "title": "How To Make A Story Game On Roblox - Episode 1",
-      "channel": "AlvinBlox",
-      "channelId": "UCp1R0TBvgM7gj0rwTYULmSA",
-      "durationSec": 2085,
-      "publishedAt": "2021-10-29T18:51:21Z",
-      "topics": [
-        "coding",
-        "tech"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/hmaewyY0vHo/hqdefault.jpg"
     },
     {
       "id": "YngkpicQJqk",
@@ -61715,6 +61729,40 @@
       "thumbnail": "https://i.ytimg.com/vi/IjJWWGPjc-w/hqdefault.jpg"
     },
     {
+      "id": "HWwPC-O2FoA",
+      "title": "Embroidered Christmas Ornament",
+      "channel": "Becky Stern",
+      "channelId": "UCsI_41SZafKtB5qE46WjlQQ",
+      "durationSec": 157,
+      "publishedAt": "2026-12-06T05:00:29Z",
+      "topics": [
+        "making",
+        "tech",
+        "art"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/HWwPC-O2FoA/hqdefault.jpg"
+    },
+    {
+      "id": "fjW5k2yBrO8",
+      "title": "Grandma's Dishes",
+      "channel": "Becky Stern",
+      "channelId": "UCsI_41SZafKtB5qE46WjlQQ",
+      "durationSec": 157,
+      "publishedAt": "2026-12-06T05:00:07Z",
+      "topics": [
+        "making",
+        "tech",
+        "art"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fjW5k2yBrO8/hqdefault.jpg"
+    },
+    {
       "id": "YsKHhCP7Rts",
       "title": "What's Inside Dog GPS Collars? (Fi & Tractive)",
       "channel": "Becky Stern",
@@ -66013,6 +66061,22 @@
       "thumbnail": "https://i.ytimg.com/vi/WewmbzY-xSc/hqdefault.jpg"
     },
     {
+      "id": "cpJRQn6DkEE",
+      "title": "CHRISTMAS WREATH WORKSHOPS / FARM UPDATES",
+      "channel": "Guiding Green Thumbs",
+      "channelId": "UCcgYyMRPW7z4fbJabbSWQ8g",
+      "durationSec": 2147,
+      "publishedAt": "2026-12-06T16:19:57Z",
+      "topics": [
+        "nature",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/cpJRQn6DkEE/hqdefault.jpg"
+    },
+    {
       "id": "31VfFo2MpJs",
       "title": "GUIDING GREEN THUMBS - BEST OF BANTER # 20",
       "channel": "Guiding Green Thumbs",
@@ -66797,22 +66861,6 @@
       "thumbnail": "https://i.ytimg.com/vi/aXyy4WxlAJE/hqdefault.jpg"
     },
     {
-      "id": "xHFtE8x4RHY",
-      "title": "PREPARING OUR PEONY FIELD GARDENS",
-      "channel": "Guiding Green Thumbs",
-      "channelId": "UCcgYyMRPW7z4fbJabbSWQ8g",
-      "durationSec": 2962,
-      "publishedAt": "2025-11-09T16:11:07Z",
-      "topics": [
-        "nature",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/xHFtE8x4RHY/hqdefault.jpg"
-    },
-    {
       "id": "uH5YvCN9QX0",
       "title": "Blue Forest Petrified Wood in Wyoming",
       "channel": "Currently Rockhounding",
@@ -67561,23 +67609,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fCMP1qzAVQQ/hqdefault.jpg"
     },
     {
-      "id": "XBOb3uf9yig",
-      "title": "Unbeatable Deals at the Cedar City Rock & Gem Show",
-      "channel": "Currently Rockhounding",
-      "channelId": "UCoHQzOP2GH5WUiFCIOCX8eQ",
-      "durationSec": 3133,
-      "publishedAt": "2026-03-11T15:00:00Z",
-      "topics": [
-        "science",
-        "exploration",
-        "nature"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/XBOb3uf9yig/hqdefault.jpg"
-    },
-    {
       "id": "vNbxScvfj4A",
       "title": "Geo-Launchpad internship program",
       "channel": "EarthScope Consortium Science",
@@ -67928,6 +67959,21 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/A_zQKW8ipL4/hqdefault.jpg"
+    },
+    {
+      "id": "b6MgWOaIUEs",
+      "title": "How to Know EXACTLY What You're Standing On... | Geologic Maps Explained",
+      "channel": "GEO GIRL",
+      "channelId": "UC5uH43CVzGWg9XGYGuLwI_w",
+      "durationSec": 746,
+      "publishedAt": "2026-12-06T14:30:29Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/b6MgWOaIUEs/hqdefault.jpg"
     },
     {
       "id": "3H65D2J2YVA",
@@ -68650,19 +68696,20 @@
       "thumbnail": "https://i.ytimg.com/vi/c1qZXGvljGU/hqdefault.jpg"
     },
     {
-      "id": "eN_6a1BkvoE",
-      "title": "Why is There a Huge Basaltic Lava Field in The Middle of The Continent? w/@shawnwillsey | GEO GIRL",
-      "channel": "GEO GIRL",
-      "channelId": "UC5uH43CVzGWg9XGYGuLwI_w",
-      "durationSec": 496,
-      "publishedAt": "2025-10-05T13:30:38Z",
+      "id": "ojPj8lRLaik",
+      "title": "The Types of Coal & How to Identify Them",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 157,
+      "publishedAt": "2026-12-05T18:00:38Z",
       "topics": [
-        "science"
+        "science",
+        "geography"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/eN_6a1BkvoE/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/ojPj8lRLaik/hqdefault.jpg"
     },
     {
       "id": "q2jeSg9MlRQ",
@@ -69209,22 +69256,6 @@
       "thumbnail": "https://i.ytimg.com/vi/xvRPpx8fEBk/hqdefault.jpg"
     },
     {
-      "id": "yTB4kQ4kM_M",
-      "title": "The Supervolcano in Arizona; Turkey Creek Caldera",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 365,
-      "publishedAt": "2026-10-02T19:00:16Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/yTB4kQ4kM_M/hqdefault.jpg"
-    },
-    {
       "id": "EuLID7mfsLM",
       "title": "Large Landslide Strikes Nepal, Temporarily Dams River; Geologist Analysis",
       "channel": "GeologyHub",
@@ -69401,12 +69432,12 @@
       "thumbnail": "https://i.ytimg.com/vi/aFTyh7FJ4NI/hqdefault.jpg"
     },
     {
-      "id": "0vSEb8Fcf-M",
-      "title": "These Rocks Aren't Tilted; Why Cross-Bedding Forms",
+      "id": "aPz3fA1jJbk",
+      "title": "Strong Eruption Occurs at Ambae Volcano; 54,000 Ft Plume, Geologist Analysis",
       "channel": "GeologyHub",
       "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 153,
-      "publishedAt": "2026-09-10T19:00:17Z",
+      "durationSec": 329,
+      "publishedAt": "2026-09-09T19:00:20Z",
       "topics": [
         "science",
         "geography"
@@ -69414,15 +69445,15 @@
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/0vSEb8Fcf-M/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/aPz3fA1jJbk/hqdefault.jpg"
     },
     {
       "id": "mXIVbueBlGA",
       "title": "H.  Sierra Nevada Glaciations",
       "channel": "Nick Zentner",
       "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
-      "durationSec": 5770,
-      "publishedAt": "2026-12-03T23:36:45Z",
+      "durationSec": 5785,
+      "publishedAt": "2026-12-06T05:26:15Z",
       "topics": [
         "science",
         "geography",
@@ -78227,6 +78258,22 @@
       "thumbnail": "https://i.ytimg.com/vi/kGjHPnwW2Pw/hqdefault.jpg"
     },
     {
+      "id": "xh4husoR95Q",
+      "title": "The Ultimate ORCA Documentary! A Marine Biologist's Complete Supercut",
+      "channel": "KPassionate",
+      "channelId": "UCUvSqEH92Fqn9uw1kmCfLGA",
+      "durationSec": 6075,
+      "publishedAt": "2026-12-05T17:51:38Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/xh4husoR95Q/hqdefault.jpg"
+    },
+    {
       "id": "WkchI_1d968",
       "title": "The 5 Million-Year-Old Whale Graveyard Discovered on the Ocean Floor",
       "channel": "KPassionate",
@@ -78993,22 +79040,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/SRdHMG7mQ90/hqdefault.jpg"
-    },
-    {
-      "id": "FIwjehSYKJg",
-      "title": "Orcas Aren't Actually Killer Whales?",
-      "channel": "KPassionate",
-      "channelId": "UCUvSqEH92Fqn9uw1kmCfLGA",
-      "durationSec": 523,
-      "publishedAt": "2024-05-25T20:38:03Z",
-      "topics": [
-        "animals",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/FIwjehSYKJg/hqdefault.jpg"
     },
     {
       "id": "zZW9awnTNjs",
@@ -85116,24 +85147,6 @@
       "thumbnail": "https://i.ytimg.com/vi/kfvQubiQ5PM/hqdefault.jpg"
     },
     {
-      "id": "UeWwqKOp5Tw",
-      "title": "Deep Dive w/ Tim: Porting TeensyChess to Metro ESP32-P4",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 3607,
-      "publishedAt": "2026-11-18T05:07:19Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/UeWwqKOp5Tw/hqdefault.jpg"
-    },
-    {
       "id": "NL65Awuv8gU",
       "title": "Atlas on a Roll | Classical Motor Controls and Whole-Body RL | Boston Dynamics",
       "channel": "Boston Dynamics",
@@ -86787,6 +86800,74 @@
       "thumbnail": "https://i.ytimg.com/vi/af5_QCafS8o/hqdefault.jpg"
     },
     {
+      "id": "00ReQImxpOg",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-06T15:27:54Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/00ReQImxpOg/hqdefault.jpg"
+    },
+    {
+      "id": "mfWjLE3xx2I",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-06T07:12:51Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mfWjLE3xx2I/hqdefault.jpg"
+    },
+    {
+      "id": "a4dnPAkmUsQ",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42897,
+      "publishedAt": "2026-12-06T03:23:38Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/a4dnPAkmUsQ/hqdefault.jpg"
+    },
+    {
+      "id": "U717GyctlYs",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-05T18:49:34Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/U717GyctlYs/hqdefault.jpg"
+    },
+    {
       "id": "Lcnz3uZeucw",
       "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
       "channel": "Cosmic Kids Yoga",
@@ -87023,23 +87104,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FbNRtzkGaD4/hqdefault.jpg"
-    },
-    {
-      "id": "ER0MqatX3ro",
-      "title": "Melody Button | Jaime's Yoga Adventures! | Kids Animated Yoga",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 909,
-      "publishedAt": "2026-11-10T16:00:35Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ER0MqatX3ro/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
@@ -87890,6 +87954,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
+    },
+    {
+      "id": "sWmoI02HvTY",
+      "title": "NEW Christmas Songs with Elmo & Friends 🎄 ☃️ 🎁 | 1 HOUR | Sesame Street",
+      "channel": "Sesame Street",
+      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+      "durationSec": 3522,
+      "publishedAt": "2026-12-06T12:30:25Z",
+      "topics": [
+        "reading",
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sWmoI02HvTY/hqdefault.jpg"
     },
     {
       "id": "XhiCkvc6Eog",
