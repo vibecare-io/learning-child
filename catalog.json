@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T17:31:32.754Z",
+  "generatedAt": "2026-12-07T22:14:29.415Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -459,19 +459,19 @@
       "thumbnail": "https://i.ytimg.com/vi/pPIfPh8VCcI/hqdefault.jpg"
     },
     {
-      "id": "FMJrEzK1wz4",
-      "title": "\"No-one was close to solving The Riemann Hypothesis\" - Numberphile",
-      "channel": "Numberphile",
-      "channelId": "UCoxcjq-8xIDTYp3uz647V5A",
-      "durationSec": 1126,
-      "publishedAt": "2026-11-27T22:56:59Z",
+      "id": "ZoIVe7oYn3c",
+      "title": "Why Does February Only Have 28 Days?",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 684,
+      "publishedAt": "2026-12-07T18:00:00Z",
       "topics": [
-        "maths"
+        "science"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/FMJrEzK1wz4/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/ZoIVe7oYn3c/hqdefault.jpg"
     },
     {
       "id": "ij1OCs04vQQ",
@@ -517,21 +517,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/u8N9_CmRQLY/hqdefault.jpg"
-    },
-    {
-      "id": "bx0glWbuP20",
-      "title": "The Himalayas Are Upside Down",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 377,
-      "publishedAt": "2026-12-01T18:00:25Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/bx0glWbuP20/hqdefault.jpg"
     },
     {
       "id": "zqzk43bSdDI",
@@ -594,8 +579,23 @@
       "thumbnail": "https://i.ytimg.com/vi/LKrwhjOI8Nc/hqdefault.jpg"
     },
     {
+      "id": "A_5xGnBny0k",
+      "title": "Stealth is so much weirder than I thought...",
+      "channel": "Veritasium",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "durationSec": 2248,
+      "publishedAt": "2026-12-07T16:43:48Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/A_5xGnBny0k/hqdefault.jpg"
+    },
+    {
       "id": "WbM7GP7QoEM",
-      "title": "Scientists Said This Wave Was Impossible",
+      "title": "Are Rogue Waves Real?",
       "channel": "Veritasium",
       "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
       "durationSec": 1684,
@@ -625,10 +625,10 @@
     },
     {
       "id": "_Jm620Z6wyo",
-      "title": "This AI Company Is Ripping Us Off",
+      "title": "This AI Company Has No Shame",
       "channel": "Kurzgesagt – In a Nutshell",
       "channelId": "UCsXVk37bltHxD1rDPwtNM8Q",
-      "durationSec": 395,
+      "durationSec": 386,
       "publishedAt": "2026-12-03T15:00:01Z",
       "topics": [
         "science",
@@ -5413,6 +5413,23 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tIlshNCG6NI/hqdefault.jpg"
+    },
+    {
+      "id": "sdqmf-ZuWJ4",
+      "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "durationSec": 2902,
+      "publishedAt": "2026-12-07T21:20:28Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sdqmf-ZuWJ4/hqdefault.jpg"
     },
     {
       "id": "Lbnb_HZP9io",
@@ -10666,22 +10683,6 @@
       "thumbnail": "https://i.ytimg.com/vi/tYsbTHejy-w/hqdefault.jpg"
     },
     {
-      "id": "7LVztjlM534",
-      "title": "Can You Do The Pumpkin Rap? 👻 Halloween Music for Kids",
-      "channel": "Mr. Henry's Music World",
-      "channelId": "UCFtJ3FoPlbZ0JZqdfSgdyYQ",
-      "durationSec": 195,
-      "publishedAt": "2026-10-26T11:00:22Z",
-      "topics": [
-        "music"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/7LVztjlM534/hqdefault.jpg"
-    },
-    {
       "id": "4SO5bX6gNn0",
       "title": "Tom Service introduces Beethoven 200: What Makes a Classic?",
       "channel": "Philharmonia Orchestra",
@@ -11194,6 +11195,22 @@
       "thumbnail": "https://i.ytimg.com/vi/sLEXOcO_PUQ/hqdefault.jpg"
     },
     {
+      "id": "XyAYKSyi9ks",
+      "title": "Learning to circuit bend!",
+      "channel": "ANDREW HUANG",
+      "channelId": "UCdcemy56JtVTrsFIOoqvV8g",
+      "durationSec": 620,
+      "publishedAt": "2026-12-07T18:00:08Z",
+      "topics": [
+        "music",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/XyAYKSyi9ks/hqdefault.jpg"
+    },
+    {
       "id": "a1FPoOtrEQk",
       "title": "Vowel synthesis blew my mind",
       "channel": "ANDREW HUANG",
@@ -11352,22 +11369,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/GpybLwr4W4k/hqdefault.jpg"
-    },
-    {
-      "id": "znWQqretNlU",
-      "title": "This isolated island has an amazing studio on it",
-      "channel": "ANDREW HUANG",
-      "channelId": "UCdcemy56JtVTrsFIOoqvV8g",
-      "durationSec": 674,
-      "publishedAt": "2026-08-28T20:11:01Z",
-      "topics": [
-        "music",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/znWQqretNlU/hqdefault.jpg"
     },
     {
       "id": "blWnqtNxhYA",
@@ -13098,6 +13099,22 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "87T2u4F1ClE",
+      "title": "How to Draw Max the Dog 🎁 LIVE Drawing Workshop",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 6253,
+      "publishedAt": "2026-12-07T15:41:10Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/87T2u4F1ClE/hqdefault.jpg"
+    },
+    {
       "id": "_xzI5UFiL9Q",
       "title": "How to Draw the Grinch (Drawing with my Subscribers) ",
       "channel": "Cartooning Club How to Draw",
@@ -13802,12 +13819,12 @@
       "thumbnail": "https://i.ytimg.com/vi/LZ5Kt6lNtO8/hqdefault.jpg"
     },
     {
-      "id": "YI3twukX06g",
-      "title": "How to Draw Greninja | Easy Pokemon Drawing Tutorial for Beginners",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 450,
-      "publishedAt": "2026-10-29T14:00:04Z",
+      "id": "fB36ydEZszQ",
+      "title": "My Rotating 3D Artwork Illusion is INSANE!!",
+      "channel": "Jazza",
+      "channelId": "UCHu2KNu6TtJ0p4hpSW7Yv7Q",
+      "durationSec": 1814,
+      "publishedAt": "2026-12-07T12:44:39Z",
       "topics": [
         "art",
         "making"
@@ -13815,7 +13832,7 @@
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/YI3twukX06g/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/fB36ydEZszQ/hqdefault.jpg"
     },
     {
       "id": "ahFonPoYs-c",
@@ -14552,22 +14569,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ZGvoZRLVX3w/hqdefault.jpg"
-    },
-    {
-      "id": "W4JMKgLu0RQ",
-      "title": "Inventing Pokémon from random shapes!",
-      "channel": "Jazza",
-      "channelId": "UCHu2KNu6TtJ0p4hpSW7Yv7Q",
-      "durationSec": 1236,
-      "publishedAt": "2026-02-06T10:45:29Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/W4JMKgLu0RQ/hqdefault.jpg"
     },
     {
       "id": "ltdZmjMAodY",
@@ -17270,6 +17271,22 @@
       "thumbnail": "https://i.ytimg.com/vi/MKENrJmSQ3Y/hqdefault.jpg"
     },
     {
+      "id": "BEBm-TAS8kc",
+      "title": "When Your Adult Child Calls to Vent, Ask This First",
+      "channel": "The Artful Parent",
+      "channelId": "UCa5A44a4rnjK0ykI8PLxdcA",
+      "durationSec": 449,
+      "publishedAt": "2026-12-07T13:06:05Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/BEBm-TAS8kc/hqdefault.jpg"
+    },
+    {
       "id": "bfBzfuHKIFM",
       "title": "The Viral Tape Craft Kids Can't Put Down",
       "channel": "The Artful Parent",
@@ -19917,23 +19934,6 @@
       "thumbnail": "https://i.ytimg.com/vi/HpmrQy8DsYU/hqdefault.jpg"
     },
     {
-      "id": "5PuesizUzHc",
-      "title": "How Do Christmas Crackers Work?! | Maddie Moate",
-      "channel": "Maddie Moate",
-      "channelId": "UCQ0_JQL4wdQd-Xe5hC4PwTg",
-      "durationSec": 464,
-      "publishedAt": "2025-12-02T09:00:12Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/5PuesizUzHc/hqdefault.jpg"
-    },
-    {
       "id": "LjC0BgCMjG0",
       "title": "The Secret Lives of Larvae | Deep Look",
       "channel": "Deep Look",
@@ -20268,6 +20268,23 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/5_sFgFsI_LQ/hqdefault.jpg"
+    },
+    {
+      "id": "cFF4IWdAjZI",
+      "title": "Christmas Inventions designed by Kids!",
+      "channel": "Kids Invent Stuff",
+      "channelId": "UC-glo52BMvZH9PPUamjGIcw",
+      "durationSec": 3790,
+      "publishedAt": "2026-12-07T16:00:15Z",
+      "topics": [
+        "engineering",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/cFF4IWdAjZI/hqdefault.jpg"
     },
     {
       "id": "U8PGoIjqHPc",
@@ -25753,6 +25770,22 @@
       "thumbnail": "https://i.ytimg.com/vi/sZ1DL6a1p8A/hqdefault.jpg"
     },
     {
+      "id": "Ns23WoPfp-4",
+      "title": "Going to DUBAI and EGYPT",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 147,
+      "publishedAt": "2026-12-07T20:48:57Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Ns23WoPfp-4/hqdefault.jpg"
+    },
+    {
       "id": "mLEwzyiP404",
       "title": "So...BOUGAINVILLE is NOT gaining INDEPENDENCE?!",
       "channel": "Geography Now",
@@ -26279,22 +26312,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/t-STLNcOmvw/hqdefault.jpg"
-    },
-    {
-      "id": "7PFcbPuRSNM",
-      "title": "The ONLY COUNTRY made by FREED SLAVES",
-      "channel": "Geography Now",
-      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
-      "durationSec": 1039,
-      "publishedAt": "2026-10-09T10:55:10Z",
-      "topics": [
-        "geography",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/7PFcbPuRSNM/hqdefault.jpg"
     },
     {
       "id": "3G1wZPeZZTQ",
@@ -28151,6 +28168,22 @@
       "thumbnail": "https://i.ytimg.com/vi/IrrLyVPN9so/hqdefault.jpg"
     },
     {
+      "id": "nkIPptWiD8s",
+      "title": "'The Queen of Chess: How Judit Polgár Changed the Game' read by Sarah Pidgeon",
+      "channel": "StorylineOnline",
+      "channelId": "UCnBdzaRy-Ky9Vh54XJlFz1Q",
+      "durationSec": 610,
+      "publishedAt": "2026-12-07T08:00:27Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/nkIPptWiD8s/hqdefault.jpg"
+    },
+    {
       "id": "iN63vWT2ZRI",
       "title": "'Henry and the Buccaneer Bunnies' read by Jessica Chastain",
       "channel": "StorylineOnline",
@@ -29381,7 +29414,7 @@
     },
     {
       "id": "FDMUYk8Af0Q",
-      "title": "3 Read Aloud Thanksgiving Books | The Great Turkey Race | Amazing Turkey Rescue | Silly Turkey Party",
+      "title": "3 Read Aloud Thanksgiving Books | FUNNY Turkey Stories | 30 Minutes",
       "channel": "KidTimeStoryTime",
       "channelId": "UCEPsNDUhUm-7yZhUjQQNqwQ",
       "durationSec": 1649,
@@ -45124,6 +45157,22 @@
       "thumbnail": "https://i.ytimg.com/vi/yafXRmvls8M/hqdefault.jpg"
     },
     {
+      "id": "fv0nxxdJSlA",
+      "title": "Ranting about the science in Interstellar #shorts",
+      "channel": "Dr. Becky",
+      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
+      "durationSec": 173,
+      "publishedAt": "2026-12-07T16:00:05Z",
+      "topics": [
+        "space",
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fv0nxxdJSlA/hqdefault.jpg"
+    },
+    {
       "id": "ZNzg5tDkNJ4",
       "title": "Astrophysicist breaks down Interstellar",
       "channel": "Dr. Becky",
@@ -47480,6 +47529,21 @@
       "thumbnail": "https://i.ytimg.com/vi/jvebwDXmBSw/hqdefault.jpg"
     },
     {
+      "id": "LYoP1I_D98Y",
+      "title": "Ablative Absolute in Latin",
+      "channel": "Professor Dave Explains",
+      "channelId": "UC0cd_-e49hZpWLH3UIwoWRA",
+      "durationSec": 538,
+      "publishedAt": "2026-12-07T15:00:12Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LYoP1I_D98Y/hqdefault.jpg"
+    },
+    {
       "id": "l6NS8lh9p4U",
       "title": "The Quantum Woo Pseudodocumentary That Brainwashed a Generation",
       "channel": "Professor Dave Explains",
@@ -48213,21 +48277,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/JrkWv5Xsz8k/hqdefault.jpg"
-    },
-    {
-      "id": "t8dDvNNzEJE",
-      "title": "Fourth Declension Nouns in Latin Part 1: Masculine and Feminine Nouns",
-      "channel": "Professor Dave Explains",
-      "channelId": "UC0cd_-e49hZpWLH3UIwoWRA",
-      "durationSec": 404,
-      "publishedAt": "2026-09-14T14:00:29Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/t8dDvNNzEJE/hqdefault.jpg"
     },
     {
       "id": "AlhEryGfUFc",
@@ -68696,6 +68745,22 @@
       "thumbnail": "https://i.ytimg.com/vi/c1qZXGvljGU/hqdefault.jpg"
     },
     {
+      "id": "6rkOf-e7kwk",
+      "title": "This Week in Volcano News; Strong Sheveluch Eruption, Alert Level Raised at Awu",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 315,
+      "publishedAt": "2026-12-06T23:30:05Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/6rkOf-e7kwk/hqdefault.jpg"
+    },
+    {
       "id": "ojPj8lRLaik",
       "title": "The Types of Coal & How to Identify Them",
       "channel": "GeologyHub",
@@ -69430,22 +69495,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/aFTyh7FJ4NI/hqdefault.jpg"
-    },
-    {
-      "id": "aPz3fA1jJbk",
-      "title": "Strong Eruption Occurs at Ambae Volcano; 54,000 Ft Plume, Geologist Analysis",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 329,
-      "publishedAt": "2026-09-09T19:00:20Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/aPz3fA1jJbk/hqdefault.jpg"
     },
     {
       "id": "mXIVbueBlGA",
@@ -82965,6 +83014,37 @@
       "thumbnail": "https://i.ytimg.com/vi/H2hJNAqpsQM/hqdefault.jpg"
     },
     {
+      "id": "GLVhXClV5QU",
+      "title": "Five Little Ducks | Kids Songs | Pancake Manor",
+      "channel": "Pancake Manor - Kids Songs",
+      "channelId": "UCDBQdJsUA9i8Had_jXCP0bg",
+      "durationSec": 230,
+      "publishedAt": "2025-09-10T18:16:06Z",
+      "topics": [
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/GLVhXClV5QU/hqdefault.jpg"
+    },
+    {
+      "id": "yTMIY0tg2rE",
+      "title": "A Lesson From Quack | Peep and the Big Wide World",
+      "channel": "Peep and the Big Wide World",
+      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
+      "durationSec": 3798,
+      "publishedAt": "2026-12-07T16:00:00Z",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/yTMIY0tg2rE/hqdefault.jpg"
+    },
+    {
       "id": "0pWnfGeSG3M",
       "title": "Beavers Are Really Bad With Directions! | Peep and the Big Wide World",
       "channel": "Peep and the Big Wide World",
@@ -83747,22 +83827,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/VNRiVxSKxdU/hqdefault.jpg"
-    },
-    {
-      "id": "5VeH8IYn2Qs",
-      "title": "Where is That Smell Coming From?! | Peep and the Big Wide World",
-      "channel": "Peep and the Big Wide World",
-      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
-      "durationSec": 3818,
-      "publishedAt": "2026-10-11T15:00:15Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/5VeH8IYn2Qs/hqdefault.jpg"
     },
     {
       "id": "FkRCfWudCW0",
@@ -84751,6 +84815,24 @@
       "thumbnail": "https://i.ytimg.com/vi/ZvmhGQi5qQw/hqdefault.jpg"
     },
     {
+      "id": "ShHMbQxzjno",
+      "title": "CircuitPython Weekly Meeting for December 7th, 2026 @circuitpython #circuitpython #adafruit",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 2436,
+      "publishedAt": "2026-12-07T20:03:51Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ShHMbQxzjno/hqdefault.jpg"
+    },
+    {
       "id": "AZgsZ2XIUYA",
       "title": "Deep Dive w/Scott: Mailbag #adafruit",
       "channel": "Adafruit Industries",
@@ -85109,42 +85191,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/2TGSza5XWAY/hqdefault.jpg"
-    },
-    {
-      "id": "GzdKANELDWc",
-      "title": "The #Adafruit Metro features the ESP32-P4 chip from Espressif",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 142,
-      "publishedAt": "2026-11-18T12:17:07Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/GzdKANELDWc/hqdefault.jpg"
-    },
-    {
-      "id": "kfvQubiQ5PM",
-      "title": "JP’s Product Pick of the Week 11/17/26",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 1461,
-      "publishedAt": "2026-11-18T08:32:13Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/kfvQubiQ5PM/hqdefault.jpg"
     },
     {
       "id": "NL65Awuv8gU",
@@ -86800,63 +86846,12 @@
       "thumbnail": "https://i.ytimg.com/vi/af5_QCafS8o/hqdefault.jpg"
     },
     {
-      "id": "00ReQImxpOg",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42900,
-      "publishedAt": "2026-12-06T15:27:54Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/00ReQImxpOg/hqdefault.jpg"
-    },
-    {
-      "id": "mfWjLE3xx2I",
-      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42898,
-      "publishedAt": "2026-12-06T07:12:51Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/mfWjLE3xx2I/hqdefault.jpg"
-    },
-    {
-      "id": "a4dnPAkmUsQ",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42897,
-      "publishedAt": "2026-12-06T03:23:38Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/a4dnPAkmUsQ/hqdefault.jpg"
-    },
-    {
-      "id": "U717GyctlYs",
+      "id": "vpfAOs-qFyY",
       "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
       "channel": "Cosmic Kids Yoga",
       "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
       "durationSec": 42900,
-      "publishedAt": "2026-12-05T18:49:34Z",
+      "publishedAt": "2026-12-07T20:19:36Z",
       "topics": [
         "reading",
         "nature"
@@ -86865,160 +86860,7 @@
         "little",
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/U717GyctlYs/hqdefault.jpg"
-    },
-    {
-      "id": "Lcnz3uZeucw",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42898,
-      "publishedAt": "2026-12-05T15:21:26Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Lcnz3uZeucw/hqdefault.jpg"
-    },
-    {
-      "id": "rj028MHZWlM",
-      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42900,
-      "publishedAt": "2026-12-05T06:11:45Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/rj028MHZWlM/hqdefault.jpg"
-    },
-    {
-      "id": "ernDi7JQ68Q",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42898,
-      "publishedAt": "2026-12-05T03:28:05Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ernDi7JQ68Q/hqdefault.jpg"
-    },
-    {
-      "id": "0FtNuSv-VBQ",
-      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42896,
-      "publishedAt": "2026-12-04T18:01:24Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/0FtNuSv-VBQ/hqdefault.jpg"
-    },
-    {
-      "id": "ZhrmwwLGQVo",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42897,
-      "publishedAt": "2026-12-04T15:29:32Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ZhrmwwLGQVo/hqdefault.jpg"
-    },
-    {
-      "id": "x3bH8UO7dxk",
-      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42896,
-      "publishedAt": "2026-12-04T05:34:46Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/x3bH8UO7dxk/hqdefault.jpg"
-    },
-    {
-      "id": "GAmCQAu6BPs",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42899,
-      "publishedAt": "2026-12-04T03:18:02Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/GAmCQAu6BPs/hqdefault.jpg"
-    },
-    {
-      "id": "hJyHUsdlM2M",
-      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42900,
-      "publishedAt": "2026-12-03T17:08:00Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/hJyHUsdlM2M/hqdefault.jpg"
-    },
-    {
-      "id": "klZXKzYrnVQ",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42896,
-      "publishedAt": "2026-12-03T15:32:50Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/klZXKzYrnVQ/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/vpfAOs-qFyY/hqdefault.jpg"
     },
     {
       "id": "BkRN9WTQcOE",
@@ -87104,6 +86946,40 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FbNRtzkGaD4/hqdefault.jpg"
+    },
+    {
+      "id": "ER0MqatX3ro",
+      "title": "Melody Button | Jaime's Yoga Adventures! | Kids Animated Yoga",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 909,
+      "publishedAt": "2026-11-10T16:00:35Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ER0MqatX3ro/hqdefault.jpg"
+    },
+    {
+      "id": "YZi_Dq6_dkA",
+      "title": "Thanksgiving Yoga for Kids - Bongo the Bear | A Cosmic Kids Yoga Adventure!",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 1073,
+      "publishedAt": "2026-11-03T15:30:11Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/YZi_Dq6_dkA/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
@@ -90335,7 +90211,7 @@
     },
     {
       "id": "GL3YUDYWcTI",
-      "title": "EXTREME HEAT Is Getting Worse, and It Will Reshape Earth FOREVER",
+      "title": "Give Me 79 Minutes And I'll Change How You Think About Extreme Heat Forever",
       "channel": "PBS Terra",
       "channelId": "UCpxYSWgxVt3Pyn1ovXsGQ0g",
       "durationSec": 4795,
