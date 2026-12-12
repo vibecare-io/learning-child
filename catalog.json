@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T02:08:25.598Z",
+  "generatedAt": "2026-12-12T01:58:36.477Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -195,22 +195,6 @@
       "thumbnail": "https://i.ytimg.com/vi/oOLDIXq5n7k/hqdefault.jpg"
     },
     {
-      "id": "WY-Ozrq29VY",
-      "title": "Every Whoa Factor Episode 🦁🐘🦓 | Fun Animal Facts Compilation | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
-      "durationSec": 2988,
-      "publishedAt": "2026-12-05T13:00:39Z",
-      "topics": [
-        "animals",
-        "science"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/WY-Ozrq29VY/hqdefault.jpg"
-    },
-    {
       "id": "ZVuVahZcB1E",
       "title": "How To Draw A Funny Snowman With Penguins | Folding Surprise",
       "channel": "Art for Kids Hub",
@@ -271,6 +255,21 @@
       "thumbnail": "https://i.ytimg.com/vi/VBpTerm0YpY/hqdefault.jpg"
     },
     {
+      "id": "VMZ4r0Zr1O0",
+      "title": "How to Count to 50 for Kids | Learn to Count for Kids Compilation | Number Cartoon | Numberblocks",
+      "channel": "Numberblocks",
+      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+      "durationSec": 4826,
+      "publishedAt": "2026-12-11T11:00:08Z",
+      "topics": [
+        "maths"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/VMZ4r0Zr1O0/hqdefault.jpg"
+    },
+    {
       "id": "rOJbwjubQOk",
       "title": "The Numberblocks Mini Movie Marathon | Learn to Count for Kids | Number Cartoon | Numberblocks",
       "channel": "Numberblocks",
@@ -299,37 +298,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/6gX1p2ayT4c/hqdefault.jpg"
-    },
-    {
-      "id": "grg2RYdqsN0",
-      "title": "The Happy Holidays Numberblocks Special | Learn to Count for Kids | Number Cartoon | Numberblocks",
-      "channel": "Numberblocks",
-      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-      "durationSec": 4829,
-      "publishedAt": "2026-12-05T12:00:06Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/grg2RYdqsN0/hqdefault.jpg"
-    },
-    {
-      "id": "-jPoxBqpT_g",
-      "title": "Can you solve the three kingpins riddle? - Yossi Elran",
-      "channel": "TED-Ed",
-      "channelId": "UCsooa4yRKGN_zEE8iknghZA",
-      "durationSec": 329,
-      "publishedAt": "2026-12-10T16:01:07Z",
-      "topics": [
-        "science",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/-jPoxBqpT_g/hqdefault.jpg"
     },
     {
       "id": "hrISPUpa3sc",
@@ -412,6 +380,22 @@
       "thumbnail": "https://i.ytimg.com/vi/fqL9dt6QHWg/hqdefault.jpg"
     },
     {
+      "id": "dkocGur84i8",
+      "title": "The three words that power every device you own - Lane Gunderman",
+      "channel": "TED-Ed",
+      "channelId": "UCsooa4yRKGN_zEE8iknghZA",
+      "durationSec": 351,
+      "publishedAt": "2026-11-17T16:00:59Z",
+      "topics": [
+        "science",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/dkocGur84i8/hqdefault.jpg"
+    },
+    {
       "id": "Q-vcYjBlAR0",
       "title": "Should Levent Alpöge win the Fields Medal? - Numberphile",
       "channel": "Numberphile",
@@ -457,6 +441,21 @@
       "thumbnail": "https://i.ytimg.com/vi/Iv293b0fy_o/hqdefault.jpg"
     },
     {
+      "id": "UAYFoeL5zDU",
+      "title": "How Many Continents Are There?",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 777,
+      "publishedAt": "2026-12-11T18:00:27Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/UAYFoeL5zDU/hqdefault.jpg"
+    },
+    {
       "id": "OQ1oaTbHDVA",
       "title": "The Mistake That Made Graphene Even Weirder",
       "channel": "SciShow",
@@ -485,36 +484,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mYm0AfJPxG0/hqdefault.jpg"
-    },
-    {
-      "id": "bTy1nu0nYLQ",
-      "title": "Your Body Probably Isn't 98.6 Degrees",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 604,
-      "publishedAt": "2026-12-08T18:00:10Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/bTy1nu0nYLQ/hqdefault.jpg"
-    },
-    {
-      "id": "ZoIVe7oYn3c",
-      "title": "Why Is Our Calendar So Weird?",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 684,
-      "publishedAt": "2026-12-07T18:00:00Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ZoIVe7oYn3c/hqdefault.jpg"
     },
     {
       "id": "tJM1wvycAXg",
@@ -560,21 +529,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/qbsb9DpdZ6s/hqdefault.jpg"
-    },
-    {
-      "id": "0IZcjWtWmDA",
-      "title": "Encoding the encyclopedia on a rod",
-      "channel": "3Blue1Brown",
-      "channelId": "UCYO_jab_esuFRV4b17AJtAw",
-      "durationSec": 132,
-      "publishedAt": "2026-11-17T16:43:03Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/0IZcjWtWmDA/hqdefault.jpg"
     },
     {
       "id": "A_5xGnBny0k",
@@ -3095,7 +3049,7 @@
     },
     {
       "id": "Qltb4iDnizw",
-      "title": "This Pump is Just a Block of Foam",
+      "title": "A Pump With No Moving Parts",
       "channel": "Steve Mould",
       "channelId": "UCEIwxahdLz7bap-VDs9h35A",
       "durationSec": 738,
@@ -4385,7 +4339,7 @@
     },
     {
       "id": "gx_4ltO1P5s",
-      "title": "The Most Winningest Trees in the World",
+      "title": "3 Trees That Push the Limits of Life",
       "channel": "Be Smart",
       "channelId": "UCH4BNI0-FOK2dMXoFtViWHw",
       "durationSec": 1286,
@@ -6361,7 +6315,7 @@
     },
     {
       "id": "OMGK9WWa2oM",
-      "title": "Unveiling Gaia’s biggest data release yet",
+      "title": "Unveiling Gaia’s biggest data release yet (Official ESA broadcast)",
       "channel": "European Space Agency, ESA",
       "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
       "durationSec": 5600,
@@ -6406,7 +6360,7 @@
     },
     {
       "id": "lGgcxqjEqCA",
-      "title": "Revealing Hera's first images of asteroid Dimorphos",
+      "title": "Revealing Hera's first images of asteroid Dimorphos (Official ESA broadcast)",
       "channel": "European Space Agency, ESA",
       "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
       "durationSec": 1620,
@@ -6508,21 +6462,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/G0aJU3BLbWw/hqdefault.jpg"
-    },
-    {
-      "id": "5KKsVymQS3w",
-      "title": "Welcome home, Sophie Adenot",
-      "channel": "European Space Agency, ESA",
-      "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
-      "durationSec": 175,
-      "publishedAt": "2026-10-12T15:00:41Z",
-      "topics": [
-        "space"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/5KKsVymQS3w/hqdefault.jpg"
     },
     {
       "id": "r56K-sqXgt4",
@@ -7197,20 +7136,22 @@
       "thumbnail": "https://i.ytimg.com/vi/ztyMqsc0kIA/hqdefault.jpg"
     },
     {
-      "id": "5FM0upDr4L0",
-      "title": "Perseverance Just Detected an Unexpected Signal on Mars",
-      "channel": "Astrum",
-      "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "durationSec": 1176,
-      "publishedAt": "2026-04-15T16:00:08Z",
+      "id": "C7NEj5te4L4",
+      "title": "Molting Is Horrifying",
+      "channel": "MinuteEarth",
+      "channelId": "UCeiYXex_fwgYDonaTcSIk6w",
+      "durationSec": 170,
+      "publishedAt": "2026-12-11T18:01:05Z",
       "topics": [
-        "space",
-        "exploration"
+        "nature",
+        "science",
+        "geography"
       ],
       "profiles": [
+        "little",
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/5FM0upDr4L0/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/C7NEj5te4L4/hqdefault.jpg"
     },
     {
       "id": "rXba_rlNCjo",
@@ -9657,6 +9598,21 @@
       "thumbnail": "https://i.ytimg.com/vi/aWAOqzudtSM/hqdefault.jpg"
     },
     {
+      "id": "Y1h6hVLMOC4",
+      "title": "Deck the Halls 🎄 Laurie Berkner x Baby Einstein | Christmas Song for Kids",
+      "channel": "The Laurie Berkner Band - Kids Songs",
+      "channelId": "UCQ9o9F8HYJV85XjciUS86_Q",
+      "durationSec": 155,
+      "publishedAt": "2026-12-11T11:01:35Z",
+      "topics": [
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Y1h6hVLMOC4/hqdefault.jpg"
+    },
+    {
       "id": "eR5DOG532eQ",
       "title": "Cozy Fireplace 🔥 Laurie Berkner Christmas Songs for Kids | Living Room Yule Log | 1 Hour 25 Minutes",
       "channel": "The Laurie Berkner Band - Kids Songs",
@@ -11212,7 +11168,7 @@
     },
     {
       "id": "XyAYKSyi9ks",
-      "title": "Learning to circuit bend!",
+      "title": "Turning toys into weird electronic instruments",
       "channel": "ANDREW HUANG",
       "channelId": "UCdcemy56JtVTrsFIOoqvV8g",
       "durationSec": 620,
@@ -11497,6 +11453,23 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/jb9OPM1tUfk/hqdefault.jpg"
+    },
+    {
+      "id": "3B4R9eH4Bhk",
+      "title": "How to Draw Cinnamoroll Reindeer 🎄 Sanrio Cute Holiday Christmas Art",
+      "channel": "Draw So Cute",
+      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
+      "durationSec": 649,
+      "publishedAt": "2026-12-11T15:00:24Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3B4R9eH4Bhk/hqdefault.jpg"
     },
     {
       "id": "NV4DINq2EJs",
@@ -12298,23 +12271,6 @@
       "thumbnail": "https://i.ytimg.com/vi/8uevaZwfkY0/hqdefault.jpg"
     },
     {
-      "id": "w1wKFftxyZM",
-      "title": "How to Draw Astro | Dandy's World",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 546,
-      "publishedAt": "2026-10-01T14:00:11Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/w1wKFftxyZM/hqdefault.jpg"
-    },
-    {
       "id": "MB7wxd8Bz18",
       "title": "Learn to Draw Super Simple Characters! Finny the Shark, The Bumble Nums, & More!",
       "channel": "Super Simple Draw! - How To Draw for Kids",
@@ -13113,6 +13069,22 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
+    },
+    {
+      "id": "cxU5HERTAYE",
+      "title": "How to Draw The Joker | Realistic Sketch Tutorial",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 2549,
+      "publishedAt": "2026-12-11T15:00:07Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/cxU5HERTAYE/hqdefault.jpg"
     },
     {
       "id": "gbft_7AC8dU",
@@ -14521,22 +14493,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/mulnfx1v274/hqdefault.jpg"
-    },
-    {
-      "id": "ZGvoZRLVX3w",
-      "title": "I TRIED Painting FromSoftware Bosses - from ONLY their descriptions...",
-      "channel": "Jazza",
-      "channelId": "UCHu2KNu6TtJ0p4hpSW7Yv7Q",
-      "durationSec": 1613,
-      "publishedAt": "2026-02-20T09:52:27Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ZGvoZRLVX3w/hqdefault.jpg"
     },
     {
       "id": "ltdZmjMAodY",
@@ -18224,6 +18180,23 @@
       "thumbnail": "https://i.ytimg.com/vi/5UTXz9Xclr4/hqdefault.jpg"
     },
     {
+      "id": "_8Y_1wlG5cY",
+      "title": "Nautilus Field Guide: Basalt | Nautilus Live",
+      "channel": "EVNautilus",
+      "channelId": "UC1KOOWHthbQVXH2kZue3_xA",
+      "durationSec": 325,
+      "publishedAt": "2026-12-11T20:00:05Z",
+      "topics": [
+        "nature",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/_8Y_1wlG5cY/hqdefault.jpg"
+    },
+    {
       "id": "C-ICroU6TbY",
       "title": "Sea Cucumbers of All Shapes and Sizes on the Abyssal Plain | Nautilus Live",
       "channel": "EVNautilus",
@@ -21428,6 +21401,22 @@
       "thumbnail": "https://i.ytimg.com/vi/SBcbiFqz3aU/hqdefault.jpg"
     },
     {
+      "id": "vDwLVl_A_Sk",
+      "title": "How do AI Processors Work?",
+      "channel": "Branch Education",
+      "channelId": "UCdp4_l1vPmpN-gDbUwhaRUQ",
+      "durationSec": 1749,
+      "publishedAt": "2026-12-11T13:21:12Z",
+      "topics": [
+        "engineering",
+        "tech"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/vDwLVl_A_Sk/hqdefault.jpg"
+    },
+    {
       "id": "ZZTC_dXcC2o",
       "title": "The 3-Nanometer Air Gap Inside Every Hard Drive",
       "channel": "Branch Education",
@@ -21906,22 +21895,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/_ZKNOKHpqE4/hqdefault.jpg"
-    },
-    {
-      "id": "NKfW8ijmRQ4",
-      "title": "How do Smartphone CPUs Work?  ||  Inside the System on a Chip",
-      "channel": "Branch Education",
-      "channelId": "UCdp4_l1vPmpN-gDbUwhaRUQ",
-      "durationSec": 1496,
-      "publishedAt": "2020-11-24T00:32:58Z",
-      "topics": [
-        "engineering",
-        "tech"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/NKfW8ijmRQ4/hqdefault.jpg"
     },
     {
       "id": "AbNJtcEoqL8",
@@ -25703,6 +25676,22 @@
       "thumbnail": "https://i.ytimg.com/vi/sZ1DL6a1p8A/hqdefault.jpg"
     },
     {
+      "id": "SElnuWnw-Vg",
+      "title": "I was \"offensive\" ...AGAIN (part 2)",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 153,
+      "publishedAt": "2026-12-11T18:24:04Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/SElnuWnw-Vg/hqdefault.jpg"
+    },
+    {
       "id": "64eP0AdCM5Y",
       "title": "The \"8\" Vietnams explained",
       "channel": "Geography Now",
@@ -26277,22 +26266,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/zkTrRmATLQA/hqdefault.jpg"
-    },
-    {
-      "id": "t-STLNcOmvw",
-      "title": "Going back to the motherland…",
-      "channel": "Geography Now",
-      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
-      "durationSec": 120,
-      "publishedAt": "2026-10-15T20:09:09Z",
-      "topics": [
-        "geography",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/t-STLNcOmvw/hqdefault.jpg"
     },
     {
       "id": "3G1wZPeZZTQ",
@@ -29349,6 +29322,21 @@
       "thumbnail": "https://i.ytimg.com/vi/UXdJfDWwt0A/hqdefault.jpg"
     },
     {
+      "id": "OLni7WWJ1J4",
+      "title": "ELF on the Shelf | Where is Jingle McSprinkles? | Christmas Read Aloud",
+      "channel": "KidTimeStoryTime",
+      "channelId": "UCEPsNDUhUm-7yZhUjQQNqwQ",
+      "durationSec": 484,
+      "publishedAt": "2026-12-11T13:30:29Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/OLni7WWJ1J4/hqdefault.jpg"
+    },
+    {
       "id": "DSWPPuc8Y5E",
       "title": "Santa Retires | Funny Christmas Read Aloud | Santa Story",
       "channel": "KidTimeStoryTime",
@@ -30084,21 +30072,6 @@
       "thumbnail": "https://i.ytimg.com/vi/36hj5E-Hx10/hqdefault.jpg"
     },
     {
-      "id": "fDoKPIjnIMU",
-      "title": "Dr Seuss 📍 Oh, the Places You'll Go! | Dr. Seuss read aloud books 🎈",
-      "channel": "KidTimeStoryTime",
-      "channelId": "UCEPsNDUhUm-7yZhUjQQNqwQ",
-      "durationSec": 731,
-      "publishedAt": "2026-05-27T13:00:03Z",
-      "topics": [
-        "reading"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/fDoKPIjnIMU/hqdefault.jpg"
-    },
-    {
       "id": "_UUnWdoqnGk",
       "title": "Jasper G and the Gratitude Jamboree! | Read Aloud Kids Book | Vooks Narrated Storybooks",
       "channel": "Vooks - Stories and Read Alouds for Kids",
@@ -30654,6 +30627,21 @@
       "thumbnail": "https://i.ytimg.com/vi/cS0l0jhenuE/hqdefault.jpg"
     },
     {
+      "id": "JmOIYxr-Z5I",
+      "title": "Let's Make Christmas Gifts | Learn to Read and Spell for Kids Compilation | Alphablocks",
+      "channel": "Alphablocks",
+      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+      "durationSec": 1112,
+      "publishedAt": "2026-12-11T11:00:38Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/JmOIYxr-Z5I/hqdefault.jpg"
+    },
+    {
       "id": "pgwYlZSHA-A",
       "title": "Frosty Day Reading for Kids | Learn to Read and Spell for Kids Compilation | Alphablocks",
       "channel": "Alphablocks",
@@ -31192,21 +31180,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/CT1uR8xbXaA/hqdefault.jpg"
-    },
-    {
-      "id": "6bX8xYMerts",
-      "title": "Long Vowels EW U_E UE | Lesson Twenty Nine - Phonics Made Easy | Alphablocks",
-      "channel": "Alphablocks",
-      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
-      "durationSec": 717,
-      "publishedAt": "2026-09-13T11:00:01Z",
-      "topics": [
-        "reading"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/6bX8xYMerts/hqdefault.jpg"
     },
     {
       "id": "b8oWUpbqaqk",
@@ -36553,22 +36526,6 @@
       "thumbnail": "https://i.ytimg.com/vi/AjQNDCYL5Rg/hqdefault.jpg"
     },
     {
-      "id": "zuZBkTNrv0g",
-      "title": "Digital Signal Processing With Audio Data - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 1016,
-      "publishedAt": "2026-02-10T14:01:50Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/zuZBkTNrv0g/hqdefault.jpg"
-    },
-    {
       "id": "fMvfOWalNKE",
       "title": "Are There Limits to Presidential Power?: Crash Course US Government #10",
       "channel": "CrashCourse",
@@ -40430,6 +40387,22 @@
       "thumbnail": "https://i.ytimg.com/vi/5E1i0_K-apE/hqdefault.jpg"
     },
     {
+      "id": "etCykHTsBHQ",
+      "title": "Why aren’t people taking the bus?",
+      "channel": "Jago Hazzard",
+      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
+      "durationSec": 632,
+      "publishedAt": "2026-12-11T17:30:11Z",
+      "topics": [
+        "history",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/etCykHTsBHQ/hqdefault.jpg"
+    },
+    {
       "id": "McnX8j4l6vs",
       "title": "Driverless Underground Trains... in 1935?",
       "channel": "Jago Hazzard",
@@ -41212,22 +41185,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/3_LOacVDbDM/hqdefault.jpg"
-    },
-    {
-      "id": "IpAohPgMRGs",
-      "title": "Exploring the Trams of Amsterdam",
-      "channel": "Jago Hazzard",
-      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
-      "durationSec": 1047,
-      "publishedAt": "2026-08-16T12:05:49Z",
-      "topics": [
-        "history",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/IpAohPgMRGs/hqdefault.jpg"
     },
     {
       "id": "nUFF0Qzto8k",
@@ -45122,8 +45079,24 @@
       "thumbnail": "https://i.ytimg.com/vi/jEg8EGC-Me0/hqdefault.jpg"
     },
     {
+      "id": "rAP6wcdrkKg",
+      "title": "Are laws of physics changing with time?! #shorts",
+      "channel": "Dr. Becky",
+      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
+      "durationSec": 122,
+      "publishedAt": "2026-12-11T18:00:37Z",
+      "topics": [
+        "space",
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/rAP6wcdrkKg/hqdefault.jpg"
+    },
+    {
       "id": "8SbgDSHuvB4",
-      "title": "Is the fine structure constant actually a CONSTANT? (And how we test it...)",
+      "title": "One little number might break the laws of physics...",
       "channel": "Dr. Becky",
       "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
       "durationSec": 1100,
@@ -47526,6 +47499,21 @@
       "thumbnail": "https://i.ytimg.com/vi/jvebwDXmBSw/hqdefault.jpg"
     },
     {
+      "id": "hb7VFfrtENY",
+      "title": "Apollo 11: First Humans on the Moon",
+      "channel": "Professor Dave Explains",
+      "channelId": "UC0cd_-e49hZpWLH3UIwoWRA",
+      "durationSec": 2010,
+      "publishedAt": "2026-12-11T15:00:03Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/hb7VFfrtENY/hqdefault.jpg"
+    },
+    {
       "id": "-zY52qjSbZs",
       "title": "Hypnotics, Sedatives, and Anxiolytic Drugs",
       "channel": "Professor Dave Explains",
@@ -48261,21 +48249,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Ws_eoNNNucw/hqdefault.jpg"
     },
     {
-      "id": "S-Y3riNnylQ",
-      "title": "Fourth Declension Nouns in Latin Part 2: Neuter Nouns",
-      "channel": "Professor Dave Explains",
-      "channelId": "UC0cd_-e49hZpWLH3UIwoWRA",
-      "durationSec": 190,
-      "publishedAt": "2026-09-21T14:00:38Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/S-Y3riNnylQ/hqdefault.jpg"
-    },
-    {
       "id": "AlhEryGfUFc",
       "title": "Why CCU Is Meaningless On Roblox",
       "channel": "AlvinBlox",
@@ -48994,22 +48967,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/m-fN3ww_PzU/hqdefault.jpg"
-    },
-    {
-      "id": "d-rCh0vjz9Y",
-      "title": "How to make a Tycoon on Roblox (Part 2)",
-      "channel": "AlvinBlox",
-      "channelId": "UCp1R0TBvgM7gj0rwTYULmSA",
-      "durationSec": 2303,
-      "publishedAt": "2023-06-10T20:31:55Z",
-      "topics": [
-        "coding",
-        "tech"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/d-rCh0vjz9Y/hqdefault.jpg"
     },
     {
       "id": "YngkpicQJqk",
@@ -50372,20 +50329,20 @@
       "thumbnail": "https://i.ytimg.com/vi/6C-kVHC3hhg/hqdefault.jpg"
     },
     {
-      "id": "BLBS1iATKds",
-      "title": "How to Get Your Child Interested in Coding",
-      "channel": "CodaKid",
-      "channelId": "UCmosgwMRj1rlOBLFYLIzDcw",
-      "durationSec": 138,
-      "publishedAt": "2021-10-15T23:44:52Z",
+      "id": "XelyN3iVIJA",
+      "title": "FINAL LIFE: Episode 7 - i tried",
+      "channel": "Mumbo Jumbo",
+      "channelId": "UChFur_NwVSbUozOcF_F2kMg",
+      "durationSec": 1885,
+      "publishedAt": "2026-12-11T15:00:13Z",
       "topics": [
-        "coding",
+        "engineering",
         "making"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/BLBS1iATKds/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/XelyN3iVIJA/hqdefault.jpg"
     },
     {
       "id": "EKcs-6THZh0",
@@ -51138,22 +51095,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/08PxdLD16Ds/hqdefault.jpg"
-    },
-    {
-      "id": "Z4tHPyZBC8g",
-      "title": "Hermitcraft 11: Episode 2 - Trying New Things",
-      "channel": "Mumbo Jumbo",
-      "channelId": "UChFur_NwVSbUozOcF_F2kMg",
-      "durationSec": 2529,
-      "publishedAt": "2025-11-14T21:00:49Z",
-      "topics": [
-        "engineering",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Z4tHPyZBC8g/hqdefault.jpg"
     },
     {
       "id": "1kVvpPzjFRs",
@@ -65131,6 +65072,22 @@
       "thumbnail": "https://i.ytimg.com/vi/39Qof-_BLCY/hqdefault.jpg"
     },
     {
+      "id": "zUCPzSYUqRg",
+      "title": "Toilet Paper Roll Seed Planters | Easy Recycled Craft for Kids | Discover Grow Bloom",
+      "channel": "Discover, Grow, Bloom with Garden Marcus",
+      "channelId": "UCHqj_0_JZjY7mq7Hctxb9sw",
+      "durationSec": 787,
+      "publishedAt": "2026-12-11T20:23:03Z",
+      "topics": [
+        "nature",
+        "making"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zUCPzSYUqRg/hqdefault.jpg"
+    },
+    {
       "id": "jr6zUr94rkM",
       "title": "See Marcus Grow 📚 Read Aloud by the Author | Kids Garden Book",
       "channel": "Discover, Grow, Bloom with Garden Marcus",
@@ -69434,8 +69391,8 @@
       "title": "I.  Icicle Creek Glaciations",
       "channel": "Nick Zentner",
       "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
-      "durationSec": 5495,
-      "publishedAt": "2026-12-08T14:50:02Z",
+      "durationSec": 5506,
+      "publishedAt": "2026-12-11T09:26:53Z",
       "topics": [
         "science",
         "geography",
@@ -70261,23 +70218,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/I6mYBEpERks/hqdefault.jpg"
-    },
-    {
-      "id": "vP1ATHNqtwg",
-      "title": "Virtual Reality Geology w/ Eddie Riccio",
-      "channel": "Nick Zentner",
-      "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
-      "durationSec": 326,
-      "publishedAt": "2026-05-28T18:54:53Z",
-      "topics": [
-        "science",
-        "geography",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/vP1ATHNqtwg/hqdefault.jpg"
     },
     {
       "id": "TbOQIbEEVtA",
@@ -71922,6 +71862,21 @@
       "thumbnail": "https://i.ytimg.com/vi/5nCOi8DsA0A/hqdefault.jpg"
     },
     {
+      "id": "fnXWpJGxcgI",
+      "title": "2-Minute Neuroscience: EPSPs and IPSPs",
+      "channel": "Neuroscientifically Challenged",
+      "channelId": "UCUgZq9PkDp1xaEivtcfJPSg",
+      "durationSec": 120,
+      "publishedAt": "2026-12-11T20:32:54Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fnXWpJGxcgI/hqdefault.jpg"
+    },
+    {
       "id": "bfC9EMxfDHU",
       "title": "2-Minute Neuroscience: Synaptogenesis",
       "channel": "Neuroscientifically Challenged",
@@ -72415,21 +72370,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/kD1CzW6HmrE/hqdefault.jpg"
-    },
-    {
-      "id": "7V1wQ5N39gU",
-      "title": "10-Minute Neuroscience: Divisions of the Nervous System",
-      "channel": "Neuroscientifically Challenged",
-      "channelId": "UCUgZq9PkDp1xaEivtcfJPSg",
-      "durationSec": 691,
-      "publishedAt": "2024-06-26T18:42:11Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/7V1wQ5N39gU/hqdefault.jpg"
     },
     {
       "id": "NmnczNZnMWY",
@@ -76714,6 +76654,422 @@
       "thumbnail": "https://i.ytimg.com/vi/FDhx6EMGX3I/hqdefault.jpg"
     },
     {
+      "id": "h84dh_mThkQ",
+      "title": "ASL September 11",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 470,
+      "publishedAt": "2026-12-11T17:50:11Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/h84dh_mThkQ/hqdefault.jpg"
+    },
+    {
+      "id": "xOpGakWZaVY",
+      "title": "ASL Ramadan for Kids",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 291,
+      "publishedAt": "2026-12-11T17:50:08Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/xOpGakWZaVY/hqdefault.jpg"
+    },
+    {
+      "id": "bO9KRns4i2k",
+      "title": "ASL Mosquitoes for Kids",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 330,
+      "publishedAt": "2026-12-11T17:50:05Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/bO9KRns4i2k/hqdefault.jpg"
+    },
+    {
+      "id": "LAdYBEc61AA",
+      "title": "ASL Historical Events in February",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 227,
+      "publishedAt": "2026-12-11T17:50:02Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LAdYBEc61AA/hqdefault.jpg"
+    },
+    {
+      "id": "xF-vKX2wE7s",
+      "title": "ASL Groundhog Day Fun Facts",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 324,
+      "publishedAt": "2026-12-11T17:49:59Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/xF-vKX2wE7s/hqdefault.jpg"
+    },
+    {
+      "id": "ZD_DCzbtDOc",
+      "title": "ASL Food Web for Kids",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 451,
+      "publishedAt": "2026-12-11T17:49:56Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ZD_DCzbtDOc/hqdefault.jpg"
+    },
+    {
+      "id": "PM2HOSKi7Qo",
+      "title": "ASL Dinos A to Z: Velociraptor",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 215,
+      "publishedAt": "2026-12-11T17:49:54Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/PM2HOSKi7Qo/hqdefault.jpg"
+    },
+    {
+      "id": "cJFTw6o4knE",
+      "title": "ASL Dinos A to Z: Oviraptor",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 233,
+      "publishedAt": "2026-12-11T17:49:51Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/cJFTw6o4knE/hqdefault.jpg"
+    },
+    {
+      "id": "t7SHusDrZSY",
+      "title": "ASL Dinos A to Z: Nedoceratops",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 231,
+      "publishedAt": "2026-12-11T17:48:01Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/t7SHusDrZSY/hqdefault.jpg"
+    },
+    {
+      "id": "xrq9s-zHhCg",
+      "title": "ASL Dinos A to Z: Mosasaur",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 227,
+      "publishedAt": "2026-12-11T17:47:59Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/xrq9s-zHhCg/hqdefault.jpg"
+    },
+    {
+      "id": "FUljhr4TAs0",
+      "title": "ASL Dinos A to Z: Leptoceratops",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 228,
+      "publishedAt": "2026-12-11T17:47:53Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FUljhr4TAs0/hqdefault.jpg"
+    },
+    {
+      "id": "GodwLzN0URo",
+      "title": "ASL Dinos A to Z: Hadrosaurus",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 214,
+      "publishedAt": "2026-12-11T17:47:50Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/GodwLzN0URo/hqdefault.jpg"
+    },
+    {
+      "id": "8AVCeuTwD4M",
+      "title": "ASL Dinos A to Z: Giganotosaurus",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 227,
+      "publishedAt": "2026-12-11T17:47:48Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8AVCeuTwD4M/hqdefault.jpg"
+    },
+    {
+      "id": "SvJE2uBSV80",
+      "title": "ASL Dinos A to Z: Fukuisaurus",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 202,
+      "publishedAt": "2026-12-11T17:47:46Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/SvJE2uBSV80/hqdefault.jpg"
+    },
+    {
+      "id": "veddYy3abSo",
+      "title": "ASL Careers for Kids: Zookeeper",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 192,
+      "publishedAt": "2026-12-11T17:47:42Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/veddYy3abSo/hqdefault.jpg"
+    },
+    {
+      "id": "3CB08RxbXQE",
+      "title": "ASL Who Was Rosa Parks?",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 404,
+      "publishedAt": "2026-12-11T17:47:39Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3CB08RxbXQE/hqdefault.jpg"
+    },
+    {
+      "id": "-PkDkOnPs3A",
+      "title": "ASL Susie King Taylor for Kids",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 379,
+      "publishedAt": "2026-12-11T17:47:37Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-PkDkOnPs3A/hqdefault.jpg"
+    },
+    {
+      "id": "sLdwg1WcavQ",
+      "title": "ASL What Is Veterans Day?",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 249,
+      "publishedAt": "2026-12-11T17:47:33Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sLdwg1WcavQ/hqdefault.jpg"
+    },
+    {
+      "id": "oE2lMKuBU3k",
+      "title": "ASL War of 1812 for Kids",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 372,
+      "publishedAt": "2026-12-11T17:47:30Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/oE2lMKuBU3k/hqdefault.jpg"
+    },
+    {
+      "id": "FOqUj1m6Yp8",
+      "title": "ASL Mardi Gras for Kids",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 282,
+      "publishedAt": "2026-12-11T17:47:27Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FOqUj1m6Yp8/hqdefault.jpg"
+    },
+    {
+      "id": "dueAnQnhBs0",
+      "title": "ASL Layers of the Atmosphere",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 353,
+      "publishedAt": "2026-12-11T17:47:24Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/dueAnQnhBs0/hqdefault.jpg"
+    },
+    {
+      "id": "FyXAHEoyihU",
+      "title": "ASL Dinos A to Z: Utahraptor",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 224,
+      "publishedAt": "2026-12-11T17:47:21Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FyXAHEoyihU/hqdefault.jpg"
+    },
+    {
+      "id": "H44uGQDl9cQ",
+      "title": "ASL Dinos A to Z: Parasaurolophus",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 203,
+      "publishedAt": "2026-12-11T17:47:17Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/H44uGQDl9cQ/hqdefault.jpg"
+    },
+    {
+      "id": "54e9udTvRYk",
+      "title": "ASL Dinos A to Z: Kentrosaurus",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 240,
+      "publishedAt": "2026-12-11T17:47:14Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/54e9udTvRYk/hqdefault.jpg"
+    },
+    {
+      "id": "us7bFttFmDs",
+      "title": "ASL Dinos A to Z: Jaxartosaurus",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 203,
+      "publishedAt": "2026-12-11T17:47:11Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/us7bFttFmDs/hqdefault.jpg"
+    },
+    {
+      "id": "iaDv7Hru4ZM",
+      "title": "ASL Ants for Kids",
+      "channel": "Learn Bright",
+      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
+      "durationSec": 314,
+      "publishedAt": "2026-12-11T17:47:02Z",
+      "topics": [
+        "maths",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/iaDv7Hru4ZM/hqdefault.jpg"
+    },
+    {
       "id": "RmXONJJaFus",
       "title": "Agricultural Revolutions for Kids | Learn about the 3 major revolutions in agriculture",
       "channel": "Learn Bright",
@@ -77032,326 +77388,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/IFQ3di5u0yc/hqdefault.jpg"
-    },
-    {
-      "id": "80cXgGM8tzQ",
-      "title": "ASL Careers for Kids: Civil Engineer",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 204,
-      "publishedAt": "2026-10-28T20:11:19Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/80cXgGM8tzQ/hqdefault.jpg"
-    },
-    {
-      "id": "_lPFamGC2Vg",
-      "title": "ASL Careers for Kids: Astronaut",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 206,
-      "publishedAt": "2026-10-28T20:11:16Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/_lPFamGC2Vg/hqdefault.jpg"
-    },
-    {
-      "id": "hxC3teP-bwo",
-      "title": "ASL Careers for Kids: Archaeologist",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 254,
-      "publishedAt": "2026-10-28T20:11:13Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/hxC3teP-bwo/hqdefault.jpg"
-    },
-    {
-      "id": "TMpJtNp_3z0",
-      "title": "ASL All about Earth Day",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 295,
-      "publishedAt": "2026-10-28T20:11:09Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/TMpJtNp_3z0/hqdefault.jpg"
-    },
-    {
-      "id": "yQp2flFVOlc",
-      "title": "ASL 50 States and Capitals Song",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 313,
-      "publishedAt": "2026-10-28T20:11:00Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/yQp2flFVOlc/hqdefault.jpg"
-    },
-    {
-      "id": "QWrxP5eCUtI",
-      "title": "ASL 20th-Century Technology",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 737,
-      "publishedAt": "2026-10-28T20:10:56Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/QWrxP5eCUtI/hqdefault.jpg"
-    },
-    {
-      "id": "_u-AY3bXszo",
-      "title": "All about Autumn for Kids | Learn fun facts about the fall season",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 239,
-      "publishedAt": "2026-10-27T15:00:05Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/_u-AY3bXszo/hqdefault.jpg"
-    },
-    {
-      "id": "UoCBmUoc8AY",
-      "title": "Dinos A to Z: Jaxartosaurus | Learn interesting facts about the \"Jaxartes river lizard\"",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 203,
-      "publishedAt": "2026-10-20T15:00:23Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/UoCBmUoc8AY/hqdefault.jpg"
-    },
-    {
-      "id": "tayoxQOk3VA",
-      "title": "Mardi Gras for Kids | Learn about the famous holiday Fat Tuesday",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 282,
-      "publishedAt": "2026-10-15T15:00:24Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/tayoxQOk3VA/hqdefault.jpg"
-    },
-    {
-      "id": "QLN8eqUfkUw",
-      "title": "Dinos A to Z: Fukuisaurus | Learn about a super unique dinosaur!",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 202,
-      "publishedAt": "2026-10-13T15:00:34Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/QLN8eqUfkUw/hqdefault.jpg"
-    },
-    {
-      "id": "QArSElA1gV8",
-      "title": "Groundhog Day Fun Facts | Learn interesting facts about the fun holiday of Groundhog Day!",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 324,
-      "publishedAt": "2026-10-08T15:00:41Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/QArSElA1gV8/hqdefault.jpg"
-    },
-    {
-      "id": "Aqd7xTx_edU",
-      "title": "What Is Veterans Day? | Learn about this special holiday once known as Armistice Day",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 249,
-      "publishedAt": "2026-10-01T15:00:07Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Aqd7xTx_edU/hqdefault.jpg"
-    },
-    {
-      "id": "9KoXkue43rI",
-      "title": "Dinos A to Z: Parasaurolophus | Learn fun facts about this interesting dinosaur!",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 203,
-      "publishedAt": "2026-09-29T15:00:30Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/9KoXkue43rI/hqdefault.jpg"
-    },
-    {
-      "id": "2kBcyh7K718",
-      "title": "Who Was Rosa Parks? | Learn about a famous advocate of the Civil Rights Movement",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 404,
-      "publishedAt": "2026-09-24T15:00:00Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/2kBcyh7K718/hqdefault.jpg"
-    },
-    {
-      "id": "VkvhjyyHa_E",
-      "title": "Dinos A to Z: Utahraptor | Learn about the state dinosaur of Utah",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 224,
-      "publishedAt": "2026-09-22T15:00:31Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/VkvhjyyHa_E/hqdefault.jpg"
-    },
-    {
-      "id": "wrOUnI94hwE",
-      "title": "War of 1812 for Kids | Learn about the war that gave us \"The Star-Spangled Banner\"",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 372,
-      "publishedAt": "2026-09-17T15:00:36Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/wrOUnI94hwE/hqdefault.jpg"
-    },
-    {
-      "id": "TcOFdNzue34",
-      "title": "All about Earth Day | Learn about the origins and celebrations surrounding Earth Day",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 295,
-      "publishedAt": "2026-09-15T15:00:29Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/TcOFdNzue34/hqdefault.jpg"
-    },
-    {
-      "id": "sKf0jyh39_4",
-      "title": "Tsukimi Autumn Moon Festival | Learn about this interesting Japanese festival",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 260,
-      "publishedAt": "2026-09-10T15:00:20Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/sKf0jyh39_4/hqdefault.jpg"
-    },
-    {
-      "id": "leorRembMHA",
-      "title": "Memorial Day for Kids | Learn about this special holiday honoring fallen soldiers",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 241,
-      "publishedAt": "2026-09-08T15:00:39Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/leorRembMHA/hqdefault.jpg"
-    },
-    {
-      "id": "qGVgOTaJF7U",
-      "title": "Careers for Kids: Civil Engineer | Learn about the field of civil engineering",
-      "channel": "Learn Bright",
-      "channelId": "UCKCsVSA5THlkHbnkZTPm6-g",
-      "durationSec": 204,
-      "publishedAt": "2026-09-03T15:00:07Z",
-      "topics": [
-        "maths",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/qGVgOTaJF7U/hqdefault.jpg"
     },
     {
       "id": "pnyaD9ZUkOU",
@@ -82964,6 +83000,22 @@
       "thumbnail": "https://i.ytimg.com/vi/H2hJNAqpsQM/hqdefault.jpg"
     },
     {
+      "id": "l6VLc9kn0EI",
+      "title": "Quack The Artist | Peep and the Big Wide World",
+      "channel": "Peep and the Big Wide World",
+      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
+      "durationSec": 3799,
+      "publishedAt": "2026-12-11T16:00:04Z",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/l6VLc9kn0EI/hqdefault.jpg"
+    },
+    {
       "id": "aa9svm1OO0o",
       "title": "The Sky on The Ground | Peep and the Big Wide World",
       "channel": "Peep and the Big Wide World",
@@ -83746,22 +83798,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/6tTBIFA1n2s/hqdefault.jpg"
-    },
-    {
-      "id": "UGgItvwFa3k",
-      "title": "The Deep Duck Woods | Peep and the Big Wide World",
-      "channel": "Peep and the Big Wide World",
-      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
-      "durationSec": 645,
-      "publishedAt": "2026-10-13T15:00:30Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/UGgItvwFa3k/hqdefault.jpg"
     },
     {
       "id": "JR6xXJkkKcE",
@@ -84766,12 +84802,30 @@
       "thumbnail": "https://i.ytimg.com/vi/ZvmhGQi5qQw/hqdefault.jpg"
     },
     {
+      "id": "qoMdLbemc80",
+      "title": "Deep Dive w/Scott: #CircuitPython2026 Reflection #adafruit",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 3831,
+      "publishedAt": "2026-12-11T20:56:05Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qoMdLbemc80/hqdefault.jpg"
+    },
+    {
       "id": "5evrPk8ncdg",
       "title": "John Park's Workshop Live 12/10/26",
       "channel": "Adafruit Industries",
       "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 3474,
-      "publishedAt": "2026-12-10T19:24:42Z",
+      "durationSec": 3476,
+      "publishedAt": "2026-12-11T10:06:56Z",
       "topics": [
         "making",
         "tech",
@@ -86763,12 +86817,12 @@
       "thumbnail": "https://i.ytimg.com/vi/af5_QCafS8o/hqdefault.jpg"
     },
     {
-      "id": "Zdu_B85BRQM",
+      "id": "hgUan-q_fNA",
       "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
       "channel": "Cosmic Kids Yoga",
       "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42898,
-      "publishedAt": "2026-12-10T22:52:21Z",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-11T23:37:52Z",
       "topics": [
         "reading",
         "nature"
@@ -86777,7 +86831,41 @@
         "little",
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/Zdu_B85BRQM/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/hgUan-q_fNA/hqdefault.jpg"
+    },
+    {
+      "id": "3j0SR3Iczpg",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-11T15:57:04Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3j0SR3Iczpg/hqdefault.jpg"
+    },
+    {
+      "id": "hw6bvXiVBgg",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42899,
+      "publishedAt": "2026-12-11T11:14:10Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/hw6bvXiVBgg/hqdefault.jpg"
     },
     {
       "id": "O2iiUrPf0Po",
@@ -87747,6 +87835,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
+    },
+    {
+      "id": "Eq6RF6yATSs",
+      "title": "Holiday Celebrations with Elmo and Friends 🎄🎁 🎆  | FOUR Sesame Street Full Episodes",
+      "channel": "Sesame Street",
+      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+      "durationSec": 7934,
+      "publishedAt": "2026-12-11T12:30:21Z",
+      "topics": [
+        "reading",
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Eq6RF6yATSs/hqdefault.jpg"
     },
     {
       "id": "Nw4PCrqSF_0",
