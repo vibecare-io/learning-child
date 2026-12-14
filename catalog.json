@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T00:42:34.277Z",
+  "generatedAt": "2026-12-14T00:17:31.124Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -131,6 +131,22 @@
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
     },
     {
+      "id": "5USid12glmI",
+      "title": "Funniest Pets and Wildlife 🤣 | AFV: Animal Edition Full Episode | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 2651,
+      "publishedAt": "2026-12-13T13:00:36Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5USid12glmI/hqdefault.jpg"
+    },
+    {
       "id": "Bh9CiVuFFmA",
       "title": "Wildest Animals of America's National Parks! 🦬🐊 Animal Facts for Kids | Nat Geo Kids",
       "channel": "Nat Geo Kids",
@@ -224,19 +240,19 @@
       "thumbnail": "https://i.ytimg.com/vi/m5DxBFIfw_k/hqdefault.jpg"
     },
     {
-      "id": "VBpTerm0YpY",
-      "title": "How To Draw A Funny Christmas Cactus",
-      "channel": "Art for Kids Hub",
-      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "durationSec": 598,
-      "publishedAt": "2026-12-04T16:00:39Z",
+      "id": "pwKf-RcIJ2o",
+      "title": "Number Quests for the Christmas Treasure | Learn to Count for Kids Compilation | Numberblocks",
+      "channel": "Numberblocks",
+      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+      "durationSec": 4682,
+      "publishedAt": "2026-12-13T12:00:19Z",
       "topics": [
-        "art"
+        "maths"
       ],
       "profiles": [
         "little"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/VBpTerm0YpY/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/pwKf-RcIJ2o/hqdefault.jpg"
     },
     {
       "id": "-Kot3ZNWhrs",
@@ -6251,6 +6267,21 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/z4KrIsRtqaE/hqdefault.jpg"
+    },
+    {
+      "id": "cqx8H0RW76o",
+      "title": "The future of Mars exploration | IMM26",
+      "channel": "European Space Agency, ESA",
+      "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
+      "durationSec": 185,
+      "publishedAt": "2026-12-13T15:00:17Z",
+      "topics": [
+        "space"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/cqx8H0RW76o/hqdefault.jpg"
     },
     {
       "id": "dKMOQTE0hW4",
@@ -13039,6 +13070,22 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "Enjv6xRktFk",
+      "title": "How to Draw Freddy Fazbear | Five Nights at Freddy's",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 671,
+      "publishedAt": "2026-12-13T14:00:33Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Enjv6xRktFk/hqdefault.jpg"
+    },
+    {
       "id": "lTFFdcO_ZxQ",
       "title": "How to Draw Doctor Doom | LIVE CHAT with my fans!",
       "channel": "Cartooning Club How to Draw",
@@ -13725,22 +13772,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/sS3t_l2ASHs/hqdefault.jpg"
-    },
-    {
-      "id": "phs6oaCXGoM",
-      "title": "How to Draw The Grinch (Drawing Tutorial for Beginners)",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 1162,
-      "publishedAt": "2026-11-07T14:00:12Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/phs6oaCXGoM/hqdefault.jpg"
     },
     {
       "id": "fB36ydEZszQ",
@@ -19938,7 +19969,7 @@
     },
     {
       "id": "vVC6KtNOznM",
-      "title": "She Built the Garden Every Gardener Wants | Full Tour",
+      "title": "The Most Complete Home Garden I've Ever Toured",
       "channel": "Epic Gardening",
       "channelId": "UCSbyncU597LMwb3HhnAI_4w",
       "durationSec": 954,
@@ -20327,6 +20358,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FP735j4Nk-s/hqdefault.jpg"
+    },
+    {
+      "id": "ThD5Unyx3hM",
+      "title": "Christmas Parade on a Fire Truck! | Stations Across the Nation",
+      "channel": "Handyman Hal",
+      "channelId": "UC8KyyhPfL4v2sZGbcGg7b7Q",
+      "durationSec": 1085,
+      "publishedAt": "2026-12-13T11:30:07Z",
+      "topics": [
+        "making",
+        "engineering"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ThD5Unyx3hM/hqdefault.jpg"
     },
     {
       "id": "R4leQGLoFrc",
@@ -21095,22 +21142,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/EtobN35ei1E/hqdefault.jpg"
-    },
-    {
-      "id": "VrNFyLTegK8",
-      "title": "Handyman Hal Makes Ice Cream! 🍦Learn How Ice Cream is Made & Sing Along with \"I Love Ice Cream\"",
-      "channel": "Handyman Hal",
-      "channelId": "UC8KyyhPfL4v2sZGbcGg7b7Q",
-      "durationSec": 375,
-      "publishedAt": "2026-06-16T10:30:38Z",
-      "topics": [
-        "making",
-        "engineering"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/VrNFyLTegK8/hqdefault.jpg"
     },
     {
       "id": "0AqxJn_iLxs",
@@ -25693,6 +25724,22 @@
       "thumbnail": "https://i.ytimg.com/vi/sZ1DL6a1p8A/hqdefault.jpg"
     },
     {
+      "id": "rO37VqwzxgA",
+      "title": "Tunisia's identity crisis explained",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 149,
+      "publishedAt": "2026-12-13T19:55:50Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/rO37VqwzxgA/hqdefault.jpg"
+    },
+    {
       "id": "SElnuWnw-Vg",
       "title": "I was \"offensive\" ...AGAIN (part 2)",
       "channel": "Geography Now",
@@ -26267,22 +26314,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/pQtWEmKH7DI/hqdefault.jpg"
-    },
-    {
-      "id": "zkTrRmATLQA",
-      "title": "Fundraising for Julian's Cancer",
-      "channel": "Geography Now",
-      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
-      "durationSec": 556,
-      "publishedAt": "2026-10-17T00:12:39Z",
-      "topics": [
-        "geography",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/zkTrRmATLQA/hqdefault.jpg"
     },
     {
       "id": "3G1wZPeZZTQ",
@@ -27659,6 +27690,21 @@
       "thumbnail": "https://i.ytimg.com/vi/DyWh7jvH7Q0/hqdefault.jpg"
     },
     {
+      "id": "RgYyNzQ_kvg",
+      "title": "Can Arabic speakers read Persian? (sentence 3)",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 138,
+      "publishedAt": "2026-12-13T16:35:02Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/RgYyNzQ_kvg/hqdefault.jpg"
+    },
+    {
       "id": "uc7c5nJMlIc",
       "title": "Ancient Egyptian words that spread through Hebrew",
       "channel": "Langfocus",
@@ -28122,21 +28168,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/aQVrWiUBSFw/hqdefault.jpg"
-    },
-    {
-      "id": "Uh-WtfjECwg",
-      "title": "Comparing Afrikaans and Dutch",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 180,
-      "publishedAt": "2026-06-03T15:38:36Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Uh-WtfjECwg/hqdefault.jpg"
     },
     {
       "id": "nkIPptWiD8s",
@@ -30644,6 +30675,21 @@
       "thumbnail": "https://i.ytimg.com/vi/cS0l0jhenuE/hqdefault.jpg"
     },
     {
+      "id": "8VViwwmkpAE",
+      "title": "Christmas Spelling Songs to Help You Read | Learn to Read & Spell for Kids Compilation | Alphablocks",
+      "channel": "Alphablocks",
+      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+      "durationSec": 1368,
+      "publishedAt": "2026-12-13T11:00:17Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8VViwwmkpAE/hqdefault.jpg"
+    },
+    {
       "id": "qDaBMSYJqFA",
       "title": "A Happy Hanukkah from the Alphablocks | Learn to Read and Spell for Kids Compilation | Alphablocks",
       "channel": "Alphablocks",
@@ -31197,21 +31243,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/7TEOsvKTrS4/hqdefault.jpg"
-    },
-    {
-      "id": "CT1uR8xbXaA",
-      "title": "How To Structure Sentences | Learn to Read and Spell for Kids Compilation | Alphablocks",
-      "channel": "Alphablocks",
-      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
-      "durationSec": 1886,
-      "publishedAt": "2026-09-18T11:00:28Z",
-      "topics": [
-        "reading"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/CT1uR8xbXaA/hqdefault.jpg"
     },
     {
       "id": "b8oWUpbqaqk",
@@ -36526,22 +36557,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Ly1v1BRVpz4/hqdefault.jpg"
     },
     {
-      "id": "_x0vbnUKYSU",
-      "title": "Cyclic Redundancy Check (CRC) - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 764,
-      "publishedAt": "2026-02-25T13:31:16Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/_x0vbnUKYSU/hqdefault.jpg"
-    },
-    {
       "id": "fMvfOWalNKE",
       "title": "Are There Limits to Presidential Power?: Crash Course US Government #10",
       "channel": "CrashCourse",
@@ -40403,6 +40418,22 @@
       "thumbnail": "https://i.ytimg.com/vi/5E1i0_K-apE/hqdefault.jpg"
     },
     {
+      "id": "Tg5ZnVwMLPI",
+      "title": "The Earl of Earl's Court, the Baron of Barons Court and the Raven of Ravenscourt Park ",
+      "channel": "Jago Hazzard",
+      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
+      "durationSec": 702,
+      "publishedAt": "2026-12-13T12:00:44Z",
+      "topics": [
+        "history",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Tg5ZnVwMLPI/hqdefault.jpg"
+    },
+    {
       "id": "etCykHTsBHQ",
       "title": "Why aren’t people taking the bus?",
       "channel": "Jago Hazzard",
@@ -41185,22 +41216,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/apI5DL0G1ZI/hqdefault.jpg"
-    },
-    {
-      "id": "3_LOacVDbDM",
-      "title": "Chopping Great British Railways Up",
-      "channel": "Jago Hazzard",
-      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
-      "durationSec": 522,
-      "publishedAt": "2026-08-19T16:30:35Z",
-      "topics": [
-        "history",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/3_LOacVDbDM/hqdefault.jpg"
     },
     {
       "id": "nUFF0Qzto8k",
@@ -48250,21 +48265,6 @@
       "thumbnail": "https://i.ytimg.com/vi/OyntnjQGAO0/hqdefault.jpg"
     },
     {
-      "id": "Ws_eoNNNucw",
-      "title": "Reacting to Elephant Graveyard's Doomsday Cult Masterpiece",
-      "channel": "Professor Dave Explains",
-      "channelId": "UC0cd_-e49hZpWLH3UIwoWRA",
-      "durationSec": 8672,
-      "publishedAt": "2026-09-22T14:00:07Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Ws_eoNNNucw/hqdefault.jpg"
-    },
-    {
       "id": "AlhEryGfUFc",
       "title": "Why CCU Is Meaningless On Roblox",
       "channel": "AlvinBlox",
@@ -48951,22 +48951,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/C_k6E_49ldc/hqdefault.jpg"
-    },
-    {
-      "id": "muULrxFFP4Y",
-      "title": "Roblox Tycoon Scripting Tutorial (Part 2)",
-      "channel": "AlvinBlox",
-      "channelId": "UCp1R0TBvgM7gj0rwTYULmSA",
-      "durationSec": 1933,
-      "publishedAt": "2024-01-19T20:00:31Z",
-      "topics": [
-        "coding",
-        "tech"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/muULrxFFP4Y/hqdefault.jpg"
     },
     {
       "id": "YngkpicQJqk",
@@ -61652,6 +61636,23 @@
       "thumbnail": "https://i.ytimg.com/vi/IjJWWGPjc-w/hqdefault.jpg"
     },
     {
+      "id": "hd_9Ur2L9Xw",
+      "title": "DIY Infrared TV Remote with Arduino + RP2040",
+      "channel": "Becky Stern",
+      "channelId": "UCsI_41SZafKtB5qE46WjlQQ",
+      "durationSec": 370,
+      "publishedAt": "2026-12-13T15:00:16Z",
+      "topics": [
+        "making",
+        "tech",
+        "art"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/hd_9Ur2L9Xw/hqdefault.jpg"
+    },
+    {
       "id": "HWwPC-O2FoA",
       "title": "Embroidered Christmas Ornament",
       "channel": "Becky Stern",
@@ -66000,6 +66001,22 @@
       "thumbnail": "https://i.ytimg.com/vi/5XWloYREYc4/hqdefault.jpg"
     },
     {
+      "id": "qBkX_9xc09Y",
+      "title": "BEST OF BANTER -  #21 - HOME GARDEN TOURS / PEONIES & DAHLIAS",
+      "channel": "Guiding Green Thumbs",
+      "channelId": "UCcgYyMRPW7z4fbJabbSWQ8g",
+      "durationSec": 1800,
+      "publishedAt": "2026-12-14T00:07:31Z",
+      "topics": [
+        "nature",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qBkX_9xc09Y/hqdefault.jpg"
+    },
+    {
       "id": "cpJRQn6DkEE",
       "title": "CHRISTMAS WREATH WORKSHOPS / FARM UPDATES",
       "channel": "Guiding Green Thumbs",
@@ -66782,22 +66799,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/9ArDPFXb0lc/hqdefault.jpg"
-    },
-    {
-      "id": "aXyy4WxlAJE",
-      "title": "PLANTING OUR PEONY FIELD GARDENS",
-      "channel": "Guiding Green Thumbs",
-      "channelId": "UCcgYyMRPW7z4fbJabbSWQ8g",
-      "durationSec": 1644,
-      "publishedAt": "2025-11-19T18:27:13Z",
-      "topics": [
-        "nature",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/aXyy4WxlAJE/hqdefault.jpg"
     },
     {
       "id": "ghu-xY9y_QU",
@@ -67900,6 +67901,21 @@
       "thumbnail": "https://i.ytimg.com/vi/A_zQKW8ipL4/hqdefault.jpg"
     },
     {
+      "id": "jXQWuprOsBY",
+      "title": "The Geology Beneath Iceland's Geysers, Hot Springs & Geothermal Energy",
+      "channel": "GEO GIRL",
+      "channelId": "UC5uH43CVzGWg9XGYGuLwI_w",
+      "durationSec": 613,
+      "publishedAt": "2026-12-13T14:30:31Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/jXQWuprOsBY/hqdefault.jpg"
+    },
+    {
       "id": "b6MgWOaIUEs",
       "title": "How to Know EXACTLY What You're Standing On... | Geologic Maps Explained",
       "channel": "GEO GIRL",
@@ -68620,19 +68636,20 @@
       "thumbnail": "https://i.ytimg.com/vi/O0BrvcY9xyI/hqdefault.jpg"
     },
     {
-      "id": "c1qZXGvljGU",
-      "title": "Geology of The Yellowstone Supervolcano & Hot Spot w/@shawnwillsey | GEO GIRL",
-      "channel": "GEO GIRL",
-      "channelId": "UC5uH43CVzGWg9XGYGuLwI_w",
-      "durationSec": 1216,
-      "publishedAt": "2025-10-12T13:33:07Z",
+      "id": "JVRDjt9DggY",
+      "title": "This Week in Volcano News; Lava Fountains Expected at Kilauea, Fourpeaked Earthquakes",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 294,
+      "publishedAt": "2026-12-13T22:00:23Z",
       "topics": [
-        "science"
+        "science",
+        "geography"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/c1qZXGvljGU/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/JVRDjt9DggY/hqdefault.jpg"
     },
     {
       "id": "TP_fM0Tjd7c",
@@ -69371,28 +69388,12 @@
       "thumbnail": "https://i.ytimg.com/vi/ebbb7S6A8J8/hqdefault.jpg"
     },
     {
-      "id": "kTkajJoY50o",
-      "title": "Pelee Volcano Update; Increased Ground Deformation, Geologist Analysis",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 358,
-      "publishedAt": "2026-09-18T19:00:04Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/kTkajJoY50o/hqdefault.jpg"
-    },
-    {
       "id": "t2uz8pMI_so",
       "title": "J.  Leavenworth Glaciers",
       "channel": "Nick Zentner",
       "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
-      "durationSec": 5606,
-      "publishedAt": "2026-12-11T14:54:31Z",
+      "durationSec": 5610,
+      "publishedAt": "2026-12-13T05:25:07Z",
       "topics": [
         "science",
         "geography",
@@ -84835,6 +84836,24 @@
       "thumbnail": "https://i.ytimg.com/vi/ZvmhGQi5qQw/hqdefault.jpg"
     },
     {
+      "id": "dKn6qPGb4ns",
+      "title": "Retro Metro gaming demo",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 129,
+      "publishedAt": "2026-12-13T00:50:15Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/dKn6qPGb4ns/hqdefault.jpg"
+    },
+    {
       "id": "cvbBfGpX6f8",
       "title": "Winamp, NetBoot for Raspberry Pi and Cassette Tapes | Learn Guide Recap #adafruit",
       "channel": "Adafruit Industries",
@@ -85193,24 +85212,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/lvfHjz2d-LQ/hqdefault.jpg"
-    },
-    {
-      "id": "9M3DkVAxtb0",
-      "title": "Deep Dive w/ Tim: CircuitPython Z80 Emulator & Cassette Storage",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 3691,
-      "publishedAt": "2026-11-25T05:05:05Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/9M3DkVAxtb0/hqdefault.jpg"
     },
     {
       "id": "NL65Awuv8gU",
@@ -86850,6 +86851,74 @@
       "thumbnail": "https://i.ytimg.com/vi/hMAvbu9OzwI/hqdefault.jpg"
     },
     {
+      "id": "2AyXSMGB9vA",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42897,
+      "publishedAt": "2026-12-13T15:27:58Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/2AyXSMGB9vA/hqdefault.jpg"
+    },
+    {
+      "id": "NsvWD2c5Hl0",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-13T13:20:18Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/NsvWD2c5Hl0/hqdefault.jpg"
+    },
+    {
+      "id": "sgliZbKkSIA",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-13T03:27:46Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sgliZbKkSIA/hqdefault.jpg"
+    },
+    {
+      "id": "k_f_dXjWroE",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42896,
+      "publishedAt": "2026-12-13T01:41:17Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/k_f_dXjWroE/hqdefault.jpg"
+    },
+    {
       "id": "XPvIvgiENm0",
       "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
       "channel": "Cosmic Kids Yoga",
@@ -86865,23 +86934,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/XPvIvgiENm0/hqdefault.jpg"
-    },
-    {
-      "id": "k_f_dXjWroE",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42896,
-      "publishedAt": "2026-12-12T03:02:04Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/k_f_dXjWroE/hqdefault.jpg"
     },
     {
       "id": "N5aqwKl_Hmo",
@@ -87904,6 +87956,22 @@
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
     },
     {
+      "id": "HxFwI7oIj4w",
+      "title": "Elmo Songs with Friends! Ms. Rachel, Peppa Pig, Bounce Patrol & MORE 😊 | 90 Mins | Sesame Street",
+      "channel": "Sesame Street",
+      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+      "durationSec": 5555,
+      "publishedAt": "2026-12-13T12:30:33Z",
+      "topics": [
+        "reading",
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/HxFwI7oIj4w/hqdefault.jpg"
+    },
+    {
       "id": "Eq6RF6yATSs",
       "title": "Holiday Celebrations with Elmo and Friends 🎄🎁 🎆  | FOUR Sesame Street Full Episodes",
       "channel": "Sesame Street",
@@ -88462,22 +88530,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/sPrUy1Ya50U/hqdefault.jpg"
-    },
-    {
-      "id": "HjFCSAFm4r4",
-      "title": "Elmo Makes a Bat House with Cookie Monster and The Count! 🦇 | Sesame Street & LEGO Little Ones",
-      "channel": "Sesame Street",
-      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
-      "durationSec": 189,
-      "publishedAt": "2026-10-14T11:30:12Z",
-      "topics": [
-        "reading",
-        "music"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/HjFCSAFm4r4/hqdefault.jpg"
     },
     {
       "id": "iqPg_JJqz68",
