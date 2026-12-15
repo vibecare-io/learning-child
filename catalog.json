@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T00:17:31.124Z",
+  "generatedAt": "2026-12-15T05:49:26.996Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -195,6 +195,21 @@
       "thumbnail": "https://i.ytimg.com/vi/kww3PwoWtMs/hqdefault.jpg"
     },
     {
+      "id": "263_-l4E4bs",
+      "title": "How To Draw A Gingerbread Man Taking A Hot Chocolate Bath",
+      "channel": "Art for Kids Hub",
+      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "durationSec": 514,
+      "publishedAt": "2026-12-14T22:55:26Z",
+      "topics": [
+        "art"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/263_-l4E4bs/hqdefault.jpg"
+    },
+    {
       "id": "ZVuVahZcB1E",
       "title": "How To Draw A Funny Snowman With Penguins | Folding Surprise",
       "channel": "Art for Kids Hub",
@@ -283,21 +298,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/VMZ4r0Zr1O0/hqdefault.jpg"
-    },
-    {
-      "id": "rOJbwjubQOk",
-      "title": "The Numberblocks Mini Movie Marathon | Learn to Count for Kids | Number Cartoon | Numberblocks",
-      "channel": "Numberblocks",
-      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-      "durationSec": 6755,
-      "publishedAt": "2026-12-10T11:00:29Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/rOJbwjubQOk/hqdefault.jpg"
     },
     {
       "id": "hrISPUpa3sc",
@@ -441,6 +441,21 @@
       "thumbnail": "https://i.ytimg.com/vi/Iv293b0fy_o/hqdefault.jpg"
     },
     {
+      "id": "87eqB4QvLGk",
+      "title": "Forget GLP-1s, We Have Mushrooms",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 734,
+      "publishedAt": "2026-12-14T18:00:19Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/87eqB4QvLGk/hqdefault.jpg"
+    },
+    {
       "id": "UAYFoeL5zDU",
       "title": "How Many Continents Are There?",
       "channel": "SciShow",
@@ -469,21 +484,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OQ1oaTbHDVA/hqdefault.jpg"
-    },
-    {
-      "id": "mYm0AfJPxG0",
-      "title": "Why Aren't We Symmetrical On The Inside?",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 703,
-      "publishedAt": "2026-12-09T18:00:06Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/mYm0AfJPxG0/hqdefault.jpg"
     },
     {
       "id": "tJM1wvycAXg",
@@ -6269,6 +6269,21 @@
       "thumbnail": "https://i.ytimg.com/vi/z4KrIsRtqaE/hqdefault.jpg"
     },
     {
+      "id": "bAiFR0jkYuQ",
+      "title": "The economic value of exploration | IMM26",
+      "channel": "European Space Agency, ESA",
+      "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
+      "durationSec": 130,
+      "publishedAt": "2026-12-14T15:00:29Z",
+      "topics": [
+        "space"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/bAiFR0jkYuQ/hqdefault.jpg"
+    },
+    {
       "id": "cqx8H0RW76o",
       "title": "The future of Mars exploration | IMM26",
       "channel": "European Space Agency, ESA",
@@ -6560,7 +6575,7 @@
     },
     {
       "id": "MS8eLbSvb3c",
-      "title": "1000s of Our Galaxy's Pulsars Are Missing. Scientists Just Figured Out Why.",
+      "title": "We Finally Know Why 1000s of Dead Stars Are Missing From Our Galactic Core",
       "channel": "Astrum",
       "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
       "durationSec": 1401,
@@ -6624,7 +6639,7 @@
     },
     {
       "id": "T9HLYPn59S4",
-      "title": "What Is Hiding in the Milky Way's Core?",
+      "title": "The Deepest We’ve Ever Seen Into Our Galaxy's Core",
       "channel": "Astrum",
       "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
       "durationSec": 1347,
@@ -8891,21 +8906,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/9Uc62CuQjc4/hqdefault.jpg"
-    },
-    {
-      "id": "KG6ILNOiMgM",
-      "title": "Math Antics - Decimal Place Value",
-      "channel": "mathantics",
-      "channelId": "UCBuMwlP7kHkNxdPAqtFSJTw",
-      "durationSec": 711,
-      "publishedAt": "2016-08-02T22:28:13Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/KG6ILNOiMgM/hqdefault.jpg"
     },
     {
       "id": "-3AsLwDYFKs",
@@ -11454,6 +11454,23 @@
       "thumbnail": "https://i.ytimg.com/vi/jb9OPM1tUfk/hqdefault.jpg"
     },
     {
+      "id": "_MPCTOn7Hgo",
+      "title": "How to Draw a Sugar Plum Fairy Ballerina",
+      "channel": "Draw So Cute",
+      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
+      "durationSec": 1138,
+      "publishedAt": "2026-12-14T15:00:05Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/_MPCTOn7Hgo/hqdefault.jpg"
+    },
+    {
       "id": "pqjEi_rDa3s",
       "title": "How to Draw and Color Holiday Mochi ❤️ Cute Christmas Treats Art",
       "channel": "Draw So Cute",
@@ -12251,23 +12268,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/y20RaU1X7ZY/hqdefault.jpg"
-    },
-    {
-      "id": "nYRaPkMQskg",
-      "title": "How to Draw Phineas Flynn | Phineas and Ferb",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 646,
-      "publishedAt": "2026-10-06T14:00:20Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/nYRaPkMQskg/hqdefault.jpg"
     },
     {
       "id": "MB7wxd8Bz18",
@@ -13070,6 +13070,22 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "yOcGLtBxJgE",
+      "title": "How to Draw Luffy | One Piece LIVE CHAT PREMIERE",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 1202,
+      "publishedAt": "2026-12-14T15:00:09Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/yOcGLtBxJgE/hqdefault.jpg"
+    },
+    {
       "id": "Enjv6xRktFk",
       "title": "How to Draw Freddy Fazbear | Five Nights at Freddy's",
       "channel": "Cartooning Club How to Draw",
@@ -13756,22 +13772,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/JnUIkM17JHc/hqdefault.jpg"
-    },
-    {
-      "id": "sS3t_l2ASHs",
-      "title": "How to Draw Puss N Boots (Drawing Tutorial for Beginners)",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 1292,
-      "publishedAt": "2026-11-08T14:00:30Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/sS3t_l2ASHs/hqdefault.jpg"
     },
     {
       "id": "fB36ydEZszQ",
@@ -18654,6 +18654,23 @@
       "thumbnail": "https://i.ytimg.com/vi/0zvdvbc47bs/hqdefault.jpg"
     },
     {
+      "id": "zhywJI91J5s",
+      "title": "Diving During El Niño",
+      "channel": "Monterey Bay Aquarium",
+      "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
+      "durationSec": 129,
+      "publishedAt": "2026-12-15T01:41:52Z",
+      "topics": [
+        "animals",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zhywJI91J5s/hqdefault.jpg"
+    },
+    {
       "id": "AhTg2o-lLxc",
       "title": "Live African Penguin Cam After Hours | Monterey Bay Aquarium",
       "channel": "Monterey Bay Aquarium",
@@ -20206,22 +20223,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/HdgKWKLNSMY/hqdefault.jpg"
-    },
-    {
-      "id": "Csr1CkiUoaY",
-      "title": "Growing Peas, from Seed to Harvest (FULL GROW GUIDE)",
-      "channel": "Epic Gardening",
-      "channelId": "UCSbyncU597LMwb3HhnAI_4w",
-      "durationSec": 1224,
-      "publishedAt": "2026-09-12T21:34:14Z",
-      "topics": [
-        "nature",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Csr1CkiUoaY/hqdefault.jpg"
     },
     {
       "id": "cFF4IWdAjZI",
@@ -25724,6 +25725,22 @@
       "thumbnail": "https://i.ytimg.com/vi/sZ1DL6a1p8A/hqdefault.jpg"
     },
     {
+      "id": "RCvRh5S3o8g",
+      "title": "The 6 \"floral\" kingdoms explained",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 172,
+      "publishedAt": "2026-12-14T20:39:25Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/RCvRh5S3o8g/hqdefault.jpg"
+    },
+    {
       "id": "rO37VqwzxgA",
       "title": "Tunisia's identity crisis explained",
       "channel": "Geography Now",
@@ -26298,22 +26315,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/_oToRXgUqbU/hqdefault.jpg"
-    },
-    {
-      "id": "pQtWEmKH7DI",
-      "title": "Fundraising for Julian",
-      "channel": "Geography Now",
-      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
-      "durationSec": 1873,
-      "publishedAt": "2026-10-17T12:44:56Z",
-      "topics": [
-        "geography",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/pQtWEmKH7DI/hqdefault.jpg"
     },
     {
       "id": "3G1wZPeZZTQ",
@@ -27688,6 +27689,21 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/DyWh7jvH7Q0/hqdefault.jpg"
+    },
+    {
+      "id": "q8oYLcR6iVs",
+      "title": "Can Arabic speakers read Persian? (sentence 4)",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 180,
+      "publishedAt": "2026-12-14T15:30:28Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/q8oYLcR6iVs/hqdefault.jpg"
     },
     {
       "id": "RgYyNzQ_kvg",
@@ -31228,21 +31244,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Cm-of9p2-3I/hqdefault.jpg"
-    },
-    {
-      "id": "7TEOsvKTrS4",
-      "title": "Little Red N Goes on an Adventure | Learn to Read and Spell for Kids Compilation | Alphablocks",
-      "channel": "Alphablocks",
-      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
-      "durationSec": 3675,
-      "publishedAt": "2026-09-19T11:00:38Z",
-      "topics": [
-        "reading"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/7TEOsvKTrS4/hqdefault.jpg"
     },
     {
       "id": "b8oWUpbqaqk",
@@ -36539,22 +36540,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/YDdKiQNw80c/hqdefault.jpg"
-    },
-    {
-      "id": "Ly1v1BRVpz4",
-      "title": "Coding a Guitar Sound in C - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 870,
-      "publishedAt": "2026-03-05T15:03:25Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Ly1v1BRVpz4/hqdefault.jpg"
     },
     {
       "id": "fMvfOWalNKE",
@@ -45110,6 +45095,22 @@
       "thumbnail": "https://i.ytimg.com/vi/jEg8EGC-Me0/hqdefault.jpg"
     },
     {
+      "id": "KxmhQbvt1B4",
+      "title": "How do we measure the fine structure constant? #shorts",
+      "channel": "Dr. Becky",
+      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
+      "durationSec": 141,
+      "publishedAt": "2026-12-14T18:00:17Z",
+      "topics": [
+        "space",
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/KxmhQbvt1B4/hqdefault.jpg"
+    },
+    {
       "id": "rAP6wcdrkKg",
       "title": "Are laws of physics changing with time?! #shorts",
       "channel": "Dr. Becky",
@@ -45588,22 +45589,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/AeDQfI3g-J4/hqdefault.jpg"
-    },
-    {
-      "id": "8JvIJUHvQvQ",
-      "title": "The new observatory so big it can’t be built on Earth",
-      "channel": "Dr. Becky",
-      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
-      "durationSec": 960,
-      "publishedAt": "2026-09-03T19:00:30Z",
-      "topics": [
-        "space",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/8JvIJUHvQvQ/hqdefault.jpg"
     },
     {
       "id": "G1aOougM9Sc",
@@ -47530,6 +47515,21 @@
       "thumbnail": "https://i.ytimg.com/vi/jvebwDXmBSw/hqdefault.jpg"
     },
     {
+      "id": "HLGdVnUSuNk",
+      "title": "The Gerund in Latin",
+      "channel": "Professor Dave Explains",
+      "channelId": "UC0cd_-e49hZpWLH3UIwoWRA",
+      "durationSec": 439,
+      "publishedAt": "2026-12-14T15:00:11Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/HLGdVnUSuNk/hqdefault.jpg"
+    },
+    {
       "id": "hb7VFfrtENY",
       "title": "Apollo 11: First Humans on the Moon",
       "channel": "Professor Dave Explains",
@@ -48248,21 +48248,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/x4eUO-LqGKc/hqdefault.jpg"
-    },
-    {
-      "id": "OyntnjQGAO0",
-      "title": "Medieval Hungary Part 1: The Magyars, Geza, and Andrew II",
-      "channel": "Professor Dave Explains",
-      "channelId": "UC0cd_-e49hZpWLH3UIwoWRA",
-      "durationSec": 467,
-      "publishedAt": "2026-09-23T14:00:22Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/OyntnjQGAO0/hqdefault.jpg"
     },
     {
       "id": "AlhEryGfUFc",
@@ -52868,22 +52853,6 @@
       "thumbnail": "https://i.ytimg.com/vi/y-RRDu4OVHQ/hqdefault.jpg"
     },
     {
-      "id": "nuLpBnTiyGY",
-      "title": "Debunking TikTok party tricks that backfire!",
-      "channel": "How To Cook That",
-      "channelId": "UCsP7Bpw36J666Fct5M8u-ZA",
-      "durationSec": 1144,
-      "publishedAt": "2026-11-27T08:30:01Z",
-      "topics": [
-        "science",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/nuLpBnTiyGY/hqdefault.jpg"
-    },
-    {
       "id": "bQ3fAYLBSwQ",
       "title": "These Viral Videos Are Not What They Seem",
       "channel": "How To Cook That",
@@ -53634,6 +53603,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/s3kOcM8rw1M/hqdefault.jpg"
+    },
+    {
+      "id": "LT7N0WaIMh0",
+      "title": "Debunking Dangerous Tik Tok recipe & BPA! How To Cook That Ann Reardon",
+      "channel": "How To Cook That",
+      "channelId": "UCsP7Bpw36J666Fct5M8u-ZA",
+      "durationSec": 886,
+      "publishedAt": "2024-05-17T09:30:36Z",
+      "topics": [
+        "science",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LT7N0WaIMh0/hqdefault.jpg"
     },
     {
       "id": "csiW2x2zjwY",
@@ -61942,23 +61927,6 @@
       "thumbnail": "https://i.ytimg.com/vi/Ax0kggUHwSo/hqdefault.jpg"
     },
     {
-      "id": "s7D3iOCq8-M",
-      "title": "The Dragon Queen Fortnite Launch Party!! Charity Stream-a-thon.",
-      "channel": "Becky Stern",
-      "channelId": "UCsI_41SZafKtB5qE46WjlQQ",
-      "durationSec": 5644,
-      "publishedAt": "2025-09-21T11:28:53Z",
-      "topics": [
-        "making",
-        "tech",
-        "art"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/s7D3iOCq8-M/hqdefault.jpg"
-    },
-    {
       "id": "F2gim4tZcs4",
       "title": "Building the hours for my digital clock",
       "channel": "Ben Eater",
@@ -63960,22 +63928,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/lT1v5RdCl6s/hqdefault.jpg"
-    },
-    {
-      "id": "u8s9hpjN25Y",
-      "title": "The Touchscreen that Changed the World!",
-      "channel": "ElectroBOOM",
-      "channelId": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "durationSec": 1061,
-      "publishedAt": "2025-07-28T15:00:12Z",
-      "topics": [
-        "science",
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/u8s9hpjN25Y/hqdefault.jpg"
     },
     {
       "id": "KVFkW7RwhkU",
@@ -70221,21 +70173,49 @@
       "thumbnail": "https://i.ytimg.com/vi/QiKAyoNM98c/hqdefault.jpg"
     },
     {
-      "id": "I6mYBEpERks",
-      "title": "Palouse Islands",
-      "channel": "Nick Zentner",
-      "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
-      "durationSec": 876,
-      "publishedAt": "2026-05-29T00:19:02Z",
+      "id": "5xROnnh-Cy0",
+      "title": "Evolution [Chapter 17 Aligned]: Before the Bell Biology",
+      "channel": "Amoeba Sisters",
+      "channelId": "UCb2GCoLSBXjmI_Qj1vk-44g",
+      "durationSec": 462,
+      "publishedAt": "2026-12-14T01:45:29Z",
       "topics": [
-        "science",
-        "geography",
-        "history"
+        "science"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/I6mYBEpERks/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/5xROnnh-Cy0/hqdefault.jpg"
+    },
+    {
+      "id": "zUwTfVA3PSw",
+      "title": "Homeostasis and Negative/Positive Feedback [Chapter 24 Aligned]: Before the Bell Biology",
+      "channel": "Amoeba Sisters",
+      "channelId": "UCb2GCoLSBXjmI_Qj1vk-44g",
+      "durationSec": 445,
+      "publishedAt": "2026-12-14T01:45:19Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zUwTfVA3PSw/hqdefault.jpg"
+    },
+    {
+      "id": "DY107GfFzmg",
+      "title": "Ecology [Chapter 22 Aligned]: Before the Bell Biology",
+      "channel": "Amoeba Sisters",
+      "channelId": "UCb2GCoLSBXjmI_Qj1vk-44g",
+      "durationSec": 596,
+      "publishedAt": "2026-12-14T01:45:08Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/DY107GfFzmg/hqdefault.jpg"
     },
     {
       "id": "TbOQIbEEVtA",
@@ -70761,51 +70741,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/8FqZMKxv6dQ/hqdefault.jpg"
-    },
-    {
-      "id": "fI7IV3x-dGI",
-      "title": "Evolution",
-      "channel": "Amoeba Sisters",
-      "channelId": "UCb2GCoLSBXjmI_Qj1vk-44g",
-      "durationSec": 567,
-      "publishedAt": "2023-12-15T01:30:25Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/fI7IV3x-dGI/hqdefault.jpg"
-    },
-    {
-      "id": "vSsGHhtMJZs",
-      "title": "Cellular Respiration [Chapter 7 Aligned]: Before the Bell Biology",
-      "channel": "Amoeba Sisters",
-      "channelId": "UCb2GCoLSBXjmI_Qj1vk-44g",
-      "durationSec": 467,
-      "publishedAt": "2023-12-11T01:30:27Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/vSsGHhtMJZs/hqdefault.jpg"
-    },
-    {
-      "id": "nxzSPYqBqdU",
-      "title": "Genetics Vocabulary [Chapter 13 Aligned]: Before the Bell Biology",
-      "channel": "Amoeba Sisters",
-      "channelId": "UCb2GCoLSBXjmI_Qj1vk-44g",
-      "durationSec": 378,
-      "publishedAt": "2023-12-11T01:30:18Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/nxzSPYqBqdU/hqdefault.jpg"
     },
     {
       "id": "vsqoYhnjE2Q",
@@ -73570,7 +73505,7 @@
     },
     {
       "id": "G6wYSpLtwRI",
-      "title": "Ranking Every Canadian Provincial Flag",
+      "title": "Canadian Provincial Flags",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 542,
@@ -83034,6 +82969,22 @@
       "thumbnail": "https://i.ytimg.com/vi/H2hJNAqpsQM/hqdefault.jpg"
     },
     {
+      "id": "8NmpmyZWIiM",
+      "title": "Between Two Ducks | Peep and the Big Wide World",
+      "channel": "Peep and the Big Wide World",
+      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
+      "durationSec": 5058,
+      "publishedAt": "2026-12-14T16:00:05Z",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8NmpmyZWIiM/hqdefault.jpg"
+    },
+    {
       "id": "l6VLc9kn0EI",
       "title": "Quack The Artist | Peep and the Big Wide World",
       "channel": "Peep and the Big Wide World",
@@ -83816,22 +83767,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tQGKSPwr5pA/hqdefault.jpg"
-    },
-    {
-      "id": "6tTBIFA1n2s",
-      "title": "I Spy a Spider | Peep and the Big Wide World",
-      "channel": "Peep and the Big Wide World",
-      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
-      "durationSec": 644,
-      "publishedAt": "2026-10-14T15:00:16Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/6tTBIFA1n2s/hqdefault.jpg"
     },
     {
       "id": "JR6xXJkkKcE",
@@ -84836,6 +84771,42 @@
       "thumbnail": "https://i.ytimg.com/vi/ZvmhGQi5qQw/hqdefault.jpg"
     },
     {
+      "id": "aAYdBjB0PaE",
+      "title": "Offline AI Computer on a Raspberry Pi",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 449,
+      "publishedAt": "2026-12-15T04:18:49Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/aAYdBjB0PaE/hqdefault.jpg"
+    },
+    {
+      "id": "C_sA3a9NSS0",
+      "title": "CircuitPython Weekly Meeting for December 14, 2026 @circuitpython #circuitpython #adafruit",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 2076,
+      "publishedAt": "2026-12-14T19:56:04Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/C_sA3a9NSS0/hqdefault.jpg"
+    },
+    {
       "id": "dKn6qPGb4ns",
       "title": "Retro Metro gaming demo",
       "channel": "Adafruit Industries",
@@ -85196,22 +85167,21 @@
       "thumbnail": "https://i.ytimg.com/vi/JN55JgLlaKE/hqdefault.jpg"
     },
     {
-      "id": "lvfHjz2d-LQ",
-      "title": "JP’s Product Pick of the Week 11/24/26",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 1281,
-      "publishedAt": "2026-11-25T08:25:06Z",
+      "id": "dAGfdmZ6ZuY",
+      "title": "Spot at Kia Georgia | Boston Dynamics",
+      "channel": "Boston Dynamics",
+      "channelId": "UC7vVhkEfw4nOGp8TyDk7RcQ",
+      "durationSec": 380,
+      "publishedAt": "2026-12-14T15:00:00Z",
       "topics": [
-        "making",
         "tech",
-        "engineering",
-        "coding"
+        "engineering"
       ],
       "profiles": [
+        "little",
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/lvfHjz2d-LQ/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/dAGfdmZ6ZuY/hqdefault.jpg"
     },
     {
       "id": "NL65Awuv8gU",
@@ -85467,23 +85437,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/laexcnaTrDM/hqdefault.jpg"
-    },
-    {
-      "id": "RpvSMqOT7ls",
-      "title": "Inside the Stretch Test Lab | Boston Dynamics",
-      "channel": "Boston Dynamics",
-      "channelId": "UC7vVhkEfw4nOGp8TyDk7RcQ",
-      "durationSec": 187,
-      "publishedAt": "2025-10-28T14:01:00Z",
-      "topics": [
-        "tech",
-        "engineering"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/RpvSMqOT7ls/hqdefault.jpg"
     },
     {
       "id": "klyUCpCmgz8",
@@ -86851,6 +86804,108 @@
       "thumbnail": "https://i.ytimg.com/vi/hMAvbu9OzwI/hqdefault.jpg"
     },
     {
+      "id": "NOGvNUbRS6o",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42896,
+      "publishedAt": "2026-12-15T03:27:16Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/NOGvNUbRS6o/hqdefault.jpg"
+    },
+    {
+      "id": "2QNn4fox5w8",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-15T02:12:12Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/2QNn4fox5w8/hqdefault.jpg"
+    },
+    {
+      "id": "T32DVuos-Gc",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-14T15:34:40Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/T32DVuos-Gc/hqdefault.jpg"
+    },
+    {
+      "id": "043zEVP6jus",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42896,
+      "publishedAt": "2026-12-14T13:54:48Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/043zEVP6jus/hqdefault.jpg"
+    },
+    {
+      "id": "LaVZuNmekFQ",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42897,
+      "publishedAt": "2026-12-14T03:18:05Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LaVZuNmekFQ/hqdefault.jpg"
+    },
+    {
+      "id": "uDc_fcdGXhs",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-14T01:22:28Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/uDc_fcdGXhs/hqdefault.jpg"
+    },
+    {
       "id": "2AyXSMGB9vA",
       "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
       "channel": "Cosmic Kids Yoga",
@@ -87087,23 +87142,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nAxB65X4mnI/hqdefault.jpg"
-    },
-    {
-      "id": "xgOcLt8y50c",
-      "title": "Giggle Blossom | Jaime's Yoga Adventures! | Kids Animated Yoga",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 915,
-      "publishedAt": "2026-11-17T16:00:39Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/xgOcLt8y50c/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
