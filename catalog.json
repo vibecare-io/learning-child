@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T03:59:10.023Z",
+  "generatedAt": "2026-12-16T19:12:02.708Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -131,6 +131,22 @@
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
     },
     {
+      "id": "CAh9fn423hI",
+      "title": "Amazing Animal Adventures Around the World! | Jack Hanna's Passport Full Episode | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 1196,
+      "publishedAt": "2026-12-16T13:00:11Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/CAh9fn423hI/hqdefault.jpg"
+    },
+    {
       "id": "5USid12glmI",
       "title": "Funniest Pets and Wildlife 🤣 | AFV: Animal Edition Full Episode | Nat Geo Kids",
       "channel": "Nat Geo Kids",
@@ -193,6 +209,21 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/kww3PwoWtMs/hqdefault.jpg"
+    },
+    {
+      "id": "0ulNTBP-56U",
+      "title": "How To Draw A Puppy Stealing A Snowman's Arm",
+      "channel": "Art for Kids Hub",
+      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "durationSec": 817,
+      "publishedAt": "2026-12-16T13:07:29Z",
+      "topics": [
+        "art"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0ulNTBP-56U/hqdefault.jpg"
     },
     {
       "id": "263_-l4E4bs",
@@ -426,6 +457,21 @@
       "thumbnail": "https://i.ytimg.com/vi/Iv293b0fy_o/hqdefault.jpg"
     },
     {
+      "id": "SOV2_nVJ1tQ",
+      "title": "The Very Weird Experiment to Prove Memories Are Edible",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 742,
+      "publishedAt": "2026-12-16T18:00:04Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/SOV2_nVJ1tQ/hqdefault.jpg"
+    },
+    {
       "id": "IGlUaa5arfM",
       "title": "What Crochet Taught Us About Geometry",
       "channel": "SciShow",
@@ -454,21 +500,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/87eqB4QvLGk/hqdefault.jpg"
-    },
-    {
-      "id": "UAYFoeL5zDU",
-      "title": "How Many Continents Are There?",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 777,
-      "publishedAt": "2026-12-11T18:00:27Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/UAYFoeL5zDU/hqdefault.jpg"
     },
     {
       "id": "tJM1wvycAXg",
@@ -626,25 +657,6 @@
         "supervision"
       ],
       "thumbnail": "https://i.ytimg.com/vi/cmGMlzXlbUQ/hqdefault.jpg"
-    },
-    {
-      "id": "gicEOsFtMxw",
-      "title": "I Tested The World's Most Dangerous Animals",
-      "channel": "Mark Rober",
-      "channelId": "UCY1kMZp36IQSyNx_9h4mpCg",
-      "durationSec": 2048,
-      "publishedAt": "2026-11-21T14:00:14Z",
-      "topics": [
-        "science",
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "flags": [
-        "supervision"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/gicEOsFtMxw/hqdefault.jpg"
     },
     {
       "id": "TaqsdQADC6s",
@@ -1690,6 +1702,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/VaHy63Mfd2Y/hqdefault.jpg"
+    },
+    {
+      "id": "4YT4eviMLDU",
+      "title": "Toothpick and Marshmallow Igloo: Winter STEM Activity",
+      "channel": "GenerationGenius",
+      "channelId": "UCjxu5mHqZnVlb_8-Zjv-D1A",
+      "durationSec": 162,
+      "publishedAt": "2026-12-16T14:00:52Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4YT4eviMLDU/hqdefault.jpg"
     },
     {
       "id": "NTKzmiwnfyQ",
@@ -2828,6 +2856,23 @@
       "thumbnail": "https://i.ytimg.com/vi/BbzCA0Lgf3Y/hqdefault.jpg"
     },
     {
+      "id": "Eqs54UEtfgU",
+      "title": "Crystal Ornament",
+      "channel": "Sick Science!",
+      "channelId": "UCDom90xOqP4avehFjSJO6NA",
+      "durationSec": 191,
+      "publishedAt": "2026-12-16T18:30:31Z",
+      "topics": [
+        "science",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Eqs54UEtfgU/hqdefault.jpg"
+    },
+    {
       "id": "GBs4FJY6vKQ",
       "title": "Wrapping Paper Magic   Mobius Strip",
       "channel": "Sick Science!",
@@ -3030,23 +3075,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/XYn8lSJ6fzw/hqdefault.jpg"
-    },
-    {
-      "id": "bdFwRnrf4bs",
-      "title": "Making A Bouncing Bubble...",
-      "channel": "Sick Science!",
-      "channelId": "UCDom90xOqP4avehFjSJO6NA",
-      "durationSec": 134,
-      "publishedAt": "2026-06-09T20:53:14Z",
-      "topics": [
-        "science",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/bdFwRnrf4bs/hqdefault.jpg"
     },
     {
       "id": "Qltb4iDnizw",
@@ -6270,11 +6298,26 @@
       "thumbnail": "https://i.ytimg.com/vi/z4KrIsRtqaE/hqdefault.jpg"
     },
     {
+      "id": "Q4gZugJKY0o",
+      "title": "Explore Aram Chaos on Mars with Mars Express",
+      "channel": "European Space Agency, ESA",
+      "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
+      "durationSec": 295,
+      "publishedAt": "2026-12-16T15:00:08Z",
+      "topics": [
+        "space"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Q4gZugJKY0o/hqdefault.jpg"
+    },
+    {
       "id": "FQKqSaulE7M",
       "title": "IMM26: Opening session (Official ESA broadcast)",
       "channel": "European Space Agency, ESA",
       "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
-      "durationSec": 12021,
+      "durationSec": 12020,
       "publishedAt": "2026-12-16T03:37:14Z",
       "topics": [
         "space"
@@ -6289,7 +6332,7 @@
       "title": "IMM26: Press conference (Official ESA broadcast)",
       "channel": "European Space Agency, ESA",
       "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
-      "durationSec": 2881,
+      "durationSec": 2880,
       "publishedAt": "2026-12-15T17:23:58Z",
       "topics": [
         "space"
@@ -6525,19 +6568,20 @@
       "thumbnail": "https://i.ytimg.com/vi/BvjWVyde5Ns/hqdefault.jpg"
     },
     {
-      "id": "72o0cNglths",
-      "title": "What happened this month at the European Space Agency? (October 2026)",
-      "channel": "European Space Agency, ESA",
-      "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
-      "durationSec": 270,
-      "publishedAt": "2026-10-30T15:00:02Z",
+      "id": "vPKpaM4msQU",
+      "title": "Jupiter's Moon Europa Is Nothing Like We Expected",
+      "channel": "Astrum",
+      "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
+      "durationSec": 1611,
+      "publishedAt": "2026-12-16T17:00:14Z",
       "topics": [
-        "space"
+        "space",
+        "exploration"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/72o0cNglths/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/vPKpaM4msQU/hqdefault.jpg"
     },
     {
       "id": "r56K-sqXgt4",
@@ -7194,22 +7238,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Sxyps-CIr8A/hqdefault.jpg"
-    },
-    {
-      "id": "ztyMqsc0kIA",
-      "title": "Why You Should Pay Attention to TRAPPIST-1",
-      "channel": "Astrum",
-      "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "durationSec": 1780,
-      "publishedAt": "2026-04-20T16:01:27Z",
-      "topics": [
-        "space",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ztyMqsc0kIA/hqdefault.jpg"
     },
     {
       "id": "C7NEj5te4L4",
@@ -9851,21 +9879,6 @@
       "thumbnail": "https://i.ytimg.com/vi/eg_kXqeR15Y/hqdefault.jpg"
     },
     {
-      "id": "CUJbwTCwHPI",
-      "title": "Back to School Songs for Kids (45 min)  🚍🍎 Learning, Movement & Music with Laurie Berkner",
-      "channel": "The Laurie Berkner Band - Kids Songs",
-      "channelId": "UCQ9o9F8HYJV85XjciUS86_Q",
-      "durationSec": 2652,
-      "publishedAt": "2026-08-28T10:01:01Z",
-      "topics": [
-        "music"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/CUJbwTCwHPI/hqdefault.jpg"
-    },
-    {
       "id": "RideGnMsclM",
       "title": "Kids | Learn Music from the Civil Rights Era and Beyond",
       "channel": "Carnegie Hall Kids",
@@ -10680,6 +10693,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tYsbTHejy-w/hqdefault.jpg"
+    },
+    {
+      "id": "vxps7EMwp1E",
+      "title": "Philharmonia Christmas Brass ensemble performs 'Gaudete' 🎺🎄",
+      "channel": "Philharmonia Orchestra",
+      "channelId": "UCKzx92ZqX1PKYTC-FC-CZRQ",
+      "durationSec": 168,
+      "publishedAt": "2026-12-16T16:59:37Z",
+      "topics": [
+        "music"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/vxps7EMwp1E/hqdefault.jpg"
     },
     {
       "id": "z8Ye7xZ4Z9w",
@@ -13096,6 +13125,22 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
+    },
+    {
+      "id": "fjJYYxScZ9s",
+      "title": "How to Draw Venom | Sketch + LIVE CHAT Premiere",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 2786,
+      "publishedAt": "2026-12-16T15:00:08Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fjJYYxScZ9s/hqdefault.jpg"
     },
     {
       "id": "VaQXG3D3wQA",
@@ -20405,6 +20450,22 @@
       "thumbnail": "https://i.ytimg.com/vi/FP735j4Nk-s/hqdefault.jpg"
     },
     {
+      "id": "3g295gb-95I",
+      "title": "Handyman Hal Has BIG Fun at Big Air! | Trampolines, Slides & Awesome Adventures for Kids",
+      "channel": "Handyman Hal",
+      "channelId": "UC8KyyhPfL4v2sZGbcGg7b7Q",
+      "durationSec": 7836,
+      "publishedAt": "2026-12-16T12:00:06Z",
+      "topics": [
+        "making",
+        "engineering"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3g295gb-95I/hqdefault.jpg"
+    },
+    {
       "id": "ThD5Unyx3hM",
       "title": "Christmas Parade on a Fire Truck! | Stations Across the Nation",
       "channel": "Handyman Hal",
@@ -21171,22 +21232,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Z1yl0xkFuQs/hqdefault.jpg"
-    },
-    {
-      "id": "EtobN35ei1E",
-      "title": "🏴‍☠️ Handyman Hal's Pirate Adventure at LEGOLAND! | Treasure Hunt & Pirate Ship Fun!",
-      "channel": "Handyman Hal",
-      "channelId": "UC8KyyhPfL4v2sZGbcGg7b7Q",
-      "durationSec": 1827,
-      "publishedAt": "2026-06-18T10:00:25Z",
-      "topics": [
-        "making",
-        "engineering"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/EtobN35ei1E/hqdefault.jpg"
     },
     {
       "id": "0AqxJn_iLxs",
@@ -24069,6 +24114,23 @@
       "thumbnail": "https://i.ytimg.com/vi/5mzCjlBECn8/hqdefault.jpg"
     },
     {
+      "id": "tNpRjuxm0uk",
+      "title": "Test Bench CAD: The Wheel | Marble Machine #490",
+      "channel": "Wintergatan",
+      "channelId": "UCcXhhVwCT6_WqjkEniejRJQ",
+      "durationSec": 1438,
+      "publishedAt": "2026-12-16T17:12:47Z",
+      "topics": [
+        "engineering",
+        "music",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/tNpRjuxm0uk/hqdefault.jpg"
+    },
+    {
       "id": "0veNlexnQ6A",
       "title": "Why Design Experts Use This CAD Architecture | Marble Machine #489",
       "channel": "Wintergatan",
@@ -24900,23 +24962,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/kdtBtiAVMh8/hqdefault.jpg"
-    },
-    {
-      "id": "Xito2etLzfo",
-      "title": "The Monster I Learned to Love - Marble Machine Weekly Recap",
-      "channel": "Wintergatan",
-      "channelId": "UCcXhhVwCT6_WqjkEniejRJQ",
-      "durationSec": 522,
-      "publishedAt": "2026-04-01T16:12:59Z",
-      "topics": [
-        "engineering",
-        "music",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Xito2etLzfo/hqdefault.jpg"
     },
     {
       "id": "psQhnDWmiyE",
@@ -35930,6 +35975,22 @@
       "thumbnail": "https://i.ytimg.com/vi/VxVOwCIyqO8/hqdefault.jpg"
     },
     {
+      "id": "ePvpdsQUFqQ",
+      "title": "Why Distributed Systems Crash Under Load (The Microsoft Bug) - Computerphile",
+      "channel": "Computerphile",
+      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
+      "durationSec": 1378,
+      "publishedAt": "2026-12-16T14:00:33Z",
+      "topics": [
+        "tech",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ePvpdsQUFqQ/hqdefault.jpg"
+    },
+    {
       "id": "Id6T3Bv5BKc",
       "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
       "channel": "Computerphile",
@@ -36568,22 +36629,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ZP6Bh3iWklQ/hqdefault.jpg"
-    },
-    {
-      "id": "YDdKiQNw80c",
-      "title": "Vector Search with LLMs - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 1218,
-      "publishedAt": "2026-03-11T14:30:26Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/YDdKiQNw80c/hqdefault.jpg"
     },
     {
       "id": "gClQ3ZAiPQY",
@@ -40447,6 +40492,22 @@
       "thumbnail": "https://i.ytimg.com/vi/5E1i0_K-apE/hqdefault.jpg"
     },
     {
+      "id": "ICefY1I81As",
+      "title": "London Used to Have Trams Everywhere",
+      "channel": "Jago Hazzard",
+      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
+      "durationSec": 578,
+      "publishedAt": "2026-12-16T17:30:00Z",
+      "topics": [
+        "history",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ICefY1I81As/hqdefault.jpg"
+    },
+    {
       "id": "Tg5ZnVwMLPI",
       "title": "The Earl of Earl's Court, the Baron of Barons Court and the Raven of Ravenscourt Park ",
       "channel": "Jago Hazzard",
@@ -41229,22 +41290,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/zPwqsO8UYGs/hqdefault.jpg"
-    },
-    {
-      "id": "apI5DL0G1ZI",
-      "title": "Stepney Green: A Stepney in the Right Direction",
-      "channel": "Jago Hazzard",
-      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
-      "durationSec": 765,
-      "publishedAt": "2026-08-21T16:30:18Z",
-      "topics": [
-        "history",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/apI5DL0G1ZI/hqdefault.jpg"
     },
     {
       "id": "nUFF0Qzto8k",
@@ -43119,6 +43164,23 @@
       "thumbnail": "https://i.ytimg.com/vi/9RpQ6kRM-tk/hqdefault.jpg"
     },
     {
+      "id": "FhYUgnuQvxA",
+      "title": "Dwarflab DRACO Smart Telescope – In-Depth Review & Real Results",
+      "channel": "AstroBackyard",
+      "channelId": "UCn3npsPixgoi_xLdCg9J-LQ",
+      "durationSec": 1205,
+      "publishedAt": "2026-12-16T17:37:33Z",
+      "topics": [
+        "space",
+        "making",
+        "tech"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FhYUgnuQvxA/hqdefault.jpg"
+    },
+    {
       "id": "-0owjCiBb98",
       "title": "The Best Telescope For Beginners (My Top 4!)",
       "channel": "AstroBackyard",
@@ -43712,23 +43774,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/IOmNMKjLLts/hqdefault.jpg"
-    },
-    {
-      "id": "peO2vGTHBwQ",
-      "title": "LRGB Astrophotography Processing Tutorial (EASY!)",
-      "channel": "AstroBackyard",
-      "channelId": "UCn3npsPixgoi_xLdCg9J-LQ",
-      "durationSec": 997,
-      "publishedAt": "2025-03-08T21:22:02Z",
-      "topics": [
-        "space",
-        "making",
-        "tech"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/peO2vGTHBwQ/hqdefault.jpg"
     },
     {
       "id": "U-RBNbr5TYA",
@@ -66797,6 +66842,23 @@
       "thumbnail": "https://i.ytimg.com/vi/9ArDPFXb0lc/hqdefault.jpg"
     },
     {
+      "id": "eC4ILNK8iec",
+      "title": "Digging at the AZRE Claim with an Incredible Crew of People",
+      "channel": "Currently Rockhounding",
+      "channelId": "UCoHQzOP2GH5WUiFCIOCX8eQ",
+      "durationSec": 1642,
+      "publishedAt": "2026-12-16T16:00:31Z",
+      "topics": [
+        "science",
+        "exploration",
+        "nature"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/eC4ILNK8iec/hqdefault.jpg"
+    },
+    {
       "id": "ghu-xY9y_QU",
       "title": "Lapidary Machine Scams Are Out of Control",
       "channel": "Currently Rockhounding",
@@ -67526,23 +67588,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FAzy84ZUR4c/hqdefault.jpg"
-    },
-    {
-      "id": "90ofxMtvIro",
-      "title": "The Intarsia Fence 2.0",
-      "channel": "Currently Rockhounding",
-      "channelId": "UCoHQzOP2GH5WUiFCIOCX8eQ",
-      "durationSec": 397,
-      "publishedAt": "2026-03-28T15:00:00Z",
-      "topics": [
-        "science",
-        "exploration",
-        "nature"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/90ofxMtvIro/hqdefault.jpg"
     },
     {
       "id": "vNbxScvfj4A",
@@ -68632,6 +68677,22 @@
       "thumbnail": "https://i.ytimg.com/vi/O0BrvcY9xyI/hqdefault.jpg"
     },
     {
+      "id": "rBt3Ys4raGE",
+      "title": "Deadly M5.4 Earthquake Strikes China; Geologist Analysis",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 264,
+      "publishedAt": "2026-12-16T19:00:25Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/rBt3Ys4raGE/hqdefault.jpg"
+    },
+    {
       "id": "JVRDjt9DggY",
       "title": "This Week in Volcano News; Lava Fountains Expected at Kilauea, Fourpeaked Earthquakes",
       "channel": "GeologyHub",
@@ -69366,22 +69427,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/lXcKIoXN0Xw/hqdefault.jpg"
-    },
-    {
-      "id": "ebbb7S6A8J8",
-      "title": "This Week in Volcano News; 6 New Vents Erupt at Kilauea, Lokon Earthquakes",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 380,
-      "publishedAt": "2026-09-20T18:00:19Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ebbb7S6A8J8/hqdefault.jpg"
     },
     {
       "id": "t2uz8pMI_so",
@@ -76379,21 +76424,6 @@
       "thumbnail": "https://i.ytimg.com/vi/qtZlYmrKD-I/hqdefault.jpg"
     },
     {
-      "id": "HZ4S7_GRo2E",
-      "title": "HSA Explained for Beginners: The Only Triple Tax-Free Account",
-      "channel": "Easy Peasy Finance",
-      "channelId": "UCZl9ry5ew_2YeCQ6ECk8sxA",
-      "durationSec": 256,
-      "publishedAt": "2026-09-22T13:00:32Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/HZ4S7_GRo2E/hqdefault.jpg"
-    },
-    {
       "id": "kRbSO-ZCG4g",
       "title": "Loans for Kids",
       "channel": "Kid Economist",
@@ -83061,6 +83091,22 @@
       "thumbnail": "https://i.ytimg.com/vi/H2hJNAqpsQM/hqdefault.jpg"
     },
     {
+      "id": "szsARne7qT4",
+      "title": "What Noise Does The Sun Make? | Peep and the Big Wide World",
+      "channel": "Peep and the Big Wide World",
+      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
+      "durationSec": 2573,
+      "publishedAt": "2026-12-16T16:00:02Z",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/szsARne7qT4/hqdefault.jpg"
+    },
+    {
       "id": "8NmpmyZWIiM",
       "title": "Between Two Ducks | Peep and the Big Wide World",
       "channel": "Peep and the Big Wide World",
@@ -83843,22 +83889,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/-nWGMKt3ybI/hqdefault.jpg"
-    },
-    {
-      "id": "tQGKSPwr5pA",
-      "title": "Robin in the Bat Cave | Peep and the Big Wide World",
-      "channel": "Peep and the Big Wide World",
-      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
-      "durationSec": 645,
-      "publishedAt": "2026-10-15T15:00:21Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/tQGKSPwr5pA/hqdefault.jpg"
     },
     {
       "id": "JR6xXJkkKcE",
@@ -84863,12 +84893,66 @@
       "thumbnail": "https://i.ytimg.com/vi/ZvmhGQi5qQw/hqdefault.jpg"
     },
     {
+      "id": "GfT3xrC-4I4",
+      "title": "3D Hangouts Episode 553 HomeView, Light Bulb and Santa Claus Sword  #3dprinting",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 168,
+      "publishedAt": "2026-12-16T18:52:53Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/GfT3xrC-4I4/hqdefault.jpg"
+    },
+    {
+      "id": "SVUfqXD4kkY",
+      "title": "3D Hangouts – HomeView, Holiday Lightbulb and Santa Claus Sword",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 3086,
+      "publishedAt": "2026-12-16T14:42:03Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/SVUfqXD4kkY/hqdefault.jpg"
+    },
+    {
+      "id": "tvxvTfipF2Y",
+      "title": "Build a DIY HomeView with electronics from #adafruit #3dprinting",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 181,
+      "publishedAt": "2026-12-16T13:01:09Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/tvxvTfipF2Y/hqdefault.jpg"
+    },
+    {
       "id": "lfl5hiYKKnY",
       "title": "JP’s Product Pick of the Week 12/15/26",
       "channel": "Adafruit Industries",
       "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 1537,
-      "publishedAt": "2026-12-15T19:29:20Z",
+      "durationSec": 1535,
+      "publishedAt": "2026-12-16T08:28:15Z",
       "topics": [
         "making",
         "tech",
@@ -84885,8 +84969,8 @@
       "title": "Deep Dive w/ Tim: Library PR Reviews & Local Small Agent Harness For CircuitPython Hardware",
       "channel": "Adafruit Industries",
       "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 3775,
-      "publishedAt": "2026-12-15T15:00:01Z",
+      "durationSec": 3777,
+      "publishedAt": "2026-12-16T05:10:55Z",
       "topics": [
         "making",
         "tech",
@@ -84897,6 +84981,24 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Tc8AKqKX0Mw/hqdefault.jpg"
+    },
+    {
+      "id": "H8KD9OIs0W0",
+      "title": "DIY HomeView #adafruit #3dprinting",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 251,
+      "publishedAt": "2026-12-16T05:00:06Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/H8KD9OIs0W0/hqdefault.jpg"
     },
     {
       "id": "aAYdBjB0PaE",
@@ -85241,22 +85343,21 @@
       "thumbnail": "https://i.ytimg.com/vi/NQEOaR9BO80/hqdefault.jpg"
     },
     {
-      "id": "g7aaw7TEBKM",
-      "title": "CircuitPython Weekly Meeting for November 30, 2026 @circuitpython #circuitpython #adafruit",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 2260,
-      "publishedAt": "2026-11-30T19:59:28Z",
+      "id": "icy5PYYiqi8",
+      "title": "Tech Talk | End-to-End Sequencing at Hyundai Motor Group Metaplant America | Boston Dynamics",
+      "channel": "Boston Dynamics",
+      "channelId": "UC7vVhkEfw4nOGp8TyDk7RcQ",
+      "durationSec": 523,
+      "publishedAt": "2026-12-16T15:00:01Z",
       "topics": [
-        "making",
         "tech",
-        "engineering",
-        "coding"
+        "engineering"
       ],
       "profiles": [
+        "little",
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/g7aaw7TEBKM/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/icy5PYYiqi8/hqdefault.jpg"
     },
     {
       "id": "dAGfdmZ6ZuY",
@@ -85512,23 +85613,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/SRZ9E48B6aM/hqdefault.jpg"
-    },
-    {
-      "id": "laexcnaTrDM",
-      "title": "Why Humanoids Are the Future of Manufacturing | Boston Dynamics Webinar",
-      "channel": "Boston Dynamics",
-      "channelId": "UC7vVhkEfw4nOGp8TyDk7RcQ",
-      "durationSec": 3140,
-      "publishedAt": "2025-11-18T17:51:23Z",
-      "topics": [
-        "tech",
-        "engineering"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/laexcnaTrDM/hqdefault.jpg"
     },
     {
       "id": "klyUCpCmgz8",
@@ -86896,6 +86980,40 @@
       "thumbnail": "https://i.ytimg.com/vi/hMAvbu9OzwI/hqdefault.jpg"
     },
     {
+      "id": "aCeAs4jSJO4",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42899,
+      "publishedAt": "2026-12-16T15:38:10Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/aCeAs4jSJO4/hqdefault.jpg"
+    },
+    {
+      "id": "Q_JMoGRF9u0",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42925,
+      "publishedAt": "2026-12-16T03:02:08Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Q_JMoGRF9u0/hqdefault.jpg"
+    },
+    {
       "id": "yF3eH54lnY4",
       "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
       "channel": "Cosmic Kids Yoga",
@@ -87899,12 +88017,12 @@
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
     },
     {
-      "id": "1Xkva9i67QU",
-      "title": "Sesame Street Full Episodes!🔴Learn ABCs, 123s, Nursery Rhymes, & MORE",
+      "id": "hbn_W5AL1Dw",
+      "title": "Winter Car Race with Elmo, Abby, & Cookie Monster 🏎️ ❄️  | Sesame Street Racers",
       "channel": "Sesame Street",
       "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
-      "durationSec": 16101,
-      "publishedAt": "2026-12-15T17:12:24Z",
+      "durationSec": 155,
+      "publishedAt": "2026-12-16T12:30:11Z",
       "topics": [
         "reading",
         "music"
@@ -87912,7 +88030,7 @@
       "profiles": [
         "little"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/1Xkva9i67QU/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/hbn_W5AL1Dw/hqdefault.jpg"
     },
     {
       "id": "HxFwI7oIj4w",
@@ -88457,22 +88575,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/L_Few-yESmo/hqdefault.jpg"
-    },
-    {
-      "id": "WFlSgegCFvc",
-      "title": "Saving the Halloween Hayride! #sesamestreet",
-      "channel": "Sesame Street",
-      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
-      "durationSec": 122,
-      "publishedAt": "2026-10-17T11:30:32Z",
-      "topics": [
-        "reading",
-        "music"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/WFlSgegCFvc/hqdefault.jpg"
     },
     {
       "id": "iqPg_JJqz68",
