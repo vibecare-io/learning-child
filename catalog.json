@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T14:56:31.333Z",
+  "generatedAt": "2026-12-21T18:20:17.894Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -131,6 +131,22 @@
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
     },
     {
+      "id": "duwJiW5y7TY",
+      "title": "Wormholes would make visiting other galaxies and universes a lot faster! 🚀 | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 145,
+      "publishedAt": "2026-12-20T15:00:16Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/duwJiW5y7TY/hqdefault.jpg"
+    },
+    {
       "id": "Q64UAFCS3Jg",
       "title": "The Secret Behind Airplane Meals | Made in a Day Full Episode | Airplane Meals",
       "channel": "Nat Geo Kids",
@@ -195,20 +211,34 @@
       "thumbnail": "https://i.ytimg.com/vi/eoJivENnzCk/hqdefault.jpg"
     },
     {
-      "id": "CAh9fn423hI",
-      "title": "Amazing Animal Adventures Around the World! | Jack Hanna's Passport Full Episode | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
-      "durationSec": 1196,
-      "publishedAt": "2026-12-16T13:00:11Z",
+      "id": "iiwuPXKrZ5k",
+      "title": "How To Draw A Baby Polar Bear Hugging A Christmas Present",
+      "channel": "Art for Kids Hub",
+      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "durationSec": 796,
+      "publishedAt": "2026-12-21T16:00:24Z",
       "topics": [
-        "animals",
-        "science"
+        "art"
       ],
       "profiles": [
         "little"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/CAh9fn423hI/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/iiwuPXKrZ5k/hqdefault.jpg"
+    },
+    {
+      "id": "Nb1Id0Piu0w",
+      "title": "How To Draw A Christmas Tree Running Away From A Kitten",
+      "channel": "Art for Kids Hub",
+      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "durationSec": 813,
+      "publishedAt": "2026-12-20T16:00:10Z",
+      "topics": [
+        "art"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Nb1Id0Piu0w/hqdefault.jpg"
     },
     {
       "id": "HyusEfLCbyc",
@@ -241,36 +271,6 @@
       "thumbnail": "https://i.ytimg.com/vi/0ulNTBP-56U/hqdefault.jpg"
     },
     {
-      "id": "263_-l4E4bs",
-      "title": "How To Draw A Gingerbread Man Taking A Hot Chocolate Bath",
-      "channel": "Art for Kids Hub",
-      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "durationSec": 514,
-      "publishedAt": "2026-12-14T22:55:26Z",
-      "topics": [
-        "art"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/263_-l4E4bs/hqdefault.jpg"
-    },
-    {
-      "id": "ZVuVahZcB1E",
-      "title": "How To Draw A Funny Snowman With Penguins | Folding Surprise",
-      "channel": "Art for Kids Hub",
-      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "durationSec": 977,
-      "publishedAt": "2026-12-10T21:19:29Z",
-      "topics": [
-        "art"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ZVuVahZcB1E/hqdefault.jpg"
-    },
-    {
       "id": "wjJv_mWhGAk",
       "title": "The Twelve Days of Christmas Numberblocks Special | Learn to Count | Number Cartoon | Numberblocks",
       "channel": "Numberblocks",
@@ -299,36 +299,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UCNkdmv_Jbo/hqdefault.jpg"
-    },
-    {
-      "id": "yDoCg_creF8",
-      "title": "The Snowy Adventures of Numberblock 4  | Learn to Count for Kids | Number Cartoon | Numberblocks",
-      "channel": "Numberblocks",
-      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-      "durationSec": 4846,
-      "publishedAt": "2026-12-18T11:00:09Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/yDoCg_creF8/hqdefault.jpg"
-    },
-    {
-      "id": "o7woavNWOEI",
-      "title": "Christmas Counting Songs for Kids | Learn to Count Compilation | Number Cartoon | Numberblocks",
-      "channel": "Numberblocks",
-      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-      "durationSec": 4731,
-      "publishedAt": "2026-12-17T11:00:28Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/o7woavNWOEI/hqdefault.jpg"
     },
     {
       "id": "Jt-18xu2hGg",
@@ -427,6 +397,21 @@
       "thumbnail": "https://i.ytimg.com/vi/1IVlILdETAw/hqdefault.jpg"
     },
     {
+      "id": "71h5lav3Gss",
+      "title": "Spots & Stripes - Numberphile",
+      "channel": "Numberphile",
+      "channelId": "UCoxcjq-8xIDTYp3uz647V5A",
+      "durationSec": 2049,
+      "publishedAt": "2026-12-21T12:07:35Z",
+      "topics": [
+        "maths"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/71h5lav3Gss/hqdefault.jpg"
+    },
+    {
       "id": "Q-vcYjBlAR0",
       "title": "Should Levent Alpöge win the Fields Medal? - Numberphile",
       "channel": "Numberphile",
@@ -457,19 +442,19 @@
       "thumbnail": "https://i.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg"
     },
     {
-      "id": "Iv293b0fy_o",
-      "title": "Gaps Between Gaps - Numberphile",
-      "channel": "Numberphile",
-      "channelId": "UCoxcjq-8xIDTYp3uz647V5A",
-      "durationSec": 1162,
-      "publishedAt": "2026-12-05T15:32:59Z",
+      "id": "Z3-cm9ugCbQ",
+      "title": "How the Chloroform Serial Killer Changed Forensics",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 924,
+      "publishedAt": "2026-12-21T18:00:35Z",
       "topics": [
-        "maths"
+        "science"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/Iv293b0fy_o/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/Z3-cm9ugCbQ/hqdefault.jpg"
     },
     {
       "id": "Y9BXKvJU6yQ",
@@ -515,21 +500,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/SOV2_nVJ1tQ/hqdefault.jpg"
-    },
-    {
-      "id": "IGlUaa5arfM",
-      "title": "What Crochet Taught Us About Geometry",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 744,
-      "publishedAt": "2026-12-15T18:00:24Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/IGlUaa5arfM/hqdefault.jpg"
     },
     {
       "id": "j2OwxOGwadU",
@@ -5538,6 +5508,74 @@
       "thumbnail": "https://i.ytimg.com/vi/tIlshNCG6NI/hqdefault.jpg"
     },
     {
+      "id": "qwL3u2PcwuA",
+      "title": "NASA's Mission Control of the Future",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "durationSec": 163,
+      "publishedAt": "2026-12-21T17:58:53Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qwL3u2PcwuA/hqdefault.jpg"
+    },
+    {
+      "id": "wzi3DLxWALg",
+      "title": "NASA Connects Lunar Operations at the Moon Base",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "durationSec": 126,
+      "publishedAt": "2026-12-21T17:58:42Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/wzi3DLxWALg/hqdefault.jpg"
+    },
+    {
+      "id": "CkgYbtpew7E",
+      "title": "Moon Base Update: December 2026 (Dec. 21, 2026)",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "durationSec": 4881,
+      "publishedAt": "2026-12-21T16:55:54Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/CkgYbtpew7E/hqdefault.jpg"
+    },
+    {
+      "id": "R19FrlmQu7I",
+      "title": "NASA’s SpaceX Crew-13 Dragon Spacecraft Port Relocation",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "durationSec": 5002,
+      "publishedAt": "2026-12-21T12:26:24Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/R19FrlmQu7I/hqdefault.jpg"
+    },
+    {
       "id": "sdqmf-ZuWJ4",
       "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
       "channel": "NASA",
@@ -6114,23 +6152,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/90Kgw_SvK4w/hqdefault.jpg"
-    },
-    {
-      "id": "MVt2139voxk",
-      "title": "For Earth, With Love: Artemis II",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "durationSec": 203,
-      "publishedAt": "2026-09-03T17:14:03Z",
-      "topics": [
-        "space",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/MVt2139voxk/hqdefault.jpg"
     },
     {
       "id": "PEar9X3NBNM",
@@ -7673,24 +7694,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/4NtYJNO8Qes/hqdefault.jpg"
-    },
-    {
-      "id": "Jd6elWlKG-g",
-      "title": "Why Don't Blue Whales Eat Fish?",
-      "channel": "MinuteEarth",
-      "channelId": "UCeiYXex_fwgYDonaTcSIk6w",
-      "durationSec": 150,
-      "publishedAt": "2026-04-30T17:58:34Z",
-      "topics": [
-        "nature",
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Jd6elWlKG-g/hqdefault.jpg"
     },
     {
       "id": "k9hOQCbgd1o",
@@ -10767,6 +10770,22 @@
       "thumbnail": "https://i.ytimg.com/vi/tYsbTHejy-w/hqdefault.jpg"
     },
     {
+      "id": "sMV2PvlqJHk",
+      "title": "Sol Gabetta and the Philharmonia cellos perform R. Schumann's Fünf Stücke im Volkston 🎻",
+      "channel": "Philharmonia Orchestra",
+      "channelId": "UCKzx92ZqX1PKYTC-FC-CZRQ",
+      "durationSec": 289,
+      "publishedAt": "2026-12-21T17:34:15Z",
+      "topics": [
+        "music"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sMV2PvlqJHk/hqdefault.jpg"
+    },
+    {
       "id": "laWiLjha7vQ",
       "title": "Dvořák’s Symphony No. 9 with Principal Conductor Santtu-Matias Rouvali",
       "channel": "Philharmonia Orchestra",
@@ -11583,6 +11602,23 @@
       "thumbnail": "https://i.ytimg.com/vi/jb9OPM1tUfk/hqdefault.jpg"
     },
     {
+      "id": "h69AeMUL52I",
+      "title": "How to Draw Alice Doe | Disney Hexed",
+      "channel": "Draw So Cute",
+      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
+      "durationSec": 845,
+      "publishedAt": "2026-12-21T15:00:20Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/h69AeMUL52I/hqdefault.jpg"
+    },
+    {
       "id": "sAKxwz1HiEM",
       "title": "How to Draw Rumi Huntrix Dance Rehearsal 💖 Kpop Demon Hunters",
       "channel": "Draw So Cute",
@@ -12380,23 +12416,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/VKJTXcdlbe0/hqdefault.jpg"
-    },
-    {
-      "id": "6Uap-uQ5uxg",
-      "title": "How to Draw a Cat Witch | Pusheen Halloween",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 559,
-      "publishedAt": "2026-10-10T16:00:26Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/6Uap-uQ5uxg/hqdefault.jpg"
     },
     {
       "id": "MB7wxd8Bz18",
@@ -13197,6 +13216,22 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
+    },
+    {
+      "id": "57MXaeYrqfE",
+      "title": "How to Draw Freddy Fazbear | Sketch + LIVE CHAT Premiere",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 3237,
+      "publishedAt": "2026-12-21T15:00:11Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/57MXaeYrqfE/hqdefault.jpg"
     },
     {
       "id": "GJp58zBNDgo",
@@ -20449,6 +20484,23 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/HdgKWKLNSMY/hqdefault.jpg"
+    },
+    {
+      "id": "6nmjAx9DzgI",
+      "title": "Can you make a Cup of Tea with a Marble?",
+      "channel": "Kids Invent Stuff",
+      "channelId": "UC-glo52BMvZH9PPUamjGIcw",
+      "durationSec": 1085,
+      "publishedAt": "2026-12-20T16:00:34Z",
+      "topics": [
+        "engineering",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/6nmjAx9DzgI/hqdefault.jpg"
     },
     {
       "id": "cFF4IWdAjZI",
@@ -28382,21 +28434,6 @@
       "thumbnail": "https://i.ytimg.com/vi/9iyEOokQPME/hqdefault.jpg"
     },
     {
-      "id": "G1k4OS4X4O8",
-      "title": "History of the Arabic language (part 1)",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 162,
-      "publishedAt": "2026-06-20T15:30:12Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/G1k4OS4X4O8/hqdefault.jpg"
-    },
-    {
       "id": "nkIPptWiD8s",
       "title": "'The Queen of Chess: How Judit Polgár Changed the Game' read by Sarah Pidgeon",
       "channel": "StorylineOnline",
@@ -29598,7 +29635,7 @@
     },
     {
       "id": "NyebVPVDJQA",
-      "title": "3 Christmas Stories for Kids Read Aloud | Don't Let the Pigeon Drive the Sleigh | Little Red Sleigh",
+      "title": "Don't Let the Pigeon Drive the Sleigh + 2 Christmas Stories Read Aloud that Sleigh!",
       "channel": "KidTimeStoryTime",
       "channelId": "UCEPsNDUhUm-7yZhUjQQNqwQ",
       "durationSec": 2371,
@@ -36656,38 +36693,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/7WEewUVQabU/hqdefault.jpg"
-    },
-    {
-      "id": "G1VgXqKZMZE",
-      "title": "Finding Hardware Bugs - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 1090,
-      "publishedAt": "2026-04-29T13:00:28Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/G1VgXqKZMZE/hqdefault.jpg"
-    },
-    {
-      "id": "cYS57xJuRP8",
-      "title": "Original Hello World in \"B\" Programming Language - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 549,
-      "publishedAt": "2026-04-17T12:30:53Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/cYS57xJuRP8/hqdefault.jpg"
     },
     {
       "id": "gClQ3ZAiPQY",
@@ -45769,22 +45774,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/6EM6yVLLHNY/hqdefault.jpg"
-    },
-    {
-      "id": "AeDQfI3g-J4",
-      "title": "The longest wait to win a Nobel Prize in Physics... #shorts",
-      "channel": "Dr. Becky",
-      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
-      "durationSec": 156,
-      "publishedAt": "2026-09-11T15:00:30Z",
-      "topics": [
-        "space",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/AeDQfI3g-J4/hqdefault.jpg"
     },
     {
       "id": "G1aOougM9Sc",
@@ -57619,6 +57608,22 @@
       "thumbnail": "https://i.ytimg.com/vi/ZW7p1Qb-1F4/hqdefault.jpg"
     },
     {
+      "id": "5V0TSvd7yLI",
+      "title": "How to Draw 2027 in 3D: Awesome Trick Art Time Lapse",
+      "channel": "Circle Line Art School",
+      "channelId": "UCVQxmyIOutGT4lmWlDN9pmA",
+      "durationSec": 250,
+      "publishedAt": "2026-12-20T16:00:15Z",
+      "topics": [
+        "art",
+        "maths"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5V0TSvd7yLI/hqdefault.jpg"
+    },
+    {
       "id": "nP19xUWh6gQ",
       "title": "See How to Draw a City using Two-Point Perspective Fast",
       "channel": "Circle Line Art School",
@@ -58321,22 +58326,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/LMSLXW7Cpts/hqdefault.jpg"
-    },
-    {
-      "id": "vZIZqm4kNn0",
-      "title": "Drawing Star Wars Imperial Star Destroyer | Detailed Tutorial",
-      "channel": "Circle Line Art School",
-      "channelId": "UCVQxmyIOutGT4lmWlDN9pmA",
-      "durationSec": 735,
-      "publishedAt": "2025-09-20T13:30:08Z",
-      "topics": [
-        "art",
-        "maths"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/vZIZqm4kNn0/hqdefault.jpg"
     },
     {
       "id": "FLJu2tXCwDY",
@@ -61849,6 +61838,23 @@
       "thumbnail": "https://i.ytimg.com/vi/IjJWWGPjc-w/hqdefault.jpg"
     },
     {
+      "id": "Xh_LXMK3m1A",
+      "title": "Sunburst Chandelier for Secret Santa 2026",
+      "channel": "Becky Stern",
+      "channelId": "UCsI_41SZafKtB5qE46WjlQQ",
+      "durationSec": 656,
+      "publishedAt": "2026-12-20T16:00:36Z",
+      "topics": [
+        "making",
+        "tech",
+        "art"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Xh_LXMK3m1A/hqdefault.jpg"
+    },
+    {
       "id": "kXXBAp0doKI",
       "title": "GPS Dog Collar Has So Many Microcontrollers @DavidCranor",
       "channel": "Becky Stern",
@@ -62988,6 +62994,23 @@
       "thumbnail": "https://i.ytimg.com/vi/oO8_2JJV0B4/hqdefault.jpg"
     },
     {
+      "id": "Qd0PiklbmVM",
+      "title": "Turn an ESP32 into a Radio! ESP32 Software-Defined Radio",
+      "channel": "DroneBot Workshop",
+      "channelId": "UCzml9bXoEM0itbcE96CB03w",
+      "durationSec": 1691,
+      "publishedAt": "2026-12-20T16:12:29Z",
+      "topics": [
+        "engineering",
+        "coding",
+        "tech"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Qd0PiklbmVM/hqdefault.jpg"
+    },
+    {
       "id": "_Jd0SsM3ryY",
       "title": "The Secret to My Animated Diagrams (It's Free Software!)",
       "channel": "DroneBot Workshop",
@@ -63804,21 +63827,20 @@
       "thumbnail": "https://i.ytimg.com/vi/QQzgnKXSpY8/hqdefault.jpg"
     },
     {
-      "id": "X-ujesEYZrE",
-      "title": "Arduino GIGA Display Shield",
-      "channel": "DroneBot Workshop",
-      "channelId": "UCzml9bXoEM0itbcE96CB03w",
-      "durationSec": 3374,
-      "publishedAt": "2023-11-30T13:24:01Z",
+      "id": "LeUrxWlR1eY",
+      "title": "Cordless Anti-Static Bracelet is SCAM!!! #elecrical #experiment #funny",
+      "channel": "ElectroBOOM",
+      "channelId": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
+      "durationSec": 123,
+      "publishedAt": "2026-12-21T17:27:15Z",
       "topics": [
-        "engineering",
-        "coding",
-        "tech"
+        "science",
+        "engineering"
       ],
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/X-ujesEYZrE/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/LeUrxWlR1eY/hqdefault.jpg"
     },
     {
       "id": "-V_CUW6mZTQ",
@@ -64123,22 +64145,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/fwLan9mLJLQ/hqdefault.jpg"
-    },
-    {
-      "id": "lT1v5RdCl6s",
-      "title": "Most Annoying Issue in Filming, SOLVED! feat. @Kouman",
-      "channel": "ElectroBOOM",
-      "channelId": "UCJ0-OtVpF0wOKEqT2Z1HEtA",
-      "durationSec": 1118,
-      "publishedAt": "2025-08-27T16:01:19Z",
-      "topics": [
-        "science",
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/lT1v5RdCl6s/hqdefault.jpg"
     },
     {
       "id": "KVFkW7RwhkU",
@@ -66212,6 +66218,22 @@
       "thumbnail": "https://i.ytimg.com/vi/5XWloYREYc4/hqdefault.jpg"
     },
     {
+      "id": "dvfsIgZzTQ4",
+      "title": "BEST OF BANTER # 22 - FAMILY WORKS AT THE KIDS GARDEN",
+      "channel": "Guiding Green Thumbs",
+      "channelId": "UCcgYyMRPW7z4fbJabbSWQ8g",
+      "durationSec": 1800,
+      "publishedAt": "2026-12-20T20:20:59Z",
+      "topics": [
+        "nature",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/dvfsIgZzTQ4/hqdefault.jpg"
+    },
+    {
       "id": "qBkX_9xc09Y",
       "title": "BEST OF BANTER -  #21 - HOME GARDEN TOURS / PEONIES & DAHLIAS",
       "channel": "Guiding Green Thumbs",
@@ -66994,22 +67016,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/0Nizw7CrItI/hqdefault.jpg"
-    },
-    {
-      "id": "9ArDPFXb0lc",
-      "title": "UNBOXING & PLANTING TULIPS",
-      "channel": "Guiding Green Thumbs",
-      "channelId": "UCcgYyMRPW7z4fbJabbSWQ8g",
-      "durationSec": 2505,
-      "publishedAt": "2025-11-23T13:20:48Z",
-      "topics": [
-        "nature",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/9ArDPFXb0lc/hqdefault.jpg"
     },
     {
       "id": "eC4ILNK8iec",
@@ -73815,7 +73821,7 @@
     },
     {
       "id": "G6wYSpLtwRI",
-      "title": "Notes on Canada's Provincial Flags",
+      "title": "Canadian Provincial Flags",
       "channel": "CGP Grey",
       "channelId": "UC2C_jShtL725hvbm1arSV9w",
       "durationSec": 542,
@@ -83278,6 +83284,22 @@
       "thumbnail": "https://i.ytimg.com/vi/H2hJNAqpsQM/hqdefault.jpg"
     },
     {
+      "id": "Ziab5uwV2G4",
+      "title": "Baby Chirp! | Peep and the Big Wide World",
+      "channel": "Peep and the Big Wide World",
+      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
+      "durationSec": 3797,
+      "publishedAt": "2026-12-21T16:00:39Z",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Ziab5uwV2G4/hqdefault.jpg"
+    },
+    {
       "id": "HMxINvH6DVY",
       "title": "Something Foul | Peep and the Big Wide World",
       "channel": "Peep and the Big Wide World",
@@ -84060,22 +84082,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/CSzAq0fiSQY/hqdefault.jpg"
-    },
-    {
-      "id": "_qrYab1OquQ",
-      "title": "Fair Shares | Peep and the Big Wide World",
-      "channel": "Peep and the Big Wide World",
-      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
-      "durationSec": 645,
-      "publishedAt": "2026-10-17T15:01:01Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/_qrYab1OquQ/hqdefault.jpg"
     },
     {
       "id": "JR6xXJkkKcE",
@@ -85474,24 +85480,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/AZgsZ2XIUYA/hqdefault.jpg"
-    },
-    {
-      "id": "j6rHH1JcrM0",
-      "title": "John Park's CircuitPython Parsec: Display Shapes: Hidden Arc Wedges",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 291,
-      "publishedAt": "2026-12-04T18:55:14Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/j6rHH1JcrM0/hqdefault.jpg"
     },
     {
       "id": "icy5PYYiqi8",
@@ -87131,6 +87119,91 @@
       "thumbnail": "https://i.ytimg.com/vi/-Nx7GoANg0Y/hqdefault.jpg"
     },
     {
+      "id": "Nsk9-Joz_6E",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-21T15:20:17Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Nsk9-Joz_6E/hqdefault.jpg"
+    },
+    {
+      "id": "q_KNOnHzjNc",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42896,
+      "publishedAt": "2026-12-21T07:12:01Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/q_KNOnHzjNc/hqdefault.jpg"
+    },
+    {
+      "id": "Zx4GgxtWLGM",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-21T03:28:40Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Zx4GgxtWLGM/hqdefault.jpg"
+    },
+    {
+      "id": "z_AQpUKwDEs",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42899,
+      "publishedAt": "2026-12-21T01:10:07Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/z_AQpUKwDEs/hqdefault.jpg"
+    },
+    {
+      "id": "MERKCb7Qc8o",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-20T18:49:36Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/MERKCb7Qc8o/hqdefault.jpg"
+    },
+    {
       "id": "WDil8mygI9E",
       "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
       "channel": "Cosmic Kids Yoga",
@@ -87316,40 +87389,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/BkRN9WTQcOE/hqdefault.jpg"
-    },
-    {
-      "id": "50mx75pr7mE",
-      "title": "Christmas Kids Yoga 🎄 | 45 Minutes Christmas Yoga Adventure | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 2688,
-      "publishedAt": "2026-11-27T15:00:19Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/50mx75pr7mE/hqdefault.jpg"
-    },
-    {
-      "id": "nAxB65X4mnI",
-      "title": "The Grinch Yoga Adventure | Christmas Yoga for Kids! | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 741,
-      "publishedAt": "2026-11-23T14:00:26Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/nAxB65X4mnI/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
@@ -90865,22 +90904,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/bZwB7kRhLIc/hqdefault.jpg"
-    },
-    {
-      "id": "KvUWf1pGmDw",
-      "title": "This island is a giant Petri dish",
-      "channel": "PBS Terra",
-      "channelId": "UCpxYSWgxVt3Pyn1ovXsGQ0g",
-      "durationSec": 121,
-      "publishedAt": "2026-03-26T13:00:36Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/KvUWf1pGmDw/hqdefault.jpg"
     },
     {
       "id": "7z3dYM1xurg",
