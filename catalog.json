@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T18:20:17.894Z",
+  "generatedAt": "2026-12-22T16:17:38.034Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -256,21 +256,6 @@
       "thumbnail": "https://i.ytimg.com/vi/HyusEfLCbyc/hqdefault.jpg"
     },
     {
-      "id": "0ulNTBP-56U",
-      "title": "How To Draw A Puppy Stealing A Snowman's Arm",
-      "channel": "Art for Kids Hub",
-      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "durationSec": 817,
-      "publishedAt": "2026-12-16T13:07:29Z",
-      "topics": [
-        "art"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/0ulNTBP-56U/hqdefault.jpg"
-    },
-    {
       "id": "wjJv_mWhGAk",
       "title": "The Twelve Days of Christmas Numberblocks Special | Learn to Count | Number Cartoon | Numberblocks",
       "channel": "Numberblocks",
@@ -299,6 +284,22 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/UCNkdmv_Jbo/hqdefault.jpg"
+    },
+    {
+      "id": "ngjMB3Cq8tk",
+      "title": "Why does it sometimes feel impossible to wake up? - Andrew McHill",
+      "channel": "TED-Ed",
+      "channelId": "UCsooa4yRKGN_zEE8iknghZA",
+      "durationSec": 314,
+      "publishedAt": "2026-12-22T16:01:20Z",
+      "topics": [
+        "science",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ngjMB3Cq8tk/hqdefault.jpg"
     },
     {
       "id": "Jt-18xu2hGg",
@@ -379,22 +380,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/o5S5YWSfoK4/hqdefault.jpg"
-    },
-    {
-      "id": "1IVlILdETAw",
-      "title": "What happens if you accidentally eat moldy food? - Josephine Wee",
-      "channel": "TED-Ed",
-      "channelId": "UCsooa4yRKGN_zEE8iknghZA",
-      "durationSec": 337,
-      "publishedAt": "2026-11-24T16:01:11Z",
-      "topics": [
-        "science",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/1IVlILdETAw/hqdefault.jpg"
     },
     {
       "id": "71h5lav3Gss",
@@ -4432,6 +4417,21 @@
       "thumbnail": "https://i.ytimg.com/vi/uU6VbJCKh1M/hqdefault.jpg"
     },
     {
+      "id": "Md0sn_Jk_7U",
+      "title": "Did the first person to see a dinosaur bone know what it was?",
+      "channel": "Be Smart",
+      "channelId": "UCH4BNI0-FOK2dMXoFtViWHw",
+      "durationSec": 128,
+      "publishedAt": "2026-12-22T15:00:32Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Md0sn_Jk_7U/hqdefault.jpg"
+    },
+    {
       "id": "08qlns-fS5o",
       "title": "Your Cells Don’t Look Like This",
       "channel": "Be Smart",
@@ -4835,21 +4835,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/iT2n41ZFDc0/hqdefault.jpg"
-    },
-    {
-      "id": "UI8pp2j2fZ8",
-      "title": "What time is it on Voyager 1? 🤔",
-      "channel": "Be Smart",
-      "channelId": "UCH4BNI0-FOK2dMXoFtViWHw",
-      "durationSec": 125,
-      "publishedAt": "2026-01-30T16:31:59Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/UI8pp2j2fZ8/hqdefault.jpg"
     },
     {
       "id": "DoQ5RXflnuY",
@@ -5506,6 +5491,23 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/tIlshNCG6NI/hqdefault.jpg"
+    },
+    {
+      "id": "VsuJ_HCfFUQ",
+      "title": "Space Out: NASA's Roman Space Telescope",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "durationSec": 1881,
+      "publishedAt": "2026-12-22T15:02:17Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/VsuJ_HCfFUQ/hqdefault.jpg"
     },
     {
       "id": "qwL3u2PcwuA",
@@ -6408,6 +6410,21 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/z4KrIsRtqaE/hqdefault.jpg"
+    },
+    {
+      "id": "t8Scb4lllqI",
+      "title": "Last orders: A farewell to Cluster",
+      "channel": "European Space Agency, ESA",
+      "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
+      "durationSec": 1005,
+      "publishedAt": "2026-12-22T12:50:04Z",
+      "topics": [
+        "space"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/t8Scb4lllqI/hqdefault.jpg"
     },
     {
       "id": "Q4gZugJKY0o",
@@ -7676,24 +7693,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/TQEVini21nk/hqdefault.jpg"
-    },
-    {
-      "id": "4NtYJNO8Qes",
-      "title": "The Weird Reason Rabies Is So Deadly",
-      "channel": "MinuteEarth",
-      "channelId": "UCeiYXex_fwgYDonaTcSIk6w",
-      "durationSec": 193,
-      "publishedAt": "2026-05-14T16:31:11Z",
-      "topics": [
-        "nature",
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4NtYJNO8Qes/hqdefault.jpg"
     },
     {
       "id": "k9hOQCbgd1o",
@@ -11602,6 +11601,23 @@
       "thumbnail": "https://i.ytimg.com/vi/jb9OPM1tUfk/hqdefault.jpg"
     },
     {
+      "id": "IgmCUW_Xqug",
+      "title": "How to Draw Princess Fiona | Shrek",
+      "channel": "Draw So Cute",
+      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
+      "durationSec": 1066,
+      "publishedAt": "2026-12-22T15:00:26Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/IgmCUW_Xqug/hqdefault.jpg"
+    },
+    {
       "id": "h69AeMUL52I",
       "title": "How to Draw Alice Doe | Disney Hexed",
       "channel": "Draw So Cute",
@@ -12399,23 +12415,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ttLvYz6yTkY/hqdefault.jpg"
-    },
-    {
-      "id": "VKJTXcdlbe0",
-      "title": "How to Draw a Spooky Candy Apple 🍎 Cute Halloween Drawing",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 609,
-      "publishedAt": "2026-10-12T14:00:27Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/VKJTXcdlbe0/hqdefault.jpg"
     },
     {
       "id": "MB7wxd8Bz18",
@@ -13218,6 +13217,22 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "VbEXQWMcAZk",
+      "title": "How to Draw Santa Squeak | Brawl Stars",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 513,
+      "publishedAt": "2026-12-22T14:00:45Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/VbEXQWMcAZk/hqdefault.jpg"
+    },
+    {
       "id": "57MXaeYrqfE",
       "title": "How to Draw Freddy Fazbear | Sketch + LIVE CHAT Premiere",
       "channel": "Cartooning Club How to Draw",
@@ -13379,7 +13394,7 @@
     },
     {
       "id": "cxU5HERTAYE",
-      "title": "How to Draw The Joker | Realistic Sketch Tutorial",
+      "title": "How to Draw The Joker 🤡 Live Chat With My Fans",
       "channel": "Cartooning Club How to Draw",
       "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
       "durationSec": 2549,
@@ -13936,38 +13951,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/CzDbedYEOj0/hqdefault.jpg"
-    },
-    {
-      "id": "E7n4Q5Rm_xQ",
-      "title": "How to Draw a Young Polar Bear (Beginners Must Watch This)",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 1747,
-      "publishedAt": "2026-11-14T14:00:00Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/E7n4Q5Rm_xQ/hqdefault.jpg"
-    },
-    {
-      "id": "qn2jyxD8LEA",
-      "title": "How to Draw Ultron | Step-by-Step Drawing Tutorial",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 448,
-      "publishedAt": "2026-11-13T14:00:28Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/qn2jyxD8LEA/hqdefault.jpg"
     },
     {
       "id": "_ZnBSVctWug",
@@ -17440,6 +17423,22 @@
       "thumbnail": "https://i.ytimg.com/vi/MKENrJmSQ3Y/hqdefault.jpg"
     },
     {
+      "id": "KdYP7CDc4MI",
+      "title": "How to Draw a 3D Hole in Paper (One Dot Changes Everything)",
+      "channel": "The Artful Parent",
+      "channelId": "UCa5A44a4rnjK0ykI8PLxdcA",
+      "durationSec": 368,
+      "publishedAt": "2026-12-22T16:00:13Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/KdYP7CDc4MI/hqdefault.jpg"
+    },
+    {
       "id": "e8_xaAIlxWI",
       "title": "How to Draw a 3D Hand That Pops Off the Page",
       "channel": "The Artful Parent",
@@ -19137,23 +19136,6 @@
       "thumbnail": "https://i.ytimg.com/vi/38LiTJ-pww0/hqdefault.jpg"
     },
     {
-      "id": "Bvn_KlVDFAI",
-      "title": "Global Ocean Conservation | Sustainable Crab Fishing in the Philippines",
-      "channel": "Monterey Bay Aquarium",
-      "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
-      "durationSec": 202,
-      "publishedAt": "2026-03-02T23:04:07Z",
-      "topics": [
-        "animals",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Bvn_KlVDFAI/hqdefault.jpg"
-    },
-    {
       "id": "YvIN6pUseXo",
       "title": "Kids Corner Episode 14 - Amphibians",
       "channel": "San Diego Zoo Kids",
@@ -20131,23 +20113,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/d3VTyrRBDX8/hqdefault.jpg"
-    },
-    {
-      "id": "CVm9L48HhP8",
-      "title": "A SPICY Christmas GINGERBREAD HUNT! | Maddie Moate",
-      "channel": "Maddie Moate",
-      "channelId": "UCQ0_JQL4wdQd-Xe5hC4PwTg",
-      "durationSec": 982,
-      "publishedAt": "2025-12-23T22:51:32Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/CVm9L48HhP8/hqdefault.jpg"
     },
     {
       "id": "980DjCqkmhI",
@@ -21405,22 +21370,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/eWzoPoHCYXo/hqdefault.jpg"
-    },
-    {
-      "id": "8FleLrRw6cE",
-      "title": "🌴Handyman Hal Skid Steer Vechiel🔧Hal moves a Palm Tree",
-      "channel": "Handyman Hal",
-      "channelId": "UC8KyyhPfL4v2sZGbcGg7b7Q",
-      "durationSec": 2955,
-      "publishedAt": "2026-06-24T10:00:07Z",
-      "topics": [
-        "making",
-        "engineering"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/8FleLrRw6cE/hqdefault.jpg"
     },
     {
       "id": "0AqxJn_iLxs",
@@ -26003,6 +25952,22 @@
       "thumbnail": "https://i.ytimg.com/vi/sZ1DL6a1p8A/hqdefault.jpg"
     },
     {
+      "id": "taLkO3KjKms",
+      "title": "East Africa explained for people in a hurry",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 142,
+      "publishedAt": "2026-12-21T20:37:18Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/taLkO3KjKms/hqdefault.jpg"
+    },
+    {
       "id": "oETvY0TwHjw",
       "title": "I was offensive… AGAIN (part 3)",
       "channel": "Geography Now",
@@ -26561,22 +26526,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/TFSfLab3qzc/hqdefault.jpg"
-    },
-    {
-      "id": "ZCx3w_rdtfA",
-      "title": "Baltic countries summarized",
-      "channel": "Geography Now",
-      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
-      "durationSec": 128,
-      "publishedAt": "2026-10-19T19:59:32Z",
-      "topics": [
-        "geography",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ZCx3w_rdtfA/hqdefault.jpg"
     },
     {
       "id": "3G1wZPeZZTQ",
@@ -27967,6 +27916,36 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/DyWh7jvH7Q0/hqdefault.jpg"
+    },
+    {
+      "id": "qWNc_9a--xE",
+      "title": "Similar words in Tagalog and Indonesian",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 178,
+      "publishedAt": "2026-12-22T07:10:56Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qWNc_9a--xE/hqdefault.jpg"
+    },
+    {
+      "id": "8GcO1RloNgk",
+      "title": "History of the Korean language (part 1)",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 179,
+      "publishedAt": "2026-12-22T01:33:15Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8GcO1RloNgk/hqdefault.jpg"
     },
     {
       "id": "BH0l5Nkhq5Y",
@@ -36119,6 +36098,22 @@
       "thumbnail": "https://i.ytimg.com/vi/VxVOwCIyqO8/hqdefault.jpg"
     },
     {
+      "id": "EDdq_dva6Mo",
+      "title": "Compare and Swap Operation - Computerphile",
+      "channel": "Computerphile",
+      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
+      "durationSec": 1185,
+      "publishedAt": "2026-12-22T14:00:38Z",
+      "topics": [
+        "tech",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/EDdq_dva6Mo/hqdefault.jpg"
+    },
+    {
       "id": "GjPUCgL7YdA",
       "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
       "channel": "Computerphile",
@@ -36661,38 +36656,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/-14t6_yu-7w/hqdefault.jpg"
-    },
-    {
-      "id": "E3hvLz717zM",
-      "title": "Why Multi-Threaded Code Can Sometimes Misbehave (Weak Memory Concurrency) - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 985,
-      "publishedAt": "2026-05-18T13:30:20Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/E3hvLz717zM/hqdefault.jpg"
-    },
-    {
-      "id": "7WEewUVQabU",
-      "title": "Hacking on the PDP1 Raspberry Pi Emulator - Computerphile",
-      "channel": "Computerphile",
-      "channelId": "UC9-y-6csu5WGm29I7JiwpnA",
-      "durationSec": 1459,
-      "publishedAt": "2026-05-06T14:45:00Z",
-      "topics": [
-        "tech",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/7WEewUVQabU/hqdefault.jpg"
     },
     {
       "id": "gClQ3ZAiPQY",
@@ -50498,6 +50461,22 @@
       "thumbnail": "https://i.ytimg.com/vi/7LuDCNJG9F8/hqdefault.jpg"
     },
     {
+      "id": "BUS_XiZ2GFU",
+      "title": "Hermitcraft 11: Episode 34 - the truth",
+      "channel": "Mumbo Jumbo",
+      "channelId": "UChFur_NwVSbUozOcF_F2kMg",
+      "durationSec": 2683,
+      "publishedAt": "2026-12-21T20:00:21Z",
+      "topics": [
+        "engineering",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/BUS_XiZ2GFU/hqdefault.jpg"
+    },
+    {
       "id": "W_C7UJoYPGU",
       "title": "FINAL LIFE: End of an era",
       "channel": "Mumbo Jumbo",
@@ -51248,22 +51227,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Moj44i0tc8o/hqdefault.jpg"
-    },
-    {
-      "id": "Hzu5SF6-lRA",
-      "title": "Engineers hated my Minecraft windmills...",
-      "channel": "Mumbo Jumbo",
-      "channelId": "UChFur_NwVSbUozOcF_F2kMg",
-      "durationSec": 613,
-      "publishedAt": "2025-11-24T20:15:01Z",
-      "topics": [
-        "engineering",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Hzu5SF6-lRA/hqdefault.jpg"
     },
     {
       "id": "rBAz9JO010g",
@@ -68853,6 +68816,22 @@
       "thumbnail": "https://i.ytimg.com/vi/H9iRbuavfvw/hqdefault.jpg"
     },
     {
+      "id": "L5NASl19YxU",
+      "title": "M5.8 Earthquake Strikes Turkey, Partially Collapses Some Structures",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 207,
+      "publishedAt": "2026-12-21T23:00:14Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/L5NASl19YxU/hqdefault.jpg"
+    },
+    {
       "id": "0bASBLmygbE",
       "title": "Major M7.1 Earthquake Strikes Japan; \"Megaquake\" Advisory Issued",
       "channel": "GeologyHub",
@@ -69587,22 +69566,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/fCibre1OsGo/hqdefault.jpg"
-    },
-    {
-      "id": "M00KEFsUjrA",
-      "title": "This Took Giant Bites Out of El Hierro; Geologist Analysis",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 352,
-      "publishedAt": "2026-09-23T19:00:21Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/M00KEFsUjrA/hqdefault.jpg"
     },
     {
       "id": "EWOmULF756E",
@@ -75621,6 +75584,22 @@
       "thumbnail": "https://i.ytimg.com/vi/ZLJceH19Bbo/hqdefault.jpg"
     },
     {
+      "id": "k7N0WInOhL8",
+      "title": "Can Money Buy Happiness? The Surprising Truth!",
+      "channel": "Biz Kid$ (TV Series)",
+      "channelId": "UCufmiGK0I_9g_iwUR-E8mwA",
+      "durationSec": 1727,
+      "publishedAt": "2026-12-22T15:00:04Z",
+      "topics": [
+        "maths",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/k7N0WInOhL8/hqdefault.jpg"
+    },
+    {
       "id": "svzq7zJoeQA",
       "title": "Quick Money-making Ideas For Kids!!",
       "channel": "Biz Kid$ (TV Series)",
@@ -76405,6 +76384,21 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/xaUKgnhZ9y4/hqdefault.jpg"
+    },
+    {
+      "id": "IOCdYNWDRvA",
+      "title": "Why You Overspend Every Holiday (And Who Profits From It)",
+      "channel": "Easy Peasy Finance",
+      "channelId": "UCZl9ry5ew_2YeCQ6ECk8sxA",
+      "durationSec": 539,
+      "publishedAt": "2026-12-22T14:00:17Z",
+      "topics": [
+        "maths"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/IOCdYNWDRvA/hqdefault.jpg"
     },
     {
       "id": "jkON7u-zcgk",
@@ -85086,6 +85080,24 @@
       "thumbnail": "https://i.ytimg.com/vi/ZvmhGQi5qQw/hqdefault.jpg"
     },
     {
+      "id": "LSGAW9W5UEg",
+      "title": "CircuitPython Weekly Meeting for December 21, 2026 @circuitpython #circuitpython #adafruit",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 1714,
+      "publishedAt": "2026-12-21T19:39:06Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LSGAW9W5UEg/hqdefault.jpg"
+    },
+    {
       "id": "v0qm8rmOgbo",
       "title": "Build a festive ornament that plays clips from your favorite holiday movies #3dprinting #adafruit",
       "channel": "Adafruit Industries",
@@ -85462,24 +85474,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ShHMbQxzjno/hqdefault.jpg"
-    },
-    {
-      "id": "AZgsZ2XIUYA",
-      "title": "Deep Dive w/Scott: Mailbag #adafruit",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 4381,
-      "publishedAt": "2026-12-05T11:17:55Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/AZgsZ2XIUYA/hqdefault.jpg"
     },
     {
       "id": "icy5PYYiqi8",
@@ -85994,6 +85988,22 @@
       "thumbnail": "https://i.ytimg.com/vi/J0zxk-bAnL4/hqdefault.jpg"
     },
     {
+      "id": "8MEqwcVecgA",
+      "title": "Image and Depth Perception Context Location Robot",
+      "channel": "James Bruton",
+      "channelId": "UCUbDcUPed50Y_7KmfCXKohA",
+      "durationSec": 1497,
+      "publishedAt": "2026-12-22T15:00:39Z",
+      "topics": [
+        "engineering",
+        "tech"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8MEqwcVecgA/hqdefault.jpg"
+    },
+    {
       "id": "Tu8ajyDQeFk",
       "title": "Auto-Driving Ball-Wheeled Omni-Directional Car",
       "channel": "James Bruton",
@@ -86456,22 +86466,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/FVoqf73ZLZo/hqdefault.jpg"
-    },
-    {
-      "id": "nfna15r4EXM",
-      "title": "World's First SCREW-BIKE",
-      "channel": "James Bruton",
-      "channelId": "UCUbDcUPed50Y_7KmfCXKohA",
-      "durationSec": 1384,
-      "publishedAt": "2024-04-16T05:45:01Z",
-      "topics": [
-        "engineering",
-        "tech"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/nfna15r4EXM/hqdefault.jpg"
     },
     {
       "id": "qa4JjUuqJC0",
@@ -87117,6 +87111,74 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/-Nx7GoANg0Y/hqdefault.jpg"
+    },
+    {
+      "id": "Anx9PL5uI8A",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42918,
+      "publishedAt": "2026-12-22T03:02:11Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Anx9PL5uI8A/hqdefault.jpg"
+    },
+    {
+      "id": "b6cnfhbEHnQ",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42896,
+      "publishedAt": "2026-12-22T08:09:26Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/b6cnfhbEHnQ/hqdefault.jpg"
+    },
+    {
+      "id": "sAEf1Am3fUQ",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-22T03:24:07Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sAEf1Am3fUQ/hqdefault.jpg"
+    },
+    {
+      "id": "fKuOEgdc1A4",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-21T19:46:21Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fKuOEgdc1A4/hqdefault.jpg"
     },
     {
       "id": "Nsk9-Joz_6E",
