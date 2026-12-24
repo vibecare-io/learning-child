@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T16:05:02.403Z",
+  "generatedAt": "2026-12-24T15:59:11.524Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -131,6 +131,22 @@
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
     },
     {
+      "id": "9y8LqWBkNBI",
+      "title": "Flint the Dog Finds a New Home 🐶 | Roman to the Rescue | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 1382,
+      "publishedAt": "2026-12-24T13:00:01Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/9y8LqWBkNBI/hqdefault.jpg"
+    },
+    {
       "id": "duwJiW5y7TY",
       "title": "Wormholes would make visiting other galaxies and universes a lot faster! 🚀 | Nat Geo Kids",
       "channel": "Nat Geo Kids",
@@ -179,22 +195,6 @@
       "thumbnail": "https://i.ytimg.com/vi/YZMXaBbRCUU/hqdefault.jpg"
     },
     {
-      "id": "-ONdXFdzz18",
-      "title": "Which Wild Cat LOVES Water? 💦 🐆 Animal Facts for Kids I Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
-      "durationSec": 219,
-      "publishedAt": "2026-12-19T15:00:07Z",
-      "topics": [
-        "animals",
-        "science"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/-ONdXFdzz18/hqdefault.jpg"
-    },
-    {
       "id": "iqFAIpblwoE",
       "title": "How To Draw Santa's Cookie Jar With An Elf Inside (Folding Surprise)",
       "channel": "Art for Kids Hub",
@@ -225,19 +225,19 @@
       "thumbnail": "https://i.ytimg.com/vi/iiwuPXKrZ5k/hqdefault.jpg"
     },
     {
-      "id": "wjJv_mWhGAk",
-      "title": "The Twelve Days of Christmas Numberblocks Special | Learn to Count | Number Cartoon | Numberblocks",
+      "id": "sxX8uOr8190",
+      "title": "We're Making Christmas Magical - Full Song | Learn to Count for Kids Compilation | Numberblocks",
       "channel": "Numberblocks",
       "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-      "durationSec": 4324,
-      "publishedAt": "2026-12-20T11:00:28Z",
+      "durationSec": 5134,
+      "publishedAt": "2026-12-24T12:00:20Z",
       "topics": [
         "maths"
       ],
       "profiles": [
         "little"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/wjJv_mWhGAk/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/sxX8uOr8190/hqdefault.jpg"
     },
     {
       "id": "ngjMB3Cq8tk",
@@ -381,6 +381,21 @@
       "thumbnail": "https://i.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg"
     },
     {
+      "id": "zPDLV8tDez8",
+      "title": "Absolutely Nothing Could Kill Mike Malloy",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 800,
+      "publishedAt": "2026-12-23T18:00:27Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zPDLV8tDez8/hqdefault.jpg"
+    },
+    {
       "id": "ot_QUtX12Eo",
       "title": "The Poison That Came Through the Walls",
       "channel": "SciShow",
@@ -394,36 +409,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ot_QUtX12Eo/hqdefault.jpg"
-    },
-    {
-      "id": "Z3-cm9ugCbQ",
-      "title": "How the Chloroform Serial Killer Changed Forensics",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 924,
-      "publishedAt": "2026-12-21T18:00:35Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Z3-cm9ugCbQ/hqdefault.jpg"
-    },
-    {
-      "id": "Y9BXKvJU6yQ",
-      "title": "How Many Bagels Would It Take To Kill You?",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 829,
-      "publishedAt": "2026-12-18T18:00:37Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Y9BXKvJU6yQ/hqdefault.jpg"
     },
     {
       "id": "j2OwxOGwadU",
@@ -6061,40 +6046,6 @@
       "thumbnail": "https://i.ytimg.com/vi/v03RjDNwG1o/hqdefault.jpg"
     },
     {
-      "id": "aujP8wuMTMI",
-      "title": "NASA’s SpaceX Crew-12 Pre-Departure News Conference (Sept. 16, 2026)",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "durationSec": 1840,
-      "publishedAt": "2026-09-16T19:17:40Z",
-      "topics": [
-        "space",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/aujP8wuMTMI/hqdefault.jpg"
-    },
-    {
-      "id": "cCpf0BOjlLE",
-      "title": "Progress 96 Cargo Ship Launch",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "durationSec": 1920,
-      "publishedAt": "2026-09-16T13:49:16Z",
-      "topics": [
-        "space",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/cCpf0BOjlLE/hqdefault.jpg"
-    },
-    {
       "id": "PEar9X3NBNM",
       "title": "What's Up: December 2026 Skywatching Tips from NASA",
       "channel": "NASA Jet Propulsion Laboratory",
@@ -6634,6 +6585,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/BvjWVyde5Ns/hqdefault.jpg"
+    },
+    {
+      "id": "plci6DZ0MbA",
+      "title": "This Star Is Infected With a Parasite",
+      "channel": "Astrum",
+      "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
+      "durationSec": 1761,
+      "publishedAt": "2026-12-23T17:00:30Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/plci6DZ0MbA/hqdefault.jpg"
     },
     {
       "id": "qbAJ7kkMBus",
@@ -7274,22 +7241,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/32WWlEgkYBY/hqdefault.jpg"
-    },
-    {
-      "id": "FHtd05wfNRQ",
-      "title": "Saturn's Death Star Moon Has a Confusing Paradox",
-      "channel": "Astrum",
-      "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "durationSec": 1268,
-      "publishedAt": "2026-05-06T17:23:26Z",
-      "topics": [
-        "space",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/FHtd05wfNRQ/hqdefault.jpg"
     },
     {
       "id": "C7NEj5te4L4",
@@ -9652,6 +9603,21 @@
       "thumbnail": "https://i.ytimg.com/vi/KuMdgPu4HEI/hqdefault.jpg"
     },
     {
+      "id": "tn8ubczZpAo",
+      "title": "Let’s Go Caroling + More | 1 Hour | Sing Christmas Songs with Super Simple this Season!",
+      "channel": "Super Simple Songs - Kids Songs",
+      "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
+      "durationSec": 3739,
+      "publishedAt": "2025-12-04T15:01:56Z",
+      "topics": [
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/tn8ubczZpAo/hqdefault.jpg"
+    },
+    {
       "id": "tnyYqYHS-qs",
       "title": "Christmas Songs (30 min) | Celebrate Christmas with Laurie Berkner 🎄 | #forkids",
       "channel": "The Laurie Berkner Band - Kids Songs",
@@ -11494,6 +11460,23 @@
       "thumbnail": "https://i.ytimg.com/vi/jb9OPM1tUfk/hqdefault.jpg"
     },
     {
+      "id": "tGin9VxjyFE",
+      "title": "How to Draw Beef Rogers Crummchuck | Disney Hexed",
+      "channel": "Draw So Cute",
+      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
+      "durationSec": 890,
+      "publishedAt": "2026-12-24T15:00:30Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/tGin9VxjyFE/hqdefault.jpg"
+    },
+    {
       "id": "Fz6JXlxC1j8",
       "title": "How to Draw a Succulent Plant in a Pot 🌵",
       "channel": "Draw So Cute",
@@ -12291,23 +12274,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/PjrF-zteRbQ/hqdefault.jpg"
-    },
-    {
-      "id": "u3ftvwhZwy4",
-      "title": "How to Draw Cinnamoroll Ghost 👻 Sanrio Cute Halloween Art",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 506,
-      "publishedAt": "2026-10-15T14:00:37Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/u3ftvwhZwy4/hqdefault.jpg"
     },
     {
       "id": "MB7wxd8Bz18",
@@ -13110,6 +13076,22 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "wbrUcJMQxgU",
+      "title": "How to Draw Falcon | Avengers Doomsday",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 621,
+      "publishedAt": "2026-12-24T14:00:21Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/wbrUcJMQxgU/hqdefault.jpg"
+    },
+    {
       "id": "3FpI6e9-0CY",
       "title": "How to Draw Cyclops | Sketch + LIVE CHAT Premiere",
       "channel": "Cartooning Club How to Draw",
@@ -13812,38 +13794,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/GBMMnpKDu74/hqdefault.jpg"
-    },
-    {
-      "id": "KHVreVr6Yxk",
-      "title": "How to Draw Bulbasaur | Pokemon",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 443,
-      "publishedAt": "2026-11-17T14:00:38Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/KHVreVr6Yxk/hqdefault.jpg"
-    },
-    {
-      "id": "o7WI37imDas",
-      "title": "How to Draw Christmas Snoopy | Step-by-Step Drawing Tutorial",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 542,
-      "publishedAt": "2026-11-16T14:00:25Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/o7WI37imDas/hqdefault.jpg"
     },
     {
       "id": "_ZnBSVctWug",
@@ -19029,6 +18979,23 @@
       "thumbnail": "https://i.ytimg.com/vi/38LiTJ-pww0/hqdefault.jpg"
     },
     {
+      "id": "Bvn_KlVDFAI",
+      "title": "Global Ocean Conservation | Sustainable Crab Fishing in the Philippines",
+      "channel": "Monterey Bay Aquarium",
+      "channelId": "UCnM5iMGiKsZg-iOlIO2ZkdQ",
+      "durationSec": 202,
+      "publishedAt": "2026-03-02T23:04:07Z",
+      "topics": [
+        "animals",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Bvn_KlVDFAI/hqdefault.jpg"
+    },
+    {
       "id": "YvIN6pUseXo",
       "title": "Kids Corner Episode 14 - Amphibians",
       "channel": "San Diego Zoo Kids",
@@ -20102,6 +20069,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/3tmPS1p-vEQ/hqdefault.jpg"
+    },
+    {
+      "id": "NJ5DB-Dxi0k",
+      "title": "4 Beautiful Backyard Food Gardens | Ideas You Can Use This Season",
+      "channel": "Epic Gardening",
+      "channelId": "UCSbyncU597LMwb3HhnAI_4w",
+      "durationSec": 3782,
+      "publishedAt": "2026-12-23T21:01:05Z",
+      "topics": [
+        "nature",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/NJ5DB-Dxi0k/hqdefault.jpg"
     },
     {
       "id": "vVC6KtNOznM",
@@ -25845,6 +25828,38 @@
       "thumbnail": "https://i.ytimg.com/vi/sZ1DL6a1p8A/hqdefault.jpg"
     },
     {
+      "id": "CG54FjVqPPM",
+      "title": "11 countries are MISSING from BEAST GAMES",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 170,
+      "publishedAt": "2026-12-24T09:46:46Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/CG54FjVqPPM/hqdefault.jpg"
+    },
+    {
+      "id": "F9QrmrjsSNY",
+      "title": "Why outer space hates Quebec ￼",
+      "channel": "Geography Now",
+      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
+      "durationSec": 151,
+      "publishedAt": "2026-12-23T20:51:27Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/F9QrmrjsSNY/hqdefault.jpg"
+    },
+    {
       "id": "PUcfZLXOYQY",
       "title": "Indonesia's Islands explained",
       "channel": "Geography Now",
@@ -26387,38 +26402,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/MtReULe2bMQ/hqdefault.jpg"
-    },
-    {
-      "id": "oOhONERZKs8",
-      "title": "Last live stream froze I'm back",
-      "channel": "Geography Now",
-      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
-      "durationSec": 406,
-      "publishedAt": "2026-10-24T00:17:28Z",
-      "topics": [
-        "geography",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/oOhONERZKs8/hqdefault.jpg"
-    },
-    {
-      "id": "FAYMozmh7r0",
-      "title": "New project revealed!",
-      "channel": "Geography Now",
-      "channelId": "UCmmPgObSUPw1HL2lq6H4ffA",
-      "durationSec": 443,
-      "publishedAt": "2026-10-24T00:09:36Z",
-      "topics": [
-        "geography",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/FAYMozmh7r0/hqdefault.jpg"
     },
     {
       "id": "3G1wZPeZZTQ",
@@ -27811,6 +27794,21 @@
       "thumbnail": "https://i.ytimg.com/vi/g6px2lIWz1o/hqdefault.jpg"
     },
     {
+      "id": "E_KP7DNlbKk",
+      "title": "English words that were different in the King James Bible",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 176,
+      "publishedAt": "2026-12-23T16:39:27Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/E_KP7DNlbKk/hqdefault.jpg"
+    },
+    {
       "id": "P5ca1KsI60o",
       "title": "How Different Are Malay and Indonesian?",
       "channel": "Langfocus",
@@ -28289,21 +28287,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/k67i9qI80AE/hqdefault.jpg"
-    },
-    {
-      "id": "Ts1V-aDhzkI",
-      "title": "Hiberno English (Irish English)",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 172,
-      "publishedAt": "2026-07-03T16:32:14Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Ts1V-aDhzkI/hqdefault.jpg"
     },
     {
       "id": "nkIPptWiD8s",
@@ -32857,7 +32840,7 @@
     },
     {
       "id": "aj30E-kHqcE",
-      "title": "What the 2026 Words of the Year say about us",
+      "title": "The 2026 'Words of the Year' explained",
       "channel": "RobWords",
       "channelId": "UC4a9LfdavRlVMaSSWFdIciA",
       "durationSec": 1148,
@@ -38828,6 +38811,22 @@
       "thumbnail": "https://i.ytimg.com/vi/AVChVnkGCgo/hqdefault.jpg"
     },
     {
+      "id": "PdbttMSI49s",
+      "title": "True Size of the Imperial Knights [999.M41]",
+      "channel": "Invicta",
+      "channelId": "UCwO-UgquohXwoe7f0e6lMnw",
+      "durationSec": 2177,
+      "publishedAt": "2026-12-23T20:52:58Z",
+      "topics": [
+        "history",
+        "engineering"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/PdbttMSI49s/hqdefault.jpg"
+    },
+    {
       "id": "aMPDwX1EsRg",
       "title": "How Deadly is Imperial Naval Warfare? [999.M41] 3D Documentary",
       "channel": "Invicta",
@@ -39610,22 +39609,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/yizSjcJtYxA/hqdefault.jpg"
-    },
-    {
-      "id": "2Ok0_mZzIJI",
-      "title": "What Was Rome's Most Remote Outpost? DOCUMENTARY",
-      "channel": "Invicta",
-      "channelId": "UCwO-UgquohXwoe7f0e6lMnw",
-      "durationSec": 1933,
-      "publishedAt": "2025-06-08T21:04:38Z",
-      "topics": [
-        "history",
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/2Ok0_mZzIJI/hqdefault.jpg"
     },
     {
       "id": "g4db6fOcqyI",
@@ -40412,6 +40395,22 @@
       "thumbnail": "https://i.ytimg.com/vi/5E1i0_K-apE/hqdefault.jpg"
     },
     {
+      "id": "79dlUbeCSFE",
+      "title": "Will this get more people to take the train?",
+      "channel": "Jago Hazzard",
+      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
+      "durationSec": 541,
+      "publishedAt": "2026-12-23T17:30:33Z",
+      "topics": [
+        "history",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/79dlUbeCSFE/hqdefault.jpg"
+    },
+    {
       "id": "B2Mz6cONSgY",
       "title": "The London Bus Laws",
       "channel": "Jago Hazzard",
@@ -41196,24 +41195,8 @@
       "thumbnail": "https://i.ytimg.com/vi/fjU5MwfyHIw/hqdefault.jpg"
     },
     {
-      "id": "O1gecW6Nkp4",
-      "title": "Why is the Northern Line Black?",
-      "channel": "Jago Hazzard",
-      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
-      "durationSec": 601,
-      "publishedAt": "2026-08-28T16:30:23Z",
-      "topics": [
-        "history",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/O1gecW6Nkp4/hqdefault.jpg"
-    },
-    {
       "id": "oMfoQCzA0Zw",
-      "title": "The Amazing Bike Network that Nobody Uses",
+      "title": "This Town Built Amazing Bike Paths (that nobody uses)",
       "channel": "Not Just Bikes",
       "channelId": "UC0intLFzLaudFG-xAvUEO-A",
       "durationSec": 1475,
@@ -48306,6 +48289,22 @@
       "thumbnail": "https://i.ytimg.com/vi/x4eUO-LqGKc/hqdefault.jpg"
     },
     {
+      "id": "BMeNfZgnqH4",
+      "title": "I'm Not Worried About AI Taking Over Roblox",
+      "channel": "AlvinBlox",
+      "channelId": "UCp1R0TBvgM7gj0rwTYULmSA",
+      "durationSec": 496,
+      "publishedAt": "2026-12-24T02:07:06Z",
+      "topics": [
+        "coding",
+        "tech"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/BMeNfZgnqH4/hqdefault.jpg"
+    },
+    {
       "id": "AlhEryGfUFc",
       "title": "Why CCU Is Meaningless On Roblox",
       "channel": "AlvinBlox",
@@ -48976,22 +48975,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/60Tm4qOXN-0/hqdefault.jpg"
-    },
-    {
-      "id": "C_k6E_49ldc",
-      "title": "Roblox Tycoon Scripting Tutorial (Part 3)",
-      "channel": "AlvinBlox",
-      "channelId": "UCp1R0TBvgM7gj0rwTYULmSA",
-      "durationSec": 624,
-      "publishedAt": "2024-01-20T20:00:07Z",
-      "topics": [
-        "coding",
-        "tech"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/C_k6E_49ldc/hqdefault.jpg"
     },
     {
       "id": "YngkpicQJqk",
@@ -58184,6 +58167,22 @@
       "thumbnail": "https://i.ytimg.com/vi/LMSLXW7Cpts/hqdefault.jpg"
     },
     {
+      "id": "oZa8MQ0uKcE",
+      "title": "#DrawWithRob 213 Cute Rudolph",
+      "channel": "Draw With Rob",
+      "channelId": "UCBpgrJijMpk_pyp9uTbxLdg",
+      "durationSec": 1256,
+      "publishedAt": "2026-12-24T10:00:13Z",
+      "topics": [
+        "art"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/oZa8MQ0uKcE/hqdefault.jpg"
+    },
+    {
       "id": "FLJu2tXCwDY",
       "title": "#DrawWithRob 212 Christmas Cracker",
       "channel": "Draw With Rob",
@@ -58966,22 +58965,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/OOLGo9irqJQ/hqdefault.jpg"
-    },
-    {
-      "id": "VYuNqLPJxLk",
-      "title": "#DrawWithRob 165 Pikachu",
-      "channel": "Draw With Rob",
-      "channelId": "UCBpgrJijMpk_pyp9uTbxLdg",
-      "durationSec": 1633,
-      "publishedAt": "2024-11-16T10:00:23Z",
-      "topics": [
-        "art"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/VYuNqLPJxLk/hqdefault.jpg"
     },
     {
       "id": "CxnHNuGTxso",
@@ -68709,6 +68692,22 @@
       "thumbnail": "https://i.ytimg.com/vi/H9iRbuavfvw/hqdefault.jpg"
     },
     {
+      "id": "svBRTs0T50E",
+      "title": "Kanlaon Volcano Update; Alert Level Raised, Strong Earthquake Swarm",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 311,
+      "publishedAt": "2026-12-23T23:00:07Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/svBRTs0T50E/hqdefault.jpg"
+    },
+    {
       "id": "L5NASl19YxU",
       "title": "M5.8 Earthquake Strikes Turkey, Partially Collapses Some Structures",
       "channel": "GeologyHub",
@@ -68883,22 +68882,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/4WvZUfa_S3g/hqdefault.jpg"
-    },
-    {
-      "id": "lTmTEBP6Sow",
-      "title": "This Week in Volcano News; 1st Recorded Eruption of Pelorus Reef, Iwo Jima Erupts",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 340,
-      "publishedAt": "2026-11-22T18:00:38Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/lTmTEBP6Sow/hqdefault.jpg"
     },
     {
       "id": "lqMbZKJbtbg",
@@ -74677,6 +74660,22 @@
       "thumbnail": "https://i.ytimg.com/vi/fL6w95YvUQk/hqdefault.jpg"
     },
     {
+      "id": "183lPDNTmWY",
+      "title": "Can I go straighter than the Romans? (Following the course of a forgotten Roman road)",
+      "channel": "GeoWizard",
+      "channelId": "UCW5OrUZ4SeUYkUg1XqcjFYA",
+      "durationSec": 1655,
+      "publishedAt": "2026-12-23T19:49:29Z",
+      "topics": [
+        "geography",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/183lPDNTmWY/hqdefault.jpg"
+    },
+    {
       "id": "jZ2ii3g4tj0",
       "title": "Can I geo-locate Lee's Dad from this seemingly ordinary 60s photo? [GEO DETECTIVE #41]",
       "channel": "GeoWizard",
@@ -75459,22 +75458,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/4btJwRAFPZ8/hqdefault.jpg"
-    },
-    {
-      "id": "ZLJceH19Bbo",
-      "title": "Just how good was my “greatest” score?",
-      "channel": "GeoWizard",
-      "channelId": "UCW5OrUZ4SeUYkUg1XqcjFYA",
-      "durationSec": 930,
-      "publishedAt": "2024-12-13T20:38:04Z",
-      "topics": [
-        "geography",
-        "exploration"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ZLJceH19Bbo/hqdefault.jpg"
     },
     {
       "id": "k7N0WInOhL8",
@@ -85353,24 +85336,6 @@
       "thumbnail": "https://i.ytimg.com/vi/cSO3L-cx-js/hqdefault.jpg"
     },
     {
-      "id": "ShHMbQxzjno",
-      "title": "CircuitPython Weekly Meeting for December 7th, 2026 @circuitpython #circuitpython #adafruit",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 2436,
-      "publishedAt": "2026-12-07T20:03:51Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ShHMbQxzjno/hqdefault.jpg"
-    },
-    {
       "id": "icy5PYYiqi8",
       "title": "Atlas Doing End-to-End Work at HMGMA | Boston Dynamics",
       "channel": "Boston Dynamics",
@@ -87008,6 +86973,74 @@
       "thumbnail": "https://i.ytimg.com/vi/-Nx7GoANg0Y/hqdefault.jpg"
     },
     {
+      "id": "kAC6SMjHvig",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-24T03:02:06Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kAC6SMjHvig/hqdefault.jpg"
+    },
+    {
+      "id": "Xf2GCYYbQ0o",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-24T09:45:40Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Xf2GCYYbQ0o/hqdefault.jpg"
+    },
+    {
+      "id": "mUNuVAGhiDs",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42897,
+      "publishedAt": "2026-12-24T03:24:05Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mUNuVAGhiDs/hqdefault.jpg"
+    },
+    {
+      "id": "YxwC6zCXHJU",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42896,
+      "publishedAt": "2026-12-23T21:12:38Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/YxwC6zCXHJU/hqdefault.jpg"
+    },
+    {
       "id": "whrMFHXucOw",
       "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
       "channel": "Cosmic Kids Yoga",
@@ -88247,6 +88280,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
+    },
+    {
+      "id": "XcoQERDzTcM",
+      "title": "Elmo Runs the Race and MORE 🏎️⭐ | FOUR Sesame Street Full Episodes",
+      "channel": "Sesame Street",
+      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+      "durationSec": 6313,
+      "publishedAt": "2026-12-23T18:05:32Z",
+      "topics": [
+        "reading",
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/XcoQERDzTcM/hqdefault.jpg"
     },
     {
       "id": "TweunDW-EAo",
@@ -90914,6 +90963,22 @@
       "thumbnail": "https://i.ytimg.com/vi/bZwB7kRhLIc/hqdefault.jpg"
     },
     {
+      "id": "6NtwGROqmNc",
+      "title": "TORNADOES of 2026 - A Shift in Tornado Alley?",
+      "channel": "Pecos Hank",
+      "channelId": "UCAQpSHsgUcNt6uCOjpgD8kw",
+      "durationSec": 1541,
+      "publishedAt": "2026-12-24T15:58:23Z",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/6NtwGROqmNc/hqdefault.jpg"
+    },
+    {
       "id": "7z3dYM1xurg",
       "title": "What's the BEST Storm Chasing Vehicle?",
       "channel": "Pecos Hank",
@@ -91664,22 +91729,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Rm_h8sJn2TM/hqdefault.jpg"
-    },
-    {
-      "id": "yL7Pyw-Rt1I",
-      "title": "PHOTOGRAPHING THE PERFECT STORM - and ruining it!",
-      "channel": "Pecos Hank",
-      "channelId": "UCAQpSHsgUcNt6uCOjpgD8kw",
-      "durationSec": 375,
-      "publishedAt": "2021-06-11T00:39:24Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/yL7Pyw-Rt1I/hqdefault.jpg"
     },
     {
       "id": "ZaBt8AtG3do",
@@ -93068,7 +93117,7 @@
     },
     {
       "id": "r5VhH5fhPLE",
-      "title": "Relax with Cute Ocean Animals! 🌊 | 4K | 40 Minutes | Penguins, Polar Bears, & Crabs | Nat Geo Kids",
+      "title": "Relax with Cute Ocean Animals! 🌊 (4K) | Penguins, Polar Bears, & Whales | 40 Minutes | Nat Geo Kids",
       "channel": "Nat Geo Kids",
       "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
       "durationSec": 2643,
