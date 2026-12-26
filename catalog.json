@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T16:04:00.404Z",
+  "generatedAt": "2026-12-26T15:24:05.442Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -131,6 +131,38 @@
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
     },
     {
+      "id": "Kj-9AAgyX6E",
+      "title": "Wildest Animal Superpowers! | Compilation | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 563,
+      "publishedAt": "2026-12-26T15:00:10Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Kj-9AAgyX6E/hqdefault.jpg"
+    },
+    {
+      "id": "-BjDzzXXeao",
+      "title": "Weird But True Full Episode Compilation | Wonders of Weird | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 7939,
+      "publishedAt": "2026-12-26T13:00:06Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-BjDzzXXeao/hqdefault.jpg"
+    },
+    {
       "id": "9EmA5J0VPW8",
       "title": "The Trojan War Started with... an Apple? | Greeking Out Podcast | S6 E1 FULL EP | Nat Geo Kids",
       "channel": "Nat Geo Kids",
@@ -163,22 +195,6 @@
       "thumbnail": "https://i.ytimg.com/vi/9y8LqWBkNBI/hqdefault.jpg"
     },
     {
-      "id": "duwJiW5y7TY",
-      "title": "Wormholes would make visiting other galaxies and universes a lot faster! 🚀 | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
-      "durationSec": 145,
-      "publishedAt": "2026-12-20T15:00:16Z",
-      "topics": [
-        "animals",
-        "science"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/duwJiW5y7TY/hqdefault.jpg"
-    },
-    {
       "id": "iqFAIpblwoE",
       "title": "How To Draw Santa's Cookie Jar With An Elf Inside (Folding Surprise)",
       "channel": "Art for Kids Hub",
@@ -207,6 +223,21 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/iiwuPXKrZ5k/hqdefault.jpg"
+    },
+    {
+      "id": "nQuzUw_GHM0",
+      "title": "Tall Tales to Watch Whilst You Eat | Learn to Count for Kids | Number Cartoon | Numberblocks",
+      "channel": "Numberblocks",
+      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+      "durationSec": 3757,
+      "publishedAt": "2026-12-26T12:00:30Z",
+      "topics": [
+        "maths"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/nQuzUw_GHM0/hqdefault.jpg"
     },
     {
       "id": "wt8Oav74Hpk",
@@ -380,6 +411,21 @@
       "thumbnail": "https://i.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg"
     },
     {
+      "id": "NcWLdg5Bg9w",
+      "title": "The Most Poisonous Substances on Earth | SciShow Compilation",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 3430,
+      "publishedAt": "2026-12-25T18:00:32Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/NcWLdg5Bg9w/hqdefault.jpg"
+    },
+    {
       "id": "gOwDSyKlN0g",
       "title": "Mary Creighton's Very Suspicious Eggnog",
       "channel": "SciShow",
@@ -393,21 +439,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/gOwDSyKlN0g/hqdefault.jpg"
-    },
-    {
-      "id": "zPDLV8tDez8",
-      "title": "Absolutely Nothing Could Kill Mike Malloy",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 800,
-      "publishedAt": "2026-12-23T18:00:27Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/zPDLV8tDez8/hqdefault.jpg"
     },
     {
       "id": "j2OwxOGwadU",
@@ -549,7 +580,7 @@
     },
     {
       "id": "Vd0ZKnoib7A",
-      "title": "I Built a Secret Engineering School",
+      "title": "I Finally Have My Dream Job",
       "channel": "Mark Rober",
       "channelId": "UCY1kMZp36IQSyNx_9h4mpCg",
       "durationSec": 549,
@@ -8948,6 +8979,21 @@
       "thumbnail": "https://i.ytimg.com/vi/9Uc62CuQjc4/hqdefault.jpg"
     },
     {
+      "id": "aQysGkH70QU",
+      "title": "Twinkle Twinkle Peppa's Lullaby | @PeppaPigOfficial & Super Simple Songs 🐷🩷",
+      "channel": "Super Simple Songs - Kids Songs",
+      "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
+      "durationSec": 188,
+      "publishedAt": "2026-12-26T15:00:00Z",
+      "topics": [
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/aQysGkH70QU/hqdefault.jpg"
+    },
+    {
       "id": "lGCLpg82QDU",
       "title": "Best of 2026! 🌟 | Top Toddler Playlist from Super Simple Songs",
       "channel": "Super Simple Songs - Kids Songs",
@@ -9636,21 +9682,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/KuMdgPu4HEI/hqdefault.jpg"
-    },
-    {
-      "id": "tn8ubczZpAo",
-      "title": "Let’s Go Caroling + More | 1 Hour | Sing Christmas Songs with Super Simple this Season!",
-      "channel": "Super Simple Songs - Kids Songs",
-      "channelId": "UCLsooMJoIpl_7ux2jvdPB-Q",
-      "durationSec": 3739,
-      "publishedAt": "2025-12-04T15:01:56Z",
-      "topics": [
-        "music"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/tn8ubczZpAo/hqdefault.jpg"
     },
     {
       "id": "FjIDiBE-_ts",
@@ -15245,23 +15276,6 @@
       "thumbnail": "https://i.ytimg.com/vi/UZb2573Sc28/hqdefault.jpg"
     },
     {
-      "id": "kaTsibZVlN4",
-      "title": "Yarn Chicks Ornaments",
-      "channel": "Red Ted Art (Maggy Woodley)",
-      "channelId": "UCjjRFKvjpU1L1eDmfBWcqig",
-      "durationSec": 185,
-      "publishedAt": "2026-03-21T08:00:00Z",
-      "topics": [
-        "making",
-        "art"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/kaTsibZVlN4/hqdefault.jpg"
-    },
-    {
       "id": "475v4RiI--U",
       "title": "Origami Cube Skeleton (Shuzo Fujimoto)",
       "channel": "Origami with Jo Nakashima",
@@ -18349,6 +18363,23 @@
       "thumbnail": "https://i.ytimg.com/vi/5UTXz9Xclr4/hqdefault.jpg"
     },
     {
+      "id": "oa6o5qDcGq0",
+      "title": "Stalks and Squishies on Victoria Guyot | Nautilus Live | Nautilus Live",
+      "channel": "EVNautilus",
+      "channelId": "UC1KOOWHthbQVXH2kZue3_xA",
+      "durationSec": 549,
+      "publishedAt": "2026-12-25T20:00:26Z",
+      "topics": [
+        "nature",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/oa6o5qDcGq0/hqdefault.jpg"
+    },
+    {
       "id": "0xsiZMNn0js",
       "title": "Biodiversity on the Pacific Abyssal Plain | Nautilus Live",
       "channel": "EVNautilus",
@@ -18755,23 +18786,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/YQ8lD5qBVJQ/hqdefault.jpg"
-    },
-    {
-      "id": "r5_UBY3sR7c",
-      "title": "Apply to be an #ROVEngineer #intern on E/V Nautilus by Oct 15 at NautilusLive.org/education",
-      "channel": "EVNautilus",
-      "channelId": "UC1KOOWHthbQVXH2kZue3_xA",
-      "durationSec": 133,
-      "publishedAt": "2026-09-17T18:06:32Z",
-      "topics": [
-        "nature",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/r5_UBY3sR7c/hqdefault.jpg"
     },
     {
       "id": "zhywJI91J5s",
@@ -21296,6 +21310,22 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/eWzoPoHCYXo/hqdefault.jpg"
+    },
+    {
+      "id": "8FleLrRw6cE",
+      "title": "🌴Handyman Hal Skid Steer Vechiel🔧Hal moves a Palm Tree",
+      "channel": "Handyman Hal",
+      "channelId": "UC8KyyhPfL4v2sZGbcGg7b7Q",
+      "durationSec": 2955,
+      "publishedAt": "2026-06-24T10:00:07Z",
+      "topics": [
+        "making",
+        "engineering"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/8FleLrRw6cE/hqdefault.jpg"
     },
     {
       "id": "0AqxJn_iLxs",
@@ -30844,6 +30874,21 @@
       "thumbnail": "https://i.ytimg.com/vi/cS0l0jhenuE/hqdefault.jpg"
     },
     {
+      "id": "__mtBZLqeQ0",
+      "title": "Alphablock M's Boxing Day Delights | Learn to Read and Spell for Kids Compilation | Alphablocks",
+      "channel": "Alphablocks",
+      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+      "durationSec": 3854,
+      "publishedAt": "2026-12-26T11:00:16Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/__mtBZLqeQ0/hqdefault.jpg"
+    },
+    {
       "id": "3EcH0Qw7GE4",
       "title": "A Very Alphablocks Christmas - Special full Episode | Learn to Read and Spell for Kids | Alphablocks",
       "channel": "Alphablocks",
@@ -31367,21 +31412,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/X9N_DVNFwIY/hqdefault.jpg"
-    },
-    {
-      "id": "DzYwsxT-MCY",
-      "title": "Classroom Calm with the Alphablocks | Learn to Read and Spell for Kids Compilation | Alphablocks",
-      "channel": "Alphablocks",
-      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
-      "durationSec": 4050,
-      "publishedAt": "2026-10-03T11:00:39Z",
-      "topics": [
-        "reading"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/DzYwsxT-MCY/hqdefault.jpg"
     },
     {
       "id": "fvwQM8ty0mQ",
@@ -40445,6 +40475,22 @@
       "thumbnail": "https://i.ytimg.com/vi/5E1i0_K-apE/hqdefault.jpg"
     },
     {
+      "id": "yPgDdWMA1CM",
+      "title": "Flocking to Shepherd's Bush",
+      "channel": "Jago Hazzard",
+      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
+      "durationSec": 854,
+      "publishedAt": "2026-12-25T17:30:32Z",
+      "topics": [
+        "history",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/yPgDdWMA1CM/hqdefault.jpg"
+    },
+    {
       "id": "79dlUbeCSFE",
       "title": "Will this get more people to take the train?",
       "channel": "Jago Hazzard",
@@ -41229,24 +41275,8 @@
       "thumbnail": "https://i.ytimg.com/vi/rxi-NUBDDg0/hqdefault.jpg"
     },
     {
-      "id": "fjU5MwfyHIw",
-      "title": "Moor Park: Metropolitan Masterpiece",
-      "channel": "Jago Hazzard",
-      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
-      "durationSec": 770,
-      "publishedAt": "2026-08-30T11:00:25Z",
-      "topics": [
-        "history",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/fjU5MwfyHIw/hqdefault.jpg"
-    },
-    {
       "id": "oMfoQCzA0Zw",
-      "title": "This Town Built Amazing Bike Paths (that nobody uses)",
+      "title": "The Amazing Bike Network that Nobody Uses",
       "channel": "Not Just Bikes",
       "channelId": "UC0intLFzLaudFG-xAvUEO-A",
       "durationSec": 1475,
@@ -41483,6 +41513,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/umgi-CbaSRU/hqdefault.jpg"
+    },
+    {
+      "id": "b8G8ENJRSoI",
+      "title": "Waymo is Here | RMTransit Off-Script",
+      "channel": "RMTransit",
+      "channelId": "UCf4iKXL_SJQ5d0qsKkboRRQ",
+      "durationSec": 3700,
+      "publishedAt": "2026-12-25T22:29:43Z",
+      "topics": [
+        "engineering",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/b8G8ENJRSoI/hqdefault.jpg"
     },
     {
       "id": "5fK-HtlpS9I",
@@ -42267,22 +42313,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/O9pQ-IaHXH4/hqdefault.jpg"
-    },
-    {
-      "id": "huwhNHIA6TE",
-      "title": "Battery-Powered Transit — Is It Overrated?",
-      "channel": "RMTransit",
-      "channelId": "UCf4iKXL_SJQ5d0qsKkboRRQ",
-      "durationSec": 477,
-      "publishedAt": "2024-08-24T13:02:14Z",
-      "topics": [
-        "engineering",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/huwhNHIA6TE/hqdefault.jpg"
     },
     {
       "id": "4Iis4rcO8Ic",
@@ -54492,6 +54522,23 @@
       "thumbnail": "https://i.ytimg.com/vi/7avIT8BygWg/hqdefault.jpg"
     },
     {
+      "id": "7aTqQlrOdmk",
+      "title": "The Speculative Evolution of Bigfoot",
+      "channel": "Ben G Thomas",
+      "channelId": "UCDSzwZqgtJEnUzacq3ddoOQ",
+      "durationSec": 2316,
+      "publishedAt": "2026-12-25T17:18:07Z",
+      "topics": [
+        "science",
+        "animals",
+        "nature"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/7aTqQlrOdmk/hqdefault.jpg"
+    },
+    {
       "id": "kKwleYSF18Y",
       "title": "The Colossal Jurassic Discovery That Changed Paleontology Forever [Documentary]",
       "channel": "Ben G Thomas",
@@ -55289,23 +55336,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Xrmm8iMmiio/hqdefault.jpg"
-    },
-    {
-      "id": "0NTVLxhKjNw",
-      "title": "When Earth Was Ruled By Arachnids",
-      "channel": "Ben G Thomas",
-      "channelId": "UCDSzwZqgtJEnUzacq3ddoOQ",
-      "durationSec": 1608,
-      "publishedAt": "2024-10-20T18:15:02Z",
-      "topics": [
-        "science",
-        "animals",
-        "nature"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/0NTVLxhKjNw/hqdefault.jpg"
     },
     {
       "id": "RNDn5oAGb0k",
@@ -80779,6 +80809,22 @@
       "thumbnail": "https://i.ytimg.com/vi/Z2o_Sp2-aBo/hqdefault.jpg"
     },
     {
+      "id": "lvi6eYT1swg",
+      "title": "Top Physics Toys of the Week | Episode 26",
+      "channel": "physicsfun",
+      "channelId": "UCVs-1uGf7DWid0GNWgPWLzw",
+      "durationSec": 379,
+      "publishedAt": "2026-12-26T08:15:22Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/lvi6eYT1swg/hqdefault.jpg"
+    },
+    {
       "id": "S-GG5WU7DGE",
       "title": "Top Physics Toys of the Week | Episode 25",
       "channel": "physicsfun",
@@ -85385,24 +85431,6 @@
       "thumbnail": "https://i.ytimg.com/vi/aPfbHRI8aj4/hqdefault.jpg"
     },
     {
-      "id": "cSO3L-cx-js",
-      "title": "Deep Dive w/ Tim: Library PR Reviews & Paper Printers",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 3679,
-      "publishedAt": "2026-12-09T05:16:13Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/cSO3L-cx-js/hqdefault.jpg"
-    },
-    {
       "id": "icy5PYYiqi8",
       "title": "Atlas Doing End-to-End Work at HMGMA | Boston Dynamics",
       "channel": "Boston Dynamics",
@@ -86395,21 +86423,6 @@
       "thumbnail": "https://i.ytimg.com/vi/FVoqf73ZLZo/hqdefault.jpg"
     },
     {
-      "id": "qa4JjUuqJC0",
-      "title": "Where is Wall-e? Any cartoonist or animators out there?",
-      "channel": "Jeremy Fielding",
-      "channelId": "UC_SLthyNX_ivd-dmsFgmJVg",
-      "durationSec": 136,
-      "publishedAt": "2026-12-18T20:30:36Z",
-      "topics": [
-        "engineering"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/qa4JjUuqJC0/hqdefault.jpg"
-    },
-    {
       "id": "8KuTIdyss_Y",
       "title": "From Mine To Magnet To Motor. The Engineering Of An EV Motor",
       "channel": "Jeremy Fielding",
@@ -87038,6 +87051,89 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/-Nx7GoANg0Y/hqdefault.jpg"
+    },
+    {
+      "id": "hMAvbu9OzwI",
+      "title": "The Challenges of Making Giant Robots: Yaskawa MH900 - Jeremy Fielding 108",
+      "channel": "Jeremy Fielding",
+      "channelId": "UC_SLthyNX_ivd-dmsFgmJVg",
+      "durationSec": 2252,
+      "publishedAt": "2022-12-06T14:00:36Z",
+      "topics": [
+        "engineering"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/hMAvbu9OzwI/hqdefault.jpg"
+    },
+    {
+      "id": "QSoqUiN4M6w",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-26T03:02:05Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/QSoqUiN4M6w/hqdefault.jpg"
+    },
+    {
+      "id": "1hGXh1JQlLw",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42896,
+      "publishedAt": "2026-12-26T11:19:21Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/1hGXh1JQlLw/hqdefault.jpg"
+    },
+    {
+      "id": "RukASUg3tNA",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42899,
+      "publishedAt": "2026-12-26T03:26:09Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/RukASUg3tNA/hqdefault.jpg"
+    },
+    {
+      "id": "rcDYk0yfG5M",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42896,
+      "publishedAt": "2026-12-25T22:53:16Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/rcDYk0yfG5M/hqdefault.jpg"
     },
     {
       "id": "MqpDGYqKaUA",
@@ -88417,6 +88513,22 @@
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
     },
     {
+      "id": "BbiqC72i9AI",
+      "title": "H is for Holiday #sesamestreet",
+      "channel": "Sesame Street",
+      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+      "durationSec": 128,
+      "publishedAt": "2026-12-26T12:30:14Z",
+      "topics": [
+        "reading",
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/BbiqC72i9AI/hqdefault.jpg"
+    },
+    {
       "id": "VkkRcI4LfCc",
       "title": "Celebrating with Friends and Family 🎉 🎂 | FOUR Sesame Street Full Episodes",
       "channel": "Sesame Street",
@@ -88959,22 +89071,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/WnOBO-X-T-0/hqdefault.jpg"
-    },
-    {
-      "id": "qMgts5PPTns",
-      "title": "Mecha Builders' Halloween Adventure 🎃 | 45 Mins | Sesame Street Full Episodes",
-      "channel": "Sesame Street",
-      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
-      "durationSec": 2727,
-      "publishedAt": "2026-10-26T11:30:19Z",
-      "topics": [
-        "reading",
-        "music"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/qMgts5PPTns/hqdefault.jpg"
     },
     {
       "id": "pDNy_duOWT4",
