@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T15:24:05.442Z",
+  "generatedAt": "2026-12-27T15:46:31.890Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -131,6 +131,22 @@
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
     },
     {
+      "id": "AYa93m-LH4c",
+      "title": "Baby Animals Down Under Full Episode | Sea Turtles, Penguins and More Island Babies! | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 2653,
+      "publishedAt": "2026-12-27T13:00:24Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/AYa93m-LH4c/hqdefault.jpg"
+    },
+    {
       "id": "Kj-9AAgyX6E",
       "title": "Wildest Animal Superpowers! | Compilation | Nat Geo Kids",
       "channel": "Nat Geo Kids",
@@ -223,6 +239,21 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/iiwuPXKrZ5k/hqdefault.jpg"
+    },
+    {
+      "id": "pVE8Ys7XzB8",
+      "title": "Relaxing Counting Stories for Kids | Learn to Count for Kids | Number Cartoon | Numberblocks",
+      "channel": "Numberblocks",
+      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+      "durationSec": 5002,
+      "publishedAt": "2026-12-27T11:00:00Z",
+      "topics": [
+        "maths"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/pVE8Ys7XzB8/hqdefault.jpg"
     },
     {
       "id": "nQuzUw_GHM0",
@@ -6095,23 +6126,6 @@
       "thumbnail": "https://i.ytimg.com/vi/j9epFget1W8/hqdefault.jpg"
     },
     {
-      "id": "v03RjDNwG1o",
-      "title": "Progress 96 Cargo Ship Docking",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "durationSec": 3141,
-      "publishedAt": "2026-09-19T13:54:40Z",
-      "topics": [
-        "space",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/v03RjDNwG1o/hqdefault.jpg"
-    },
-    {
       "id": "PEar9X3NBNM",
       "title": "What's Up: December 2026 Skywatching Tips from NASA",
       "channel": "NASA Jet Propulsion Laboratory",
@@ -11541,6 +11555,23 @@
       "thumbnail": "https://i.ytimg.com/vi/jb9OPM1tUfk/hqdefault.jpg"
     },
     {
+      "id": "IuTBllVZrlM",
+      "title": "How to Draw 100 Cute Things! 📚 My Brand-New Draw So Cute Book",
+      "channel": "Draw So Cute",
+      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
+      "durationSec": 188,
+      "publishedAt": "2026-12-26T18:12:28Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/IuTBllVZrlM/hqdefault.jpg"
+    },
+    {
       "id": "tGin9VxjyFE",
       "title": "How to Draw Beef Rogers Crummchuck | Disney Hexed",
       "channel": "Draw So Cute",
@@ -12338,23 +12369,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/PyDL12ra2RE/hqdefault.jpg"
-    },
-    {
-      "id": "PjrF-zteRbQ",
-      "title": "How to Draw Hello Kitty Trick or Treat 🍭 Sanrio Cute Halloween Art",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 811,
-      "publishedAt": "2026-10-16T14:00:29Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/PjrF-zteRbQ/hqdefault.jpg"
     },
     {
       "id": "MB7wxd8Bz18",
@@ -13157,6 +13171,38 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "4D35EnbNePA",
+      "title": "How to Draw Spring Bonnie | Five Nights at Freddy's",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 607,
+      "publishedAt": "2026-12-27T14:00:21Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/4D35EnbNePA/hqdefault.jpg"
+    },
+    {
+      "id": "Rr1KE7AE6RI",
+      "title": "How to Draw a Humpback Whale | Step-by-Step Drawing Tutorial",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 2246,
+      "publishedAt": "2026-12-26T15:00:06Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Rr1KE7AE6RI/hqdefault.jpg"
+    },
+    {
       "id": "wbrUcJMQxgU",
       "title": "How to Draw Falcon | Avengers Doomsday",
       "channel": "Cartooning Club How to Draw",
@@ -13859,22 +13905,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/JyN1dZIuh_8/hqdefault.jpg"
-    },
-    {
-      "id": "GBMMnpKDu74",
-      "title": "How to Draw Godzilla | Step-by-Step Drawing Tutorial",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 480,
-      "publishedAt": "2026-11-18T14:00:35Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/GBMMnpKDu74/hqdefault.jpg"
     },
     {
       "id": "_ZnBSVctWug",
@@ -27874,6 +27904,36 @@
       "thumbnail": "https://i.ytimg.com/vi/g6px2lIWz1o/hqdefault.jpg"
     },
     {
+      "id": "506KqW7O6pk",
+      "title": "Colonial loanwords in Malay and Indonesian",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 175,
+      "publishedAt": "2026-12-27T05:52:39Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/506KqW7O6pk/hqdefault.jpg"
+    },
+    {
+      "id": "So_p0itQzck",
+      "title": "Words that were different in Early Modern English",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 170,
+      "publishedAt": "2026-12-26T16:24:04Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/So_p0itQzck/hqdefault.jpg"
+    },
+    {
       "id": "E_KP7DNlbKk",
       "title": "English words that were different in the King James Bible",
       "channel": "Langfocus",
@@ -28337,36 +28397,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/IjEunlB7nmA/hqdefault.jpg"
-    },
-    {
-      "id": "U7NrV17YDi4",
-      "title": "Irish English Accents",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 134,
-      "publishedAt": "2026-07-10T16:22:49Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/U7NrV17YDi4/hqdefault.jpg"
-    },
-    {
-      "id": "k67i9qI80AE",
-      "title": "The Romanian Language (basic info)",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 126,
-      "publishedAt": "2026-07-06T16:17:55Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/k67i9qI80AE/hqdefault.jpg"
     },
     {
       "id": "nkIPptWiD8s",
@@ -30874,6 +30904,21 @@
       "thumbnail": "https://i.ytimg.com/vi/cS0l0jhenuE/hqdefault.jpg"
     },
     {
+      "id": "mSbQYd3jJ24",
+      "title": "Sleepy Stories for Sleepy Kids | Learn to Read and Spell for Kids Compilation | Alphablocks",
+      "channel": "Alphablocks",
+      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
+      "durationSec": 1641,
+      "publishedAt": "2026-12-27T11:00:21Z",
+      "topics": [
+        "reading"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/mSbQYd3jJ24/hqdefault.jpg"
+    },
+    {
       "id": "__mtBZLqeQ0",
       "title": "Alphablock M's Boxing Day Delights | Learn to Read and Spell for Kids Compilation | Alphablocks",
       "channel": "Alphablocks",
@@ -31397,21 +31442,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nuD1XSIDcO4/hqdefault.jpg"
-    },
-    {
-      "id": "X9N_DVNFwIY",
-      "title": "Baby's First Alphabet | Learn to Read and Spell for Kids Compilation | Alphablocks",
-      "channel": "Alphablocks",
-      "channelId": "UC_qs3c0ehDvZkbiEbOj6Drg",
-      "durationSec": 2059,
-      "publishedAt": "2026-10-04T11:00:34Z",
-      "topics": [
-        "reading"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/X9N_DVNFwIY/hqdefault.jpg"
     },
     {
       "id": "fvwQM8ty0mQ",
@@ -65514,6 +65544,22 @@
       "thumbnail": "https://i.ytimg.com/vi/oF3z_tNVllU/hqdefault.jpg"
     },
     {
+      "id": "fSESCt--z0I",
+      "title": "5 Crops You MUST Start in January (+ How to Check Seeds)",
+      "channel": "GrowVeg",
+      "channelId": "UC9r61qohBg1qgGty4_WzojA",
+      "durationSec": 1107,
+      "publishedAt": "2026-12-26T15:45:05Z",
+      "topics": [
+        "nature",
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fSESCt--z0I/hqdefault.jpg"
+    },
+    {
       "id": "raNJlPZtHTs",
       "title": "The Most Productive Winter Garden We’ve Ever Filmed",
       "channel": "GrowVeg",
@@ -68054,6 +68100,21 @@
       "thumbnail": "https://i.ytimg.com/vi/0rrTaCd1H30/hqdefault.jpg"
     },
     {
+      "id": "HiGbM1u74Dk",
+      "title": "10+ Ways Fossils Form / How Living Organisms Get Preserved for Millions of Years",
+      "channel": "GEO GIRL",
+      "channelId": "UC5uH43CVzGWg9XGYGuLwI_w",
+      "durationSec": 859,
+      "publishedAt": "2026-12-27T14:30:18Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/HiGbM1u74Dk/hqdefault.jpg"
+    },
+    {
       "id": "37Cv847JT9g",
       "title": "How Does a Rock's Age \"Reset\" When It Melts? Deep Dive w/@planetgeopodcast",
       "channel": "GEO GIRL",
@@ -68774,21 +68835,6 @@
       "thumbnail": "https://i.ytimg.com/vi/fbOslM1wMBU/hqdefault.jpg"
     },
     {
-      "id": "H9iRbuavfvw",
-      "title": "Largest Mountain Ranges Through Earth's 4.5 Billion Year History? (Follow-up) | GEO GIRL",
-      "channel": "GEO GIRL",
-      "channelId": "UC5uH43CVzGWg9XGYGuLwI_w",
-      "durationSec": 354,
-      "publishedAt": "2025-10-26T13:30:12Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/H9iRbuavfvw/hqdefault.jpg"
-    },
-    {
       "id": "ZgoEg2OxAYo",
       "title": "Oregon's Explosive Active Volcano; The Blue Lake Crater",
       "channel": "GeologyHub",
@@ -69237,22 +69283,6 @@
       "thumbnail": "https://i.ytimg.com/vi/B7xPN33kJbk/hqdefault.jpg"
     },
     {
-      "id": "CUthynoiM9I",
-      "title": "Disaster in Nepal; Major Landslide Triggers Another Deadly Flash Flood",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 298,
-      "publishedAt": "2026-10-14T19:00:13Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/CUthynoiM9I/hqdefault.jpg"
-    },
-    {
       "id": "2GO-r87hrHU",
       "title": "Hawaii's Famous Hōlei Sea Arch Has Collapsed; Geologist Analysis",
       "channel": "GeologyHub",
@@ -69445,22 +69475,6 @@
       "thumbnail": "https://i.ytimg.com/vi/e3c-jDg34S0/hqdefault.jpg"
     },
     {
-      "id": "B4z4yeMrNRE",
-      "title": "Nepal Disaster Update; Similar World Disasters & Other Risk Areas",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 291,
-      "publishedAt": "2026-09-03T19:00:08Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/B4z4yeMrNRE/hqdefault.jpg"
-    },
-    {
       "id": "x9mQfyeVOXg",
       "title": "Sinabung Volcano Update; New Explosive Eruption Begins, Geologist Analysis",
       "channel": "GeologyHub",
@@ -69475,38 +69489,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/x9mQfyeVOXg/hqdefault.jpg"
-    },
-    {
-      "id": "Q_Rf-QBw4J4",
-      "title": "Nepal Disaster Update; Detecting the Next Disaster",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 331,
-      "publishedAt": "2026-08-31T19:00:19Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Q_Rf-QBw4J4/hqdefault.jpg"
-    },
-    {
-      "id": "IunicWSjatw",
-      "title": "I Geolocated Nepal's Disaster Damage; It's So Much Worse than you Think...",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 219,
-      "publishedAt": "2026-08-28T01:30:26Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/IunicWSjatw/hqdefault.jpg"
     },
     {
       "id": "Fk0BKOMQdIc",
@@ -69539,6 +69521,54 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/f3D8W7h80hg/hqdefault.jpg"
+    },
+    {
+      "id": "R2AbftWH-Oc",
+      "title": "Azores Volcano Update; Alert Level Raised at Pico Stratovolcano",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 278,
+      "publishedAt": "2026-07-31T19:00:33Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/R2AbftWH-Oc/hqdefault.jpg"
+    },
+    {
+      "id": "zN2A2WWClWc",
+      "title": "China Landslide Update; Landslide Collapses High-Rises, Geologist Analysis",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 229,
+      "publishedAt": "2026-07-19T22:00:14Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/zN2A2WWClWc/hqdefault.jpg"
+    },
+    {
+      "id": "ZSrVV5Lc-Bc",
+      "title": "Part of a Trinidad Beach was Rapidly Uplifted by 20 Feet; Geologist Analysis",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 324,
+      "publishedAt": "2026-07-07T19:00:37Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/ZSrVV5Lc-Bc/hqdefault.jpg"
     },
     {
       "id": "EWOmULF756E",
@@ -85053,6 +85083,24 @@
       "thumbnail": "https://i.ytimg.com/vi/ZvmhGQi5qQw/hqdefault.jpg"
     },
     {
+      "id": "0PS9qDqQApI",
+      "title": "Apple Macintosh Classic mini computer with an #Adafruit Fruit Jam #3dprinting",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 121,
+      "publishedAt": "2026-12-27T13:47:18Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/0PS9qDqQApI/hqdefault.jpg"
+    },
+    {
       "id": "ao4SF2ZbZms",
       "title": "Deep Dive w/ Tim: AirUSB on Metro P4 Guide Work - Remote USB Device Access",
       "channel": "Adafruit Industries",
@@ -85411,24 +85459,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nz2fwK2sEfo/hqdefault.jpg"
-    },
-    {
-      "id": "aPfbHRI8aj4",
-      "title": "JP’s Product Pick of the Week 12/8/26",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 1120,
-      "publishedAt": "2026-12-09T08:39:41Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/aPfbHRI8aj4/hqdefault.jpg"
     },
     {
       "id": "icy5PYYiqi8",
@@ -87068,12 +87098,80 @@
       "thumbnail": "https://i.ytimg.com/vi/hMAvbu9OzwI/hqdefault.jpg"
     },
     {
+      "id": "LHeH1NB5vD8",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42897,
+      "publishedAt": "2026-12-27T15:34:44Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LHeH1NB5vD8/hqdefault.jpg"
+    },
+    {
+      "id": "xSXYpyIJHJM",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-27T12:08:25Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/xSXYpyIJHJM/hqdefault.jpg"
+    },
+    {
+      "id": "pH14kTwRFY8",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-27T03:21:12Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/pH14kTwRFY8/hqdefault.jpg"
+    },
+    {
+      "id": "lXXLhEJrYKI",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42897,
+      "publishedAt": "2026-12-26T23:51:17Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/lXXLhEJrYKI/hqdefault.jpg"
+    },
+    {
       "id": "QSoqUiN4M6w",
       "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
       "channel": "Cosmic Kids Yoga",
       "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
       "durationSec": 42900,
-      "publishedAt": "2026-12-26T03:02:05Z",
+      "publishedAt": "2026-12-26T15:34:13Z",
       "topics": [
         "reading",
         "nature"
@@ -87627,40 +87725,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/1gzs42HTUT8/hqdefault.jpg"
-    },
-    {
-      "id": "5qLPHeYLHuQ",
-      "title": "How to Make a Worry Box | Mindfulness for Kids | Cosmic Kids Zen Den",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 306,
-      "publishedAt": "2026-12-17T15:45:17Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/5qLPHeYLHuQ/hqdefault.jpg"
-    },
-    {
-      "id": "ChjkNGtPBmo",
-      "title": "The Girellifly | Jaime's Yoga Adventures! | Kids Animated Yoga",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 911,
-      "publishedAt": "2026-12-15T15:00:09Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ChjkNGtPBmo/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
@@ -88513,6 +88577,22 @@
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
     },
     {
+      "id": "sXmBeAk-Jv4",
+      "title": "Winter Activities with Elmo ❄️ ⛄ | 40 Min | Sesame Street",
+      "channel": "Sesame Street",
+      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+      "durationSec": 2363,
+      "publishedAt": "2026-12-27T12:30:12Z",
+      "topics": [
+        "reading",
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/sXmBeAk-Jv4/hqdefault.jpg"
+    },
+    {
       "id": "BbiqC72i9AI",
       "title": "H is for Holiday #sesamestreet",
       "channel": "Sesame Street",
@@ -89055,22 +89135,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/52U_rJfsqpk/hqdefault.jpg"
-    },
-    {
-      "id": "WnOBO-X-T-0",
-      "title": "Sesame Street in the Writer's Room! #sesamestreet",
-      "channel": "Sesame Street",
-      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
-      "durationSec": 136,
-      "publishedAt": "2026-10-26T18:44:12Z",
-      "topics": [
-        "reading",
-        "music"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/WnOBO-X-T-0/hqdefault.jpg"
     },
     {
       "id": "pDNy_duOWT4",
