@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T16:51:42.631Z",
+  "generatedAt": "2026-12-30T19:35:16.796Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -195,20 +195,19 @@
       "thumbnail": "https://i.ytimg.com/vi/9EmA5J0VPW8/hqdefault.jpg"
     },
     {
-      "id": "9y8LqWBkNBI",
-      "title": "Flint the Dog Finds a New Home 🐶 | Roman to the Rescue | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
-      "durationSec": 1382,
-      "publishedAt": "2026-12-24T13:00:01Z",
+      "id": "Uf4JhcU7KhM",
+      "title": "1 Hour of Happy New Year Drawing Fun! 🎉 Art For Kids Hub",
+      "channel": "Art for Kids Hub",
+      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "durationSec": 3807,
+      "publishedAt": "2026-12-30T17:45:19Z",
       "topics": [
-        "animals",
-        "science"
+        "art"
       ],
       "profiles": [
         "little"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/9y8LqWBkNBI/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/Uf4JhcU7KhM/hqdefault.jpg"
     },
     {
       "id": "iqFAIpblwoE",
@@ -269,21 +268,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/wt8Oav74Hpk/hqdefault.jpg"
-    },
-    {
-      "id": "sxX8uOr8190",
-      "title": "We're Making Christmas Magical - Full Song | Learn to Count for Kids Compilation | Numberblocks",
-      "channel": "Numberblocks",
-      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-      "durationSec": 5134,
-      "publishedAt": "2026-12-24T12:00:20Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/sxX8uOr8190/hqdefault.jpg"
     },
     {
       "id": "ngjMB3Cq8tk",
@@ -427,6 +411,36 @@
       "thumbnail": "https://i.ytimg.com/vi/OURyWqHb5M4/hqdefault.jpg"
     },
     {
+      "id": "n0xHyQh5eIo",
+      "title": "The Bizarre Worldwide Hum Only Some People Can Hear",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 351,
+      "publishedAt": "2026-12-30T18:00:39Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/n0xHyQh5eIo/hqdefault.jpg"
+    },
+    {
+      "id": "BtAwJqtAOxc",
+      "title": "What is the Best Subatomic Particle?",
+      "channel": "SciShow",
+      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
+      "durationSec": 771,
+      "publishedAt": "2026-12-29T18:00:30Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/BtAwJqtAOxc/hqdefault.jpg"
+    },
+    {
       "id": "5OhsLSQM_-0",
       "title": "We're Getting Close to Solving Alzheimer's | Compilation",
       "channel": "SciShow",
@@ -440,21 +454,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/5OhsLSQM_-0/hqdefault.jpg"
-    },
-    {
-      "id": "NcWLdg5Bg9w",
-      "title": "The Most Poisonous Substances on Earth | SciShow Compilation",
-      "channel": "SciShow",
-      "channelId": "UCZYTClx2T1of7BRZ86-8fow",
-      "durationSec": 3430,
-      "publishedAt": "2026-12-25T18:00:32Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/NcWLdg5Bg9w/hqdefault.jpg"
     },
     {
       "id": "j2OwxOGwadU",
@@ -2908,6 +2907,23 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/BbzCA0Lgf3Y/hqdefault.jpg"
+    },
+    {
+      "id": "LN9k9JEyK8U",
+      "title": "New Year's Eve Science",
+      "channel": "Sick Science!",
+      "channelId": "UCDom90xOqP4avehFjSJO6NA",
+      "durationSec": 211,
+      "publishedAt": "2026-12-29T18:00:28Z",
+      "topics": [
+        "science",
+        "making"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/LN9k9JEyK8U/hqdefault.jpg"
     },
     {
       "id": "Eqs54UEtfgU",
@@ -5482,6 +5498,23 @@
       "thumbnail": "https://i.ytimg.com/vi/tIlshNCG6NI/hqdefault.jpg"
     },
     {
+      "id": "3af5fzL9pCg",
+      "title": "U.S. Spacewalk 104",
+      "channel": "NASA",
+      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
+      "durationSec": 28973,
+      "publishedAt": "2026-12-29T19:17:04Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3af5fzL9pCg/hqdefault.jpg"
+    },
+    {
       "id": "rM0njdphTL8",
       "title": "Artemis Accords: Building a Moon Base",
       "channel": "NASA",
@@ -6077,40 +6110,6 @@
       "thumbnail": "https://i.ytimg.com/vi/FCCJRyhxZSo/hqdefault.jpg"
     },
     {
-      "id": "QSJVOZOUmek",
-      "title": "NASA's SpaceX Crew-13 Postlaunch News Conference (Oct. 1, 2026)",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "durationSec": 3043,
-      "publishedAt": "2026-10-01T18:03:15Z",
-      "topics": [
-        "space",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/QSJVOZOUmek/hqdefault.jpg"
-    },
-    {
-      "id": "7ZiUbT1-djA",
-      "title": "NASA's SpaceX Crew-13 Launch",
-      "channel": "NASA",
-      "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
-      "durationSec": 8612,
-      "publishedAt": "2026-10-01T15:53:01Z",
-      "topics": [
-        "space",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/7ZiUbT1-djA/hqdefault.jpg"
-    },
-    {
       "id": "PEar9X3NBNM",
       "title": "What's Up: December 2026 Skywatching Tips from NASA",
       "channel": "NASA Jet Propulsion Laboratory",
@@ -6365,6 +6364,21 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/z4KrIsRtqaE/hqdefault.jpg"
+    },
+    {
+      "id": "uuYGGychm28",
+      "title": "This year at ESA | 2026",
+      "channel": "European Space Agency, ESA",
+      "channelId": "UCIBaDdAbGlFDeS33shmlD0A",
+      "durationSec": 621,
+      "publishedAt": "2026-12-30T14:30:24Z",
+      "topics": [
+        "space"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/uuYGGychm28/hqdefault.jpg"
     },
     {
       "id": "Y4-I-_FLO8w",
@@ -6652,6 +6666,22 @@
       "thumbnail": "https://i.ytimg.com/vi/72nUP-tkm7s/hqdefault.jpg"
     },
     {
+      "id": "gxHdIwVCo_w",
+      "title": "Scientists Waited 16 Years For These Images",
+      "channel": "Astrum",
+      "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
+      "durationSec": 1919,
+      "publishedAt": "2026-12-30T17:00:23Z",
+      "topics": [
+        "space",
+        "exploration"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/gxHdIwVCo_w/hqdefault.jpg"
+    },
+    {
       "id": "plci6DZ0MbA",
       "title": "This Star Is Infected With a Parasite",
       "channel": "Astrum",
@@ -6845,7 +6875,7 @@
     },
     {
       "id": "T9HLYPn59S4",
-      "title": "The Deepest We’ve Ever Seen Into Our Galaxy's Core",
+      "title": "We've Seen Deeper Into Our Galaxy's Core Than Ever Before",
       "channel": "Astrum",
       "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
       "durationSec": 1347,
@@ -7292,20 +7322,22 @@
       "thumbnail": "https://i.ytimg.com/vi/NP9AKPeeHXs/hqdefault.jpg"
     },
     {
-      "id": "32WWlEgkYBY",
-      "title": "JWST Spotted Mysterious Red Dots at the Edge of the Universe",
-      "channel": "Astrum",
-      "channelId": "UC-9b7aDP6ZN0coj9-xFnrtw",
-      "durationSec": 1927,
-      "publishedAt": "2026-05-13T16:00:08Z",
+      "id": "NUmN4bMirSY",
+      "title": "Why Saber Tooth Species Always Go Extinct",
+      "channel": "MinuteEarth",
+      "channelId": "UCeiYXex_fwgYDonaTcSIk6w",
+      "durationSec": 200,
+      "publishedAt": "2026-12-29T18:22:41Z",
       "topics": [
-        "space",
-        "exploration"
+        "nature",
+        "science",
+        "geography"
       ],
       "profiles": [
+        "little",
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/32WWlEgkYBY/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/NUmN4bMirSY/hqdefault.jpg"
     },
     {
       "id": "En5rSRdMh08",
@@ -7630,24 +7662,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/5PJ2UxStIO8/hqdefault.jpg"
-    },
-    {
-      "id": "fPHVuxOsvI8",
-      "title": "How High Can Birds Fly?",
-      "channel": "MinuteEarth",
-      "channelId": "UCeiYXex_fwgYDonaTcSIk6w",
-      "durationSec": 415,
-      "publishedAt": "2026-06-19T15:56:49Z",
-      "topics": [
-        "nature",
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/fPHVuxOsvI8/hqdefault.jpg"
     },
     {
       "id": "k9hOQCbgd1o",
@@ -9893,21 +9907,6 @@
       "thumbnail": "https://i.ytimg.com/vi/tmYZidHY-h0/hqdefault.jpg"
     },
     {
-      "id": "4JGFXAGUaTA",
-      "title": "Live Berkner Break 🎶 Back To School 🚍 Party Mini Concert for Kids | Laurie Berkner Band",
-      "channel": "The Laurie Berkner Band - Kids Songs",
-      "channelId": "UCQ9o9F8HYJV85XjciUS86_Q",
-      "durationSec": 2002,
-      "publishedAt": "2026-09-11T10:30:28Z",
-      "topics": [
-        "music"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4JGFXAGUaTA/hqdefault.jpg"
-    },
-    {
       "id": "RideGnMsclM",
       "title": "Kids | Learn Music from the Civil Rights Era and Beyond",
       "channel": "Carnegie Hall Kids",
@@ -11252,6 +11251,22 @@
       "thumbnail": "https://i.ytimg.com/vi/sLEXOcO_PUQ/hqdefault.jpg"
     },
     {
+      "id": "5wPLJ-1RJyE",
+      "title": "How to write extremely catchy songs",
+      "channel": "ANDREW HUANG",
+      "channelId": "UCdcemy56JtVTrsFIOoqvV8g",
+      "durationSec": 1355,
+      "publishedAt": "2026-12-30T17:00:02Z",
+      "topics": [
+        "music",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/5wPLJ-1RJyE/hqdefault.jpg"
+    },
+    {
       "id": "XyAYKSyi9ks",
       "title": "Turning toys into weird electronic instruments",
       "channel": "ANDREW HUANG",
@@ -12339,23 +12354,6 @@
       "thumbnail": "https://i.ytimg.com/vi/IKGF7TONEgM/hqdefault.jpg"
     },
     {
-      "id": "H0X9gOzNHGc",
-      "title": "How to Draw Socks Heeler Dog | Bluey",
-      "channel": "Draw So Cute",
-      "channelId": "UC3dEvA1is6-0_yuei9iCdEw",
-      "durationSec": 724,
-      "publishedAt": "2026-10-20T14:00:27Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/H0X9gOzNHGc/hqdefault.jpg"
-    },
-    {
       "id": "MB7wxd8Bz18",
       "title": "Learn to Draw Super Simple Characters! Finny the Shark, The Bumble Nums, & More!",
       "channel": "Super Simple Draw! - How To Draw for Kids",
@@ -13156,6 +13154,22 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "vDvx1Bv7GEk",
+      "title": "How to Draw Beast | LIVE CHAT Sketch Premiere",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 2585,
+      "publishedAt": "2026-12-30T15:00:07Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/vDvx1Bv7GEk/hqdefault.jpg"
+    },
+    {
       "id": "22bhlsgPOMc",
       "title": "How to Draw Dry Bones | Super Mario",
       "channel": "Cartooning Club How to Draw",
@@ -13874,22 +13888,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/4-fA5Tj5uEw/hqdefault.jpg"
-    },
-    {
-      "id": "ot167PsGvbw",
-      "title": "How to Draw Billie Doe | Portrait Sketch Tutorial",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 2014,
-      "publishedAt": "2026-11-21T14:00:12Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ot167PsGvbw/hqdefault.jpg"
     },
     {
       "id": "_ZnBSVctWug",
@@ -18769,23 +18767,6 @@
       "thumbnail": "https://i.ytimg.com/vi/OVlCtTgn92U/hqdefault.jpg"
     },
     {
-      "id": "kBHSYUo38JI",
-      "title": "Apply to be a #videoengineering intern and sail on #EVNautilus by Oct 15: NautilusLive.org/education",
-      "channel": "EVNautilus",
-      "channelId": "UC1KOOWHthbQVXH2kZue3_xA",
-      "durationSec": 123,
-      "publishedAt": "2026-09-19T18:13:14Z",
-      "topics": [
-        "nature",
-        "exploration"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/kBHSYUo38JI/hqdefault.jpg"
-    },
-    {
       "id": "zhywJI91J5s",
       "title": "Diving During El Niño",
       "channel": "Monterey Bay Aquarium",
@@ -20115,22 +20096,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/KT3vyVBacSA/hqdefault.jpg"
-    },
-    {
-      "id": "3tmPS1p-vEQ",
-      "title": "Copycats! This Ant Is Surrounded By Imposters | Deep Look",
-      "channel": "Deep Look",
-      "channelId": "UC-3SbfTPJsL8fJAPKiVqBLg",
-      "durationSec": 289,
-      "publishedAt": "2026-07-28T15:00:23Z",
-      "topics": [
-        "animals",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/3tmPS1p-vEQ/hqdefault.jpg"
     },
     {
       "id": "NJ5DB-Dxi0k",
@@ -27856,6 +27821,51 @@
       "thumbnail": "https://i.ytimg.com/vi/g6px2lIWz1o/hqdefault.jpg"
     },
     {
+      "id": "FJUhEUmZwJQ",
+      "title": "Strange similarities between Celtic and Semitic languages",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 160,
+      "publishedAt": "2026-12-30T17:00:36Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/FJUhEUmZwJQ/hqdefault.jpg"
+    },
+    {
+      "id": "cLQnusYXGss",
+      "title": "History of the Chavacano language",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 120,
+      "publishedAt": "2026-12-30T01:30:31Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/cLQnusYXGss/hqdefault.jpg"
+    },
+    {
+      "id": "CzR2sAHvJ1w",
+      "title": "History of the Turkish language",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 139,
+      "publishedAt": "2026-12-29T17:00:25Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/CzR2sAHvJ1w/hqdefault.jpg"
+    },
+    {
       "id": "UsMluHnVvX0",
       "title": "Esperanto was designed to be easy",
       "channel": "Langfocus",
@@ -28289,51 +28299,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/aUhjgW6HeMw/hqdefault.jpg"
-    },
-    {
-      "id": "Lhjr3X9JLUQ",
-      "title": "How the printing press influenced English spelling",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 172,
-      "publishedAt": "2026-07-26T16:31:06Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Lhjr3X9JLUQ/hqdefault.jpg"
-    },
-    {
-      "id": "Y28WVOqtd6k",
-      "title": "Norman influence on English spelling",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 175,
-      "publishedAt": "2026-07-24T16:07:53Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Y28WVOqtd6k/hqdefault.jpg"
-    },
-    {
-      "id": "vMSD3ShqFD4",
-      "title": "Why is English spelling so strange? (intro)",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 159,
-      "publishedAt": "2026-07-21T16:49:59Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/vMSD3ShqFD4/hqdefault.jpg"
     },
     {
       "id": "nkIPptWiD8s",
@@ -29537,7 +29502,7 @@
     },
     {
       "id": "cu_QZ_JmBYU",
-      "title": "a HAPPY NEW YEAR Read Aloud 🥳🎉 Happy NOON Year | New Year's Eve for Kids",
+      "title": "HAPPY NEW YEAR Read Aloud 🥳🎉 Happy NOON Year | New Year's Eve for Kids",
       "channel": "KidTimeStoryTime",
       "channelId": "UCEPsNDUhUm-7yZhUjQQNqwQ",
       "durationSec": 567,
@@ -40426,6 +40391,22 @@
       "thumbnail": "https://i.ytimg.com/vi/tt_zIzDWOEc/hqdefault.jpg"
     },
     {
+      "id": "eJS6sqgYB1o",
+      "title": "Weaponised Incompetence vs the Forces of Evil: The Ghost Train of Brussels",
+      "channel": "Jago Hazzard",
+      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
+      "durationSec": 1338,
+      "publishedAt": "2026-12-30T17:30:28Z",
+      "topics": [
+        "history",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/eJS6sqgYB1o/hqdefault.jpg"
+    },
+    {
       "id": "XxulPyl0y9A",
       "title": "Britain's Semi-Secret Station Symbols",
       "channel": "Jago Hazzard",
@@ -41208,22 +41189,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/aawdD4-2D4g/hqdefault.jpg"
-    },
-    {
-      "id": "4uMHDyM6CnA",
-      "title": "Riding the SL4 Superloop Bus: Tunnel Vision",
-      "channel": "Jago Hazzard",
-      "channelId": "UCcHuNKYzVMc06FXqsBEAV3A",
-      "durationSec": 639,
-      "publishedAt": "2026-09-04T16:30:32Z",
-      "topics": [
-        "history",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4uMHDyM6CnA/hqdefault.jpg"
     },
     {
       "id": "oMfoQCzA0Zw",
@@ -45151,6 +45116,22 @@
       "thumbnail": "https://i.ytimg.com/vi/jEg8EGC-Me0/hqdefault.jpg"
     },
     {
+      "id": "lO86DIHzIqQ",
+      "title": "JWST lit red dots explained! | Top 5 News Stories 2026 #shorts",
+      "channel": "Dr. Becky",
+      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
+      "durationSec": 180,
+      "publishedAt": "2026-12-30T15:00:00Z",
+      "topics": [
+        "space",
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/lO86DIHzIqQ/hqdefault.jpg"
+    },
+    {
       "id": "M_3tA9AtSCs",
       "title": "Artemis II mission success! | Top 5 News Stories 2026 #shorts",
       "channel": "Dr. Becky",
@@ -45629,22 +45610,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/sP9R9nuqe80/hqdefault.jpg"
-    },
-    {
-      "id": "ESCKJyi3Xu8",
-      "title": "A DECAGON shaped storm raging on Saturn | Night Sky News September 2026",
-      "channel": "Dr. Becky",
-      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
-      "durationSec": 1917,
-      "publishedAt": "2026-09-24T19:03:11Z",
-      "topics": [
-        "space",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ESCKJyi3Xu8/hqdefault.jpg"
     },
     {
       "id": "G1aOougM9Sc",
@@ -52940,6 +52905,22 @@
       "thumbnail": "https://i.ytimg.com/vi/-PiekwQSPKI/hqdefault.jpg"
     },
     {
+      "id": "nuLpBnTiyGY",
+      "title": "Debunking TikTok party tricks that backfire!",
+      "channel": "How To Cook That",
+      "channelId": "UCsP7Bpw36J666Fct5M8u-ZA",
+      "durationSec": 1144,
+      "publishedAt": "2026-11-27T08:30:01Z",
+      "topics": [
+        "science",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/nuLpBnTiyGY/hqdefault.jpg"
+    },
+    {
       "id": "bQ3fAYLBSwQ",
       "title": "These Viral Videos Are Not What They Seem",
       "channel": "How To Cook That",
@@ -53674,22 +53655,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/DIEWtq4QtaA/hqdefault.jpg"
-    },
-    {
-      "id": "s3kOcM8rw1M",
-      "title": "ANTIQUE Gadgets the History of Egg Beaters, Mixers & More",
-      "channel": "How To Cook That",
-      "channelId": "UCsP7Bpw36J666Fct5M8u-ZA",
-      "durationSec": 942,
-      "publishedAt": "2024-05-31T09:30:07Z",
-      "topics": [
-        "science",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/s3kOcM8rw1M/hqdefault.jpg"
     },
     {
       "id": "d-fRC7lTom8",
@@ -66905,6 +66870,23 @@
       "thumbnail": "https://i.ytimg.com/vi/0Nizw7CrItI/hqdefault.jpg"
     },
     {
+      "id": "WCtjZvCrnW4",
+      "title": "Rockhounding Tools | Updated and Revised",
+      "channel": "Currently Rockhounding",
+      "channelId": "UCoHQzOP2GH5WUiFCIOCX8eQ",
+      "durationSec": 2372,
+      "publishedAt": "2026-12-30T16:00:37Z",
+      "topics": [
+        "science",
+        "exploration",
+        "nature"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/WCtjZvCrnW4/hqdefault.jpg"
+    },
+    {
       "id": "um94ZrGmQxA",
       "title": "The UV Light I Always Wanted",
       "channel": "Currently Rockhounding",
@@ -67634,23 +67616,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Rk_X6l578Zc/hqdefault.jpg"
-    },
-    {
-      "id": "-7xEvuYFZ5c",
-      "title": "Stoddard Wells Rockhound Tailgate Show 2026",
-      "channel": "Currently Rockhounding",
-      "channelId": "UCoHQzOP2GH5WUiFCIOCX8eQ",
-      "durationSec": 2986,
-      "publishedAt": "2026-04-08T15:00:00Z",
-      "topics": [
-        "science",
-        "exploration",
-        "nature"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/-7xEvuYFZ5c/hqdefault.jpg"
     },
     {
       "id": "e2UVZ-YgPNc",
@@ -68740,6 +68705,38 @@
       "thumbnail": "https://i.ytimg.com/vi/fbOslM1wMBU/hqdefault.jpg"
     },
     {
+      "id": "qJDmBRmxz70",
+      "title": "Kilauea Eruption Update; Highest Lava Effusion Rate in 8 Years!",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 270,
+      "publishedAt": "2026-12-30T19:00:03Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/qJDmBRmxz70/hqdefault.jpg"
+    },
+    {
+      "id": "v_3CGcVPU7E",
+      "title": "The Active Volcano in California; The Salton Buttes",
+      "channel": "GeologyHub",
+      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
+      "durationSec": 267,
+      "publishedAt": "2026-12-29T19:00:11Z",
+      "topics": [
+        "science",
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/v_3CGcVPU7E/hqdefault.jpg"
+    },
+    {
       "id": "gSVoV1sIIQQ",
       "title": "The Active Volcano in Oregon; Mount Jefferson",
       "channel": "GeologyHub",
@@ -69442,38 +69439,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/R2AbftWH-Oc/hqdefault.jpg"
-    },
-    {
-      "id": "ZSrVV5Lc-Bc",
-      "title": "Part of a Trinidad Beach was Rapidly Uplifted by 20 Feet; Geologist Analysis",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 324,
-      "publishedAt": "2026-07-07T19:00:37Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/ZSrVV5Lc-Bc/hqdefault.jpg"
-    },
-    {
-      "id": "rOkZW7QzGCo",
-      "title": "The Solar System's Unusual Volcanic Worlds; Geologist Analysis",
-      "channel": "GeologyHub",
-      "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
-      "durationSec": 376,
-      "publishedAt": "2026-06-23T19:00:12Z",
-      "topics": [
-        "science",
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/rOkZW7QzGCo/hqdefault.jpg"
     },
     {
       "id": "EWOmULF756E",
@@ -75473,6 +75438,22 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/4btJwRAFPZ8/hqdefault.jpg"
+    },
+    {
+      "id": "vGWdrC6pFRE",
+      "title": "Saving vs. Investing: What's the Difference?!",
+      "channel": "Biz Kid$ (TV Series)",
+      "channelId": "UCufmiGK0I_9g_iwUR-E8mwA",
+      "durationSec": 1727,
+      "publishedAt": "2026-12-29T17:00:38Z",
+      "topics": [
+        "maths",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/vGWdrC6pFRE/hqdefault.jpg"
     },
     {
       "id": "k7N0WInOhL8",
@@ -83184,6 +83165,22 @@
       "thumbnail": "https://i.ytimg.com/vi/H2hJNAqpsQM/hqdefault.jpg"
     },
     {
+      "id": "DE7MNgbxtqA",
+      "title": "From the Jungle, all the way to Peep's Can | Peep and the Big Wide World",
+      "channel": "Peep and the Big Wide World",
+      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
+      "durationSec": 3800,
+      "publishedAt": "2026-12-30T16:00:37Z",
+      "topics": [
+        "science",
+        "nature"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/DE7MNgbxtqA/hqdefault.jpg"
+    },
+    {
       "id": "D8x8Mk2VCAM",
       "title": "What to do When it Just Won't Rain? Dance! | Peep and the Big Wide World",
       "channel": "Peep and the Big Wide World",
@@ -83966,22 +83963,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/-ujm7klETSo/hqdefault.jpg"
-    },
-    {
-      "id": "0PORlncCsWw",
-      "title": "Big Bird | Peep and the Big Wide World",
-      "channel": "Peep and the Big Wide World",
-      "channelId": "UCPq6g4Q4-SFMIJ048IXmupA",
-      "durationSec": 644,
-      "publishedAt": "2026-10-21T15:00:06Z",
-      "topics": [
-        "science",
-        "nature"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/0PORlncCsWw/hqdefault.jpg"
     },
     {
       "id": "2U07AX2VlI4",
@@ -85002,6 +84983,24 @@
       "thumbnail": "https://i.ytimg.com/vi/ZvmhGQi5qQw/hqdefault.jpg"
     },
     {
+      "id": "n6HRv9IMv8Q",
+      "title": "3D Printing in 2026 on learn.adafruit.com #adafruit #3dprinting",
+      "channel": "Adafruit Industries",
+      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
+      "durationSec": 157,
+      "publishedAt": "2026-12-30T13:37:26Z",
+      "topics": [
+        "making",
+        "tech",
+        "engineering",
+        "coding"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/n6HRv9IMv8Q/hqdefault.jpg"
+    },
+    {
       "id": "0PS9qDqQApI",
       "title": "Apple Macintosh Classic mini computer with an #Adafruit Fruit Jam #3dprinting",
       "channel": "Adafruit Industries",
@@ -85342,24 +85341,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/5evrPk8ncdg/hqdefault.jpg"
-    },
-    {
-      "id": "EfdLhmrnNkw",
-      "title": "3D Hangouts – Metro P4 Projects and Giant Holiday Lightbulb",
-      "channel": "Adafruit Industries",
-      "channelId": "UCpOlOeQjj7EsVnDh3zuCgsA",
-      "durationSec": 3260,
-      "publishedAt": "2026-12-10T05:25:21Z",
-      "topics": [
-        "making",
-        "tech",
-        "engineering",
-        "coding"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/EfdLhmrnNkw/hqdefault.jpg"
     },
     {
       "id": "icy5PYYiqi8",
@@ -86999,6 +86980,91 @@
       "thumbnail": "https://i.ytimg.com/vi/hMAvbu9OzwI/hqdefault.jpg"
     },
     {
+      "id": "y0-NzBu5Wes",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-30T19:08:32Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/y0-NzBu5Wes/hqdefault.jpg"
+    },
+    {
+      "id": "Y24MYEKXDWc",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42924,
+      "publishedAt": "2026-12-30T03:02:08Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Y24MYEKXDWc/hqdefault.jpg"
+    },
+    {
+      "id": "Zmzs9PXn9Ao",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-30T03:22:03Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Zmzs9PXn9Ao/hqdefault.jpg"
+    },
+    {
+      "id": "M-cl8yjBw0Q",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42897,
+      "publishedAt": "2026-12-30T02:10:36Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/M-cl8yjBw0Q/hqdefault.jpg"
+    },
+    {
+      "id": "fvjE63C1gB0",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-29T21:44:29Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/fvjE63C1gB0/hqdefault.jpg"
+    },
+    {
       "id": "KAyEZ7vq5Tk",
       "title": "Treasure Map | Jaime's Yoga Adventures! | Kids Animated Yoga",
       "channel": "Cosmic Kids Yoga",
@@ -87014,23 +87080,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/KAyEZ7vq5Tk/hqdefault.jpg"
-    },
-    {
-      "id": "fvjE63C1gB0",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42926,
-      "publishedAt": "2026-12-29T03:02:07Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/fvjE63C1gB0/hqdefault.jpg"
     },
     {
       "id": "56yI-e4LlJw",
@@ -87099,23 +87148,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/BkRN9WTQcOE/hqdefault.jpg"
-    },
-    {
-      "id": "50mx75pr7mE",
-      "title": "Christmas Kids Yoga 🎄 | 45 Minutes Christmas Yoga Adventure | Cosmic Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 2688,
-      "publishedAt": "2026-11-27T15:00:19Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/50mx75pr7mE/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
@@ -87968,6 +88000,22 @@
       "thumbnail": "https://i.ytimg.com/vi/Ilr2DjYOfqA/hqdefault.jpg"
     },
     {
+      "id": "w5yrreq2VN8",
+      "title": "Soups and Sandwiches with Cookie Monster's Foodie Truck 🍲 🥪 | 45 Min | Sesame Street",
+      "channel": "Sesame Street",
+      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
+      "durationSec": 2700,
+      "publishedAt": "2026-12-30T12:30:15Z",
+      "topics": [
+        "reading",
+        "music"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/w5yrreq2VN8/hqdefault.jpg"
+    },
+    {
       "id": "sXmBeAk-Jv4",
       "title": "Winter Activities with Elmo ❄️ ⛄ | 40 Min | Sesame Street",
       "channel": "Sesame Street",
@@ -88510,22 +88558,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/J8IGhWc5bZg/hqdefault.jpg"
-    },
-    {
-      "id": "52U_rJfsqpk",
-      "title": "What’s That Sound with Elmo & Peppa Pig! 🔊 | Sesame Street & Peppa Pig",
-      "channel": "Sesame Street",
-      "channelId": "UCoookXUzPciGrEZEXmh4Jjg",
-      "durationSec": 136,
-      "publishedAt": "2026-10-28T10:00:11Z",
-      "topics": [
-        "reading",
-        "music"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/52U_rJfsqpk/hqdefault.jpg"
     },
     {
       "id": "pDNy_duOWT4",
@@ -90218,7 +90250,7 @@
     },
     {
       "id": "z-AngW6pur8",
-      "title": "Mexico City Was Built on a Lake. That’s a Huge Problem.",
+      "title": "Mexico City is Sinking Faster than You Realize",
       "channel": "PBS Terra",
       "channelId": "UCpxYSWgxVt3Pyn1ovXsGQ0g",
       "durationSec": 1326,
