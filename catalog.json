@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-30T19:35:16.796Z",
+  "generatedAt": "2026-12-31T16:51:39.450Z",
   "profiles": {
     "little": {
       "label": "Ages 3-7"
@@ -131,6 +131,38 @@
       "thumbnail": "https://i.ytimg.com/vi/kKqd0_cydZM/hqdefault.jpg"
     },
     {
+      "id": "3WiP0BSJ6z0",
+      "title": "Behind the scenes of animal photo shoots! 📸🐵 | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 147,
+      "publishedAt": "2026-12-31T15:00:17Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3WiP0BSJ6z0/hqdefault.jpg"
+    },
+    {
+      "id": "_g8iuGyEXos",
+      "title": "We Built the World's Weirdest Bike | Mad Scientist Full Episode | Nat Geo Kids",
+      "channel": "Nat Geo Kids",
+      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
+      "durationSec": 1320,
+      "publishedAt": "2026-12-31T13:00:09Z",
+      "topics": [
+        "animals",
+        "science"
+      ],
+      "profiles": [
+        "little"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/_g8iuGyEXos/hqdefault.jpg"
+    },
+    {
       "id": "AYa93m-LH4c",
       "title": "Baby Animals Down Under Full Episode | Sea Turtles, Penguins and More Island Babies! | Nat Geo Kids",
       "channel": "Nat Geo Kids",
@@ -179,20 +211,19 @@
       "thumbnail": "https://i.ytimg.com/vi/-BjDzzXXeao/hqdefault.jpg"
     },
     {
-      "id": "9EmA5J0VPW8",
-      "title": "The Trojan War Started with... an Apple? | Greeking Out Podcast | S6 E1 FULL EP | Nat Geo Kids",
-      "channel": "Nat Geo Kids",
-      "channelId": "UCXVCgDuD_QCkI7gTKU7-tpg",
-      "durationSec": 1178,
-      "publishedAt": "2026-12-25T13:00:14Z",
+      "id": "wTGTcLB1odM",
+      "title": "Top 10 Drawing Lessons of 2026! 🎨 Art For Kids Hub",
+      "channel": "Art for Kids Hub",
+      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
+      "durationSec": 5211,
+      "publishedAt": "2026-12-31T16:18:22Z",
       "topics": [
-        "animals",
-        "science"
+        "art"
       ],
       "profiles": [
         "little"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/9EmA5J0VPW8/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/wTGTcLB1odM/hqdefault.jpg"
     },
     {
       "id": "Uf4JhcU7KhM",
@@ -210,19 +241,19 @@
       "thumbnail": "https://i.ytimg.com/vi/Uf4JhcU7KhM/hqdefault.jpg"
     },
     {
-      "id": "iqFAIpblwoE",
-      "title": "How To Draw Santa's Cookie Jar With An Elf Inside (Folding Surprise)",
-      "channel": "Art for Kids Hub",
-      "channelId": "UC5XMF3Inoi8R9nSI8ChOsdQ",
-      "durationSec": 658,
-      "publishedAt": "2026-12-22T20:14:16Z",
+      "id": "g5gveaJmK9U",
+      "title": "New Years Eve Countdown for Kids | Learn to Count for Kids Compilation | Numberblocks",
+      "channel": "Numberblocks",
+      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
+      "durationSec": 4831,
+      "publishedAt": "2026-12-31T12:00:29Z",
       "topics": [
-        "art"
+        "maths"
       ],
       "profiles": [
         "little"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/iqFAIpblwoE/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/g5gveaJmK9U/hqdefault.jpg"
     },
     {
       "id": "pVE8Ys7XzB8",
@@ -253,21 +284,6 @@
         "little"
       ],
       "thumbnail": "https://i.ytimg.com/vi/nQuzUw_GHM0/hqdefault.jpg"
-    },
-    {
-      "id": "wt8Oav74Hpk",
-      "title": "Merry Christmas From the Numberblocks! | Learn to Count for Kids Compilation | Numberblocks",
-      "channel": "Numberblocks",
-      "channelId": "UCPlwvN0w4qFSP1FllALB92w",
-      "durationSec": 4815,
-      "publishedAt": "2026-12-25T12:00:10Z",
-      "topics": [
-        "maths"
-      ],
-      "profiles": [
-        "little"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/wt8Oav74Hpk/hqdefault.jpg"
     },
     {
       "id": "ngjMB3Cq8tk",
@@ -499,6 +515,21 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg"
+    },
+    {
+      "id": "_lvztttSpS8",
+      "title": "Radon is a bigger problem than we thought",
+      "channel": "Veritasium",
+      "channelId": "UCHnyfMqiRRG1u-2MsSQLbXA",
+      "durationSec": 2483,
+      "publishedAt": "2026-12-31T02:23:14Z",
+      "topics": [
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/_lvztttSpS8/hqdefault.jpg"
     },
     {
       "id": "A_5xGnBny0k",
@@ -6110,6 +6141,22 @@
       "thumbnail": "https://i.ytimg.com/vi/FCCJRyhxZSo/hqdefault.jpg"
     },
     {
+      "id": "B6NBQfMWEek",
+      "title": "What's Up: January 2027 Skywatching Tips from NASA",
+      "channel": "NASA Jet Propulsion Laboratory",
+      "channelId": "UCryGec9PdUCLjpJW2mgCuLw",
+      "durationSec": 221,
+      "publishedAt": "2026-12-31T16:45:22Z",
+      "topics": [
+        "space",
+        "engineering"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/B6NBQfMWEek/hqdefault.jpg"
+    },
+    {
       "id": "PEar9X3NBNM",
       "title": "What's Up: December 2026 Skywatching Tips from NASA",
       "channel": "NASA Jet Propulsion Laboratory",
@@ -10691,22 +10738,6 @@
       "thumbnail": "https://i.ytimg.com/vi/e09bufzVsdM/hqdefault.jpg"
     },
     {
-      "id": "I0BCUjyIJi4",
-      "title": "Rhythm Poison! Don't Let the Farmer Catch You!",
-      "channel": "Mr. Henry's Music World",
-      "channelId": "UCFtJ3FoPlbZ0JZqdfSgdyYQ",
-      "durationSec": 304,
-      "publishedAt": "2026-11-12T11:30:13Z",
-      "topics": [
-        "music"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/I0BCUjyIJi4/hqdefault.jpg"
-    },
-    {
       "id": "sMV2PvlqJHk",
       "title": "Sol Gabetta and the Philharmonia cellos perform R. Schumann's Fünf Stücke im Volkston 🎻",
       "channel": "Philharmonia Orchestra",
@@ -13154,6 +13185,22 @@
       "thumbnail": "https://i.ytimg.com/vi/m6KAfSgFaAM/hqdefault.jpg"
     },
     {
+      "id": "BvwsHpwymgE",
+      "title": "How to Draw Cyclops | Avengers Doomsday",
+      "channel": "Cartooning Club How to Draw",
+      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
+      "durationSec": 523,
+      "publishedAt": "2026-12-31T14:00:35Z",
+      "topics": [
+        "art",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/BvwsHpwymgE/hqdefault.jpg"
+    },
+    {
       "id": "vDvx1Bv7GEk",
       "title": "How to Draw Beast | LIVE CHAT Sketch Premiere",
       "channel": "Cartooning Club How to Draw",
@@ -13872,22 +13919,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/Wfb7Q3Z_G7A/hqdefault.jpg"
-    },
-    {
-      "id": "4-fA5Tj5uEw",
-      "title": "How to Draw Beef Roger Crummchuk | Hexed Drawing Tutorial",
-      "channel": "Cartooning Club How to Draw",
-      "channelId": "UC-biucJWhM8HwjsQ96uoIUw",
-      "durationSec": 616,
-      "publishedAt": "2026-11-22T14:00:07Z",
-      "topics": [
-        "art",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/4-fA5Tj5uEw/hqdefault.jpg"
     },
     {
       "id": "_ZnBSVctWug",
@@ -27821,6 +27852,51 @@
       "thumbnail": "https://i.ytimg.com/vi/g6px2lIWz1o/hqdefault.jpg"
     },
     {
+      "id": "tLTJd3ogb8Y",
+      "title": "Different words in Ukrainian and Russian",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 155,
+      "publishedAt": "2026-12-31T15:00:21Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/tLTJd3ogb8Y/hqdefault.jpg"
+    },
+    {
+      "id": "y12e52M74gg",
+      "title": "Languages of Singapore (part 1)",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 171,
+      "publishedAt": "2026-12-31T04:45:23Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/y12e52M74gg/hqdefault.jpg"
+    },
+    {
+      "id": "kfLhm8MWSAo",
+      "title": "Comparing Spanish and Chavacano",
+      "channel": "Langfocus",
+      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
+      "durationSec": 180,
+      "publishedAt": "2026-12-31T01:45:31Z",
+      "topics": [
+        "geography"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/kfLhm8MWSAo/hqdefault.jpg"
+    },
+    {
       "id": "FJUhEUmZwJQ",
       "title": "Strange similarities between Celtic and Semitic languages",
       "channel": "Langfocus",
@@ -28269,36 +28345,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/azqA3eEn9_E/hqdefault.jpg"
-    },
-    {
-      "id": "YhO03vWUqFk",
-      "title": "The Catalan language (basic info)",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 142,
-      "publishedAt": "2026-07-29T16:40:07Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/YhO03vWUqFk/hqdefault.jpg"
-    },
-    {
-      "id": "aUhjgW6HeMw",
-      "title": "Egyptian Arabic words and expressions",
-      "channel": "Langfocus",
-      "channelId": "UCNhX3WQEkraW3VHPyup8jkQ",
-      "durationSec": 180,
-      "publishedAt": "2026-07-28T17:00:50Z",
-      "topics": [
-        "geography"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/aUhjgW6HeMw/hqdefault.jpg"
     },
     {
       "id": "nkIPptWiD8s",
@@ -45116,6 +45162,22 @@
       "thumbnail": "https://i.ytimg.com/vi/jEg8EGC-Me0/hqdefault.jpg"
     },
     {
+      "id": "Sd4DtWJLPwY",
+      "title": "A rocky exoplanet with an atmosphere?! | Top 5 News Stories 2026 #shorts",
+      "channel": "Dr. Becky",
+      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
+      "durationSec": 161,
+      "publishedAt": "2026-12-31T08:00:19Z",
+      "topics": [
+        "space",
+        "science"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Sd4DtWJLPwY/hqdefault.jpg"
+    },
+    {
       "id": "lO86DIHzIqQ",
       "title": "JWST lit red dots explained! | Top 5 News Stories 2026 #shorts",
       "channel": "Dr. Becky",
@@ -45594,22 +45656,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/T3rhVdKjOY0/hqdefault.jpg"
-    },
-    {
-      "id": "sP9R9nuqe80",
-      "title": "A decagon on Saturn?! #shorts",
-      "channel": "Dr. Becky",
-      "channelId": "UCYNbYGl89UUowy8oXkipC-Q",
-      "durationSec": 141,
-      "publishedAt": "2026-09-25T17:00:08Z",
-      "topics": [
-        "space",
-        "science"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/sP9R9nuqe80/hqdefault.jpg"
     },
     {
       "id": "G1aOougM9Sc",
@@ -50334,6 +50380,22 @@
       "thumbnail": "https://i.ytimg.com/vi/7LuDCNJG9F8/hqdefault.jpg"
     },
     {
+      "id": "WOLCfJtfC-M",
+      "title": "Hermitcraft 11: Episode 35 - i cheated",
+      "channel": "Mumbo Jumbo",
+      "channelId": "UChFur_NwVSbUozOcF_F2kMg",
+      "durationSec": 1210,
+      "publishedAt": "2026-12-30T20:00:29Z",
+      "topics": [
+        "engineering",
+        "making"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/WOLCfJtfC-M/hqdefault.jpg"
+    },
+    {
       "id": "BUS_XiZ2GFU",
       "title": "Hermitcraft 11: Episode 34 - the truth",
       "channel": "Mumbo Jumbo",
@@ -51084,22 +51146,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/6aRly-ctCmQ/hqdefault.jpg"
-    },
-    {
-      "id": "Moj44i0tc8o",
-      "title": "Hermitcraft 11: Episode 4 - The Workshop",
-      "channel": "Mumbo Jumbo",
-      "channelId": "UChFur_NwVSbUozOcF_F2kMg",
-      "durationSec": 1671,
-      "publishedAt": "2025-12-02T20:00:22Z",
-      "topics": [
-        "engineering",
-        "making"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Moj44i0tc8o/hqdefault.jpg"
     },
     {
       "id": "rBAz9JO010g",
@@ -68705,12 +68751,12 @@
       "thumbnail": "https://i.ytimg.com/vi/fbOslM1wMBU/hqdefault.jpg"
     },
     {
-      "id": "qJDmBRmxz70",
+      "id": "7zhZqd5cGPg",
       "title": "Kilauea Eruption Update; Highest Lava Effusion Rate in 8 Years!",
       "channel": "GeologyHub",
       "channelId": "UCYeGh5VML5XPr5jYnzh3J6g",
       "durationSec": 270,
-      "publishedAt": "2026-12-30T19:00:03Z",
+      "publishedAt": "2026-12-30T22:15:01Z",
       "topics": [
         "science",
         "geography"
@@ -68718,7 +68764,7 @@
       "profiles": [
         "big"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/qJDmBRmxz70/hqdefault.jpg"
+      "thumbnail": "https://i.ytimg.com/vi/7zhZqd5cGPg/hqdefault.jpg"
     },
     {
       "id": "v_3CGcVPU7E",
@@ -69439,6 +69485,40 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/R2AbftWH-Oc/hqdefault.jpg"
+    },
+    {
+      "id": "3GrhXhnCm44",
+      "title": "M.  Thorp Absolute!",
+      "channel": "Nick Zentner",
+      "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
+      "durationSec": 6295,
+      "publishedAt": "2026-12-31T09:36:18Z",
+      "topics": [
+        "science",
+        "geography",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/3GrhXhnCm44/hqdefault.jpg"
+    },
+    {
+      "id": "y8IkvMcSd6Q",
+      "title": "Lake Tapps Tephra",
+      "channel": "Nick Zentner",
+      "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
+      "durationSec": 880,
+      "publishedAt": "2026-12-31T02:42:29Z",
+      "topics": [
+        "science",
+        "geography",
+        "history"
+      ],
+      "profiles": [
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/y8IkvMcSd6Q/hqdefault.jpg"
     },
     {
       "id": "EWOmULF756E",
@@ -70255,23 +70335,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/N9hIY5LKoMI/hqdefault.jpg"
-    },
-    {
-      "id": "GJND3CCHOsA",
-      "title": "Nick Zentner is live from The Palouse!",
-      "channel": "Nick Zentner",
-      "channelId": "UC4szl4Ra1ZD3m80wJP40UBA",
-      "durationSec": 1137,
-      "publishedAt": "2026-06-03T02:53:12Z",
-      "topics": [
-        "science",
-        "geography",
-        "history"
-      ],
-      "profiles": [
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/GJND3CCHOsA/hqdefault.jpg"
     },
     {
       "id": "5xROnnh-Cy0",
@@ -80819,22 +80882,6 @@
       "thumbnail": "https://i.ytimg.com/vi/afn6Y9J4ssY/hqdefault.jpg"
     },
     {
-      "id": "sKpxT3Cq0YY",
-      "title": "Top Physics Toys of the Week | Episode 20",
-      "channel": "physicsfun",
-      "channelId": "UCVs-1uGf7DWid0GNWgPWLzw",
-      "durationSec": 365,
-      "publishedAt": "2026-11-14T08:30:02Z",
-      "topics": [
-        "science"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/sKpxT3Cq0YY/hqdefault.jpg"
-    },
-    {
       "id": "Z9GIvi_uPZw",
       "title": "The Problem with Concrete",
       "channel": "The Efficient Engineer",
@@ -86980,6 +87027,91 @@
       "thumbnail": "https://i.ytimg.com/vi/hMAvbu9OzwI/hqdefault.jpg"
     },
     {
+      "id": "L0GhMO8uKD8",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42926,
+      "publishedAt": "2026-12-31T03:12:07Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/L0GhMO8uKD8/hqdefault.jpg"
+    },
+    {
+      "id": "rv9P1Vqm1_w",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42920,
+      "publishedAt": "2026-12-31T03:02:06Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/rv9P1Vqm1_w/hqdefault.jpg"
+    },
+    {
+      "id": "og1G_F86d1s",
+      "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42898,
+      "publishedAt": "2026-12-31T04:11:29Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/og1G_F86d1s/hqdefault.jpg"
+    },
+    {
+      "id": "-m3rclwXJAE",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42899,
+      "publishedAt": "2026-12-30T15:02:06Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/-m3rclwXJAE/hqdefault.jpg"
+    },
+    {
+      "id": "Y24MYEKXDWc",
+      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
+      "channel": "Cosmic Kids Yoga",
+      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
+      "durationSec": 42900,
+      "publishedAt": "2026-12-30T23:03:30Z",
+      "topics": [
+        "reading",
+        "nature"
+      ],
+      "profiles": [
+        "little",
+        "big"
+      ],
+      "thumbnail": "https://i.ytimg.com/vi/Y24MYEKXDWc/hqdefault.jpg"
+    },
+    {
       "id": "y0-NzBu5Wes",
       "title": "Christmas Kids Yoga LIVE! ❄️ Christmas Yoga Adventure Compilation | Cosmic Kids",
       "channel": "Cosmic Kids Yoga",
@@ -86995,23 +87127,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/y0-NzBu5Wes/hqdefault.jpg"
-    },
-    {
-      "id": "Y24MYEKXDWc",
-      "title": "Kids Yoga LIVE 🌟 | Fun Yoga Adventures & Movement for Kids",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 42924,
-      "publishedAt": "2026-12-30T03:02:08Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/Y24MYEKXDWc/hqdefault.jpg"
     },
     {
       "id": "Zmzs9PXn9Ao",
@@ -87131,23 +87246,6 @@
         "big"
       ],
       "thumbnail": "https://i.ytimg.com/vi/ChjkNGtPBmo/hqdefault.jpg"
-    },
-    {
-      "id": "BkRN9WTQcOE",
-      "title": "Big Boingy Boing | Jaime's Yoga Adventures! | Kids Animated Yoga",
-      "channel": "Cosmic Kids Yoga",
-      "channelId": "UC5uIZ2KOZZeQDQo_Gsi_qbQ",
-      "durationSec": 903,
-      "publishedAt": "2026-12-01T16:30:00Z",
-      "topics": [
-        "reading",
-        "nature"
-      ],
-      "profiles": [
-        "little",
-        "big"
-      ],
-      "thumbnail": "https://i.ytimg.com/vi/BkRN9WTQcOE/hqdefault.jpg"
     },
     {
       "id": "xm_GCZKltLA",
